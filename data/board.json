@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T22:06:19.244Z",
+ "generated": "2026-11-28T23:45:35.149Z",
  "sports": {
   "cfb": {
    "sport": "cfb",
@@ -87,7 +87,7 @@
        "label": "CLEM ML",
        "win": 0.3365,
        "matchup": "SC @ CLEM",
-       "result": null
+       "result": "W"
       },
       {
        "gameId": "401858540",
@@ -152,9 +152,9 @@
      },
      "line": null,
      "model": {
-      "line": -3,
+      "line": -3.1,
       "fair": null,
-      "total": 53.1,
+      "total": 53.3,
       "fairTotal": null,
       "homeWin": null,
       "qualified": false,
@@ -192,9 +192,9 @@
      },
      "line": null,
      "model": {
-      "line": -3,
+      "line": -3.1,
       "fair": null,
-      "total": 53.1,
+      "total": 53.3,
       "fairTotal": null,
       "homeWin": null,
       "qualified": false,
@@ -232,9 +232,9 @@
      },
      "line": null,
      "model": {
-      "line": -3,
+      "line": -3.1,
       "fair": null,
-      "total": 53.1,
+      "total": 53.3,
       "fairTotal": null,
       "homeWin": null,
       "qualified": false,
@@ -272,9 +272,9 @@
      },
      "line": null,
      "model": {
-      "line": -3,
+      "line": -3.1,
       "fair": null,
-      "total": 53.1,
+      "total": 53.3,
       "fairTotal": null,
       "homeWin": null,
       "qualified": false,
@@ -312,9 +312,9 @@
      },
      "line": null,
      "model": {
-      "line": -3,
+      "line": -3.1,
       "fair": null,
-      "total": 53.1,
+      "total": 53.3,
       "fairTotal": null,
       "homeWin": null,
       "qualified": false,
@@ -352,9 +352,9 @@
      },
      "line": null,
      "model": {
-      "line": -3,
+      "line": -3.1,
       "fair": null,
-      "total": 53.1,
+      "total": 53.3,
       "fairTotal": null,
       "homeWin": null,
       "qualified": false,
@@ -392,9 +392,9 @@
      },
      "line": null,
      "model": {
-      "line": -3,
+      "line": -3.1,
       "fair": null,
-      "total": 53.1,
+      "total": 53.3,
       "fairTotal": null,
       "homeWin": null,
       "qualified": false,
@@ -432,9 +432,9 @@
      },
      "line": null,
      "model": {
-      "line": -3,
+      "line": -3.1,
       "fair": null,
-      "total": 53.1,
+      "total": 53.3,
       "fairTotal": null,
       "homeWin": null,
       "qualified": false,
@@ -481,7 +481,7 @@
      },
      "model": {
       "line": 1.6,
-      "fair": 2.6,
+      "fair": 2.8,
       "total": 54.6,
       "fairTotal": 53.7,
       "homeWin": null,
@@ -625,7 +625,7 @@
      },
      "model": {
       "line": 22.7,
-      "fair": 24.1,
+      "fair": 24.2,
       "total": 54,
       "fairTotal": 53.6,
       "homeWin": null,
@@ -673,7 +673,7 @@
      },
      "model": {
       "line": -14.4,
-      "fair": -10.8,
+      "fair": -10.7,
       "total": 42.3,
       "fairTotal": 38.2,
       "homeWin": null,
@@ -721,8 +721,8 @@
      },
      "model": {
       "line": 2,
-      "fair": 3.2,
-      "total": 47,
+      "fair": 3.3,
+      "total": 46.9,
       "fairTotal": 44.9,
       "homeWin": null,
       "qualified": true,
@@ -817,7 +817,7 @@
      },
      "model": {
       "line": 2.4,
-      "fair": 3.4,
+      "fair": 3.3,
       "total": 48.1,
       "fairTotal": 48.4,
       "homeWin": null,
@@ -864,9 +864,9 @@
       "openTotal": 50.5
      },
      "model": {
-      "line": -1,
+      "line": -0.9,
       "fair": -1.4,
-      "total": 52.2,
+      "total": 52.3,
       "fairTotal": 52.5,
       "homeWin": null,
       "qualified": true,
@@ -913,7 +913,7 @@
      },
      "model": {
       "line": -6.9,
-      "fair": -5.4,
+      "fair": -5.7,
       "total": 50.6,
       "fairTotal": 48,
       "homeWin": null,
@@ -962,7 +962,7 @@
      "model": {
       "line": 14.5,
       "fair": 14.5,
-      "total": 50.9,
+      "total": 51,
       "fairTotal": 50.6,
       "homeWin": null,
       "qualified": true,
@@ -1008,7 +1008,7 @@
       "openTotal": 55.5
      },
      "model": {
-      "line": -3.8,
+      "line": -3.9,
       "fair": -3.1,
       "total": 60.5,
       "fairTotal": 58.8,
@@ -1058,7 +1058,7 @@
      "model": {
       "line": 0.4,
       "fair": 3,
-      "total": 54.8,
+      "total": 54.7,
       "fairTotal": 54.5,
       "homeWin": null,
       "qualified": true,
@@ -1105,7 +1105,7 @@
      },
      "model": {
       "line": 6.5,
-      "fair": 6.8,
+      "fair": 6.9,
       "total": 52.6,
       "fairTotal": 50.8,
       "homeWin": null,
@@ -1152,8 +1152,8 @@
       "openTotal": 50.5
      },
      "model": {
-      "line": -5.9,
-      "fair": -3.9,
+      "line": -5.8,
+      "fair": -3.8,
       "total": 49.6,
       "fairTotal": 48.7,
       "homeWin": null,
@@ -1168,18 +1168,18 @@
     {
      "id": "401856875",
      "kickoff": "2026-11-28T19:00Z",
-     "state": "in",
-     "detail": "7:12 - 4th",
+     "state": "post",
+     "detail": "Final",
      "neutral": false,
-     "completed": false,
+     "completed": true,
      "away": {
       "id": "2116",
       "abbr": "UCF",
       "name": "UCF",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2116.png",
       "rank": null,
-      "record": "6-5",
-      "score": 14
+      "record": "6-6",
+      "score": 28
      },
      "home": {
       "id": "38",
@@ -1187,7 +1187,7 @@
       "name": "Colorado",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/38.png",
       "rank": null,
-      "record": "4-7",
+      "record": "5-7",
       "score": 47
      },
      "line": {
@@ -1200,15 +1200,15 @@
       "openTotal": 50.5
      },
      "model": {
-      "line": -2.1,
-      "fair": -2.4,
-      "total": 47.2,
-      "fairTotal": 45.7,
+      "line": -2.4,
+      "fair": -2.5,
+      "total": 47.5,
+      "fairTotal": 45.8,
       "homeWin": null,
       "qualified": true,
       "gp": [
-       11,
-       11
+       12,
+       12
       ]
      },
      "best": null
@@ -1216,18 +1216,18 @@
     {
      "id": "401856878",
      "kickoff": "2026-11-28T19:00Z",
-     "state": "in",
-     "detail": "0:26 - 4th",
+     "state": "post",
+     "detail": "Final",
      "neutral": false,
-     "completed": false,
+     "completed": true,
      "away": {
       "id": "2306",
       "abbr": "KSU",
       "name": "Kansas St",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2306.png",
       "rank": null,
-      "record": "4-7",
-      "score": 13
+      "record": "4-8",
+      "score": 20
      },
      "home": {
       "id": "66",
@@ -1235,7 +1235,7 @@
       "name": "Iowa State",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/66.png",
       "rank": null,
-      "record": "5-6",
+      "record": "6-6",
       "score": 38
      },
      "line": {
@@ -1248,15 +1248,15 @@
       "openTotal": 54.5
      },
      "model": {
-      "line": -3.8,
+      "line": -4,
       "fair": -5.7,
-      "total": 51.7,
+      "total": 51.5,
       "fairTotal": 51.5,
       "homeWin": null,
       "qualified": true,
       "gp": [
-       11,
-       11
+       12,
+       12
       ]
      },
      "best": null
@@ -1297,7 +1297,7 @@
      },
      "model": {
       "line": 5.4,
-      "fair": 4.7,
+      "fair": 4.6,
       "total": 47.1,
       "fairTotal": 45.7,
       "homeWin": null,
@@ -1312,17 +1312,17 @@
     {
      "id": "401869947",
      "kickoff": "2026-11-28T19:00Z",
-     "state": "in",
-     "detail": "2:08 - 4th",
+     "state": "post",
+     "detail": "Final",
      "neutral": false,
-     "completed": false,
+     "completed": true,
      "away": {
       "id": "324",
       "abbr": "CCU",
       "name": "Coastal",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/324.png",
       "rank": null,
-      "record": "4-7",
+      "record": "4-8",
       "score": 10
      },
      "home": {
@@ -1331,7 +1331,7 @@
       "name": "James Madison",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/256.png",
       "rank": null,
-      "record": "8-3",
+      "record": "9-3",
       "score": 66
      },
      "line": {
@@ -1344,15 +1344,15 @@
       "openTotal": 55.5
      },
      "model": {
-      "line": -15,
-      "fair": -17,
-      "total": 53.7,
+      "line": -15.5,
+      "fair": -17.2,
+      "total": 54.1,
       "fairTotal": 54.4,
       "homeWin": null,
       "qualified": true,
       "gp": [
-       11,
-       11
+       12,
+       12
       ]
      },
      "best": null
@@ -1360,17 +1360,17 @@
     {
      "id": "401869959",
      "kickoff": "2026-11-28T19:00Z",
-     "state": "in",
-     "detail": "0:51 - 4th",
+     "state": "post",
+     "detail": "Final",
      "neutral": false,
-     "completed": false,
+     "completed": true,
      "away": {
       "id": "309",
       "abbr": "UL",
       "name": "Louisiana",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/309.png",
       "rank": null,
-      "record": "8-3",
+      "record": "9-3",
       "score": 40
      },
      "home": {
@@ -1379,8 +1379,8 @@
       "name": "Georgia St",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2247.png",
       "rank": null,
-      "record": "5-6",
-      "score": 31
+      "record": "5-7",
+      "score": 38
      },
      "line": {
       "spread": 4.5,
@@ -1394,13 +1394,13 @@
      "model": {
       "line": 2.1,
       "fair": 4.1,
-      "total": 54.6,
+      "total": 54.9,
       "fairTotal": 53.7,
       "homeWin": null,
       "qualified": true,
       "gp": [
-       11,
-       11
+       12,
+       12
       ]
      },
      "best": null
@@ -1408,17 +1408,17 @@
     {
      "id": "401871063",
      "kickoff": "2026-11-28T19:00Z",
-     "state": "in",
-     "detail": "6:58 - 4th",
+     "state": "post",
+     "detail": "Final",
      "neutral": false,
-     "completed": false,
+     "completed": true,
      "away": {
       "id": "2335",
       "abbr": "LIB",
       "name": "Liberty",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2335.png",
       "rank": null,
-      "record": "10-1",
+      "record": "11-1",
       "score": 52
      },
      "home": {
@@ -1427,7 +1427,7 @@
       "name": "Missouri St",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2623.png",
       "rank": null,
-      "record": "4-7",
+      "record": "4-8",
       "score": 29
      },
      "line": {
@@ -1440,15 +1440,15 @@
       "openTotal": 51.5
      },
      "model": {
-      "line": 13.3,
-      "fair": 18.4,
-      "total": 52.1,
-      "fairTotal": 53.3,
+      "line": 13.5,
+      "fair": 18.6,
+      "total": 52.8,
+      "fairTotal": 53.4,
       "homeWin": null,
       "qualified": true,
       "gp": [
-       11,
-       11
+       12,
+       12
       ]
      },
      "best": null
@@ -1456,18 +1456,18 @@
     {
      "id": "401871082",
      "kickoff": "2026-11-28T19:00Z",
-     "state": "in",
-     "detail": "5:06 - 4th",
+     "state": "post",
+     "detail": "Final",
      "neutral": false,
-     "completed": false,
+     "completed": true,
      "away": {
       "id": "2534",
       "abbr": "SHSU",
       "name": "Sam Houston",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2534.png",
       "rank": null,
-      "record": "1-10",
-      "score": 10
+      "record": "1-11",
+      "score": 16
      },
      "home": {
       "id": "2229",
@@ -1475,7 +1475,7 @@
       "name": "FIU",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2229.png",
       "rank": null,
-      "record": "4-7",
+      "record": "5-7",
       "score": 28
      },
      "line": {
@@ -1495,8 +1495,8 @@
       "homeWin": null,
       "qualified": true,
       "gp": [
-       11,
-       11
+       12,
+       12
       ]
      },
      "best": null
@@ -1504,18 +1504,18 @@
     {
      "id": "401871083",
      "kickoff": "2026-11-28T19:00Z",
-     "state": "in",
-     "detail": "2:16 - 4th",
+     "state": "post",
+     "detail": "Final",
      "neutral": false,
-     "completed": false,
+     "completed": true,
      "away": {
       "id": "166",
       "abbr": "NMSU",
       "name": "New Mexico St",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/166.png",
       "rank": null,
-      "record": "3-8",
-      "score": 28
+      "record": "3-9",
+      "score": 35
      },
      "home": {
       "id": "2393",
@@ -1523,7 +1523,7 @@
       "name": "MTSU",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2393.png",
       "rank": null,
-      "record": "6-5",
+      "record": "7-5",
       "score": 49
      },
      "line": {
@@ -1536,15 +1536,15 @@
       "openTotal": 52.5
      },
      "model": {
-      "line": -3,
+      "line": -3.2,
       "fair": -3,
-      "total": 50.8,
-      "fairTotal": 51.4,
+      "total": 51.3,
+      "fairTotal": 51.5,
       "homeWin": null,
       "qualified": true,
       "gp": [
-       11,
-       11
+       12,
+       12
       ]
      },
      "best": null
@@ -1552,18 +1552,18 @@
     {
      "id": "401858317",
      "kickoff": "2026-11-28T20:00Z",
-     "state": "in",
-     "detail": "Halftime",
+     "state": "post",
+     "detail": "Final",
      "neutral": false,
-     "completed": false,
+     "completed": true,
      "away": {
       "id": "258",
       "abbr": "UVA",
       "name": "Virginia",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
       "rank": null,
-      "record": "6-5",
-      "score": 9
+      "record": "7-5",
+      "score": 37
      },
      "home": {
       "id": "259",
@@ -1571,8 +1571,8 @@
       "name": "Virginia Tech",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png",
       "rank": null,
-      "record": "6-5",
-      "score": 7
+      "record": "6-6",
+      "score": 13
      },
      "line": {
       "spread": -1.5,
@@ -1584,15 +1584,15 @@
       "openTotal": 53.5
      },
      "model": {
-      "line": -3.4,
-      "fair": -1.8,
+      "line": -2.9,
+      "fair": -1.7,
       "total": 49.8,
-      "fairTotal": 49.6,
+      "fairTotal": 49.5,
       "homeWin": null,
       "qualified": true,
       "gp": [
-       11,
-       11
+       12,
+       12
       ]
      },
      "best": null
@@ -1600,17 +1600,17 @@
     {
      "id": "401869939",
      "kickoff": "2026-11-28T20:00Z",
-     "state": "in",
-     "detail": "14:05 - 4th",
+     "state": "post",
+     "detail": "Final",
      "neutral": false,
-     "completed": false,
+     "completed": true,
      "away": {
       "id": "2653",
       "abbr": "TROY",
       "name": "Troy",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2653.png",
       "rank": null,
-      "record": "4-7",
+      "record": "4-8",
       "score": 7
      },
      "home": {
@@ -1619,8 +1619,8 @@
       "name": "Arkansas St",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2032.png",
       "rank": null,
-      "record": "4-7",
-      "score": 7
+      "record": "5-7",
+      "score": 21
      },
      "line": {
       "spread": -3.5,
@@ -1632,15 +1632,15 @@
       "openTotal": 46.5
      },
      "model": {
-      "line": -4.4,
-      "fair": -3.6,
-      "total": 50.7,
-      "fairTotal": 48,
+      "line": -4.5,
+      "fair": -3.7,
+      "total": 50.2,
+      "fairTotal": 47.9,
       "homeWin": null,
       "qualified": true,
       "gp": [
-       11,
-       11
+       12,
+       12
       ]
      },
      "best": null
@@ -1648,18 +1648,18 @@
     {
      "id": "401856764",
      "kickoff": "2026-11-28T20:10Z",
-     "state": "in",
-     "detail": "11:49 - 3rd",
+     "state": "post",
+     "detail": "Final",
      "neutral": false,
-     "completed": false,
+     "completed": true,
      "away": {
       "id": "2579",
       "abbr": "SC",
       "name": "South Carolina",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png",
       "rank": null,
-      "record": "6-5",
-      "score": 10
+      "record": "6-6",
+      "score": 17
      },
      "home": {
       "id": "228",
@@ -1667,8 +1667,8 @@
       "name": "Clemson",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/228.png",
       "rank": null,
-      "record": "7-4",
-      "score": 7
+      "record": "8-4",
+      "score": 21
      },
      "line": {
       "spread": 7,
@@ -1681,14 +1681,14 @@
      },
      "model": {
       "line": 2.4,
-      "fair": 6,
-      "total": 47.3,
+      "fair": 6.3,
+      "total": 47.2,
       "fairTotal": 44.1,
       "homeWin": null,
       "qualified": true,
       "gp": [
-       11,
-       11
+       12,
+       12
       ]
      },
      "best": null
@@ -1697,7 +1697,7 @@
      "id": "401856760",
      "kickoff": "2026-11-28T20:30Z",
      "state": "in",
-     "detail": "1:37 - 2nd",
+     "detail": "2:00 - 4th",
      "neutral": false,
      "completed": false,
      "away": {
@@ -1716,7 +1716,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
       "rank": 1,
       "record": "10-1",
-      "score": 28
+      "score": 56
      },
      "line": {
       "spread": -37.5,
@@ -1728,8 +1728,8 @@
       "openTotal": 55.5
      },
      "model": {
-      "line": -32,
-      "fair": -36.6,
+      "line": -32.1,
+      "fair": -36.7,
       "total": 54,
       "fairTotal": 55.3,
       "homeWin": null,
@@ -1745,7 +1745,7 @@
      "id": "401856876",
      "kickoff": "2026-11-28T20:30Z",
      "state": "in",
-     "detail": "0:04 - 2nd",
+     "detail": "5:16 - 4th",
      "neutral": false,
      "completed": false,
      "away": {
@@ -1764,7 +1764,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
       "rank": 10,
       "record": "9-2",
-      "score": 14
+      "score": 42
      },
      "line": {
       "spread": -17.5,
@@ -1777,8 +1777,8 @@
      },
      "model": {
       "line": -14.2,
-      "fair": -16.9,
-      "total": 53,
+      "fair": -17,
+      "total": 52.9,
       "fairTotal": 53.4,
       "homeWin": null,
       "qualified": true,
@@ -1793,7 +1793,7 @@
      "id": "401858312",
      "kickoff": "2026-11-28T20:30Z",
      "state": "in",
-     "detail": "End of 2nd",
+     "detail": "2:00 - 4th",
      "neutral": false,
      "completed": false,
      "away": {
@@ -1812,7 +1812,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
       "rank": 8,
       "record": "10-1",
-      "score": 10
+      "score": 31
      },
      "line": {
       "spread": -14,
@@ -1825,7 +1825,7 @@
      },
      "model": {
       "line": -9.4,
-      "fair": -13.2,
+      "fair": -13.3,
       "total": 52.6,
       "fairTotal": 54.2,
       "homeWin": null,
@@ -1841,7 +1841,7 @@
      "id": "401858316",
      "kickoff": "2026-11-28T20:30Z",
      "state": "in",
-     "detail": "End of 2nd",
+     "detail": "2:59 - 4th",
      "neutral": false,
      "completed": false,
      "away": {
@@ -1851,7 +1851,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2567.png",
       "rank": null,
       "record": "7-4",
-      "score": 17
+      "score": 34
      },
      "home": {
       "id": "24",
@@ -1860,7 +1860,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/24.png",
       "rank": null,
       "record": "6-5",
-      "score": 14
+      "score": 29
      },
      "line": {
       "spread": 7,
@@ -1889,7 +1889,7 @@
      "id": "401858539",
      "kickoff": "2026-11-28T20:30Z",
      "state": "in",
-     "detail": "0:30 - 2nd",
+     "detail": "2:00 - 4th",
      "neutral": false,
      "completed": false,
      "away": {
@@ -1899,7 +1899,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
       "rank": null,
       "record": "6-5",
-      "score": 3
+      "score": 24
      },
      "home": {
       "id": "120",
@@ -1908,7 +1908,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/120.png",
       "rank": null,
       "record": "4-7",
-      "score": 23
+      "score": 26
      },
      "line": {
       "spread": 9.5,
@@ -1920,7 +1920,7 @@
       "openTotal": 49.5
      },
      "model": {
-      "line": 9,
+      "line": 9.1,
       "fair": 9.4,
       "total": 50.6,
       "fairTotal": 48,
@@ -1937,7 +1937,7 @@
      "id": "401858543",
      "kickoff": "2026-11-28T20:30Z",
      "state": "in",
-     "detail": "0:21 - 2nd",
+     "detail": "3:44 - 4th",
      "neutral": false,
      "completed": false,
      "away": {
@@ -1947,7 +1947,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
       "rank": 15,
       "record": "8-3",
-      "score": 28
+      "score": 45
      },
      "home": {
       "id": "26",
@@ -1956,7 +1956,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
       "rank": 9,
       "record": "10-1",
-      "score": 3
+      "score": 10
      },
      "line": {
       "spread": 4,
@@ -1968,8 +1968,8 @@
       "openTotal": 55.5
      },
      "model": {
-      "line": 1.1,
-      "fair": 3.8,
+      "line": 1.2,
+      "fair": 3.6,
       "total": 51.2,
       "fairTotal": 46.4,
       "homeWin": null,
@@ -1985,7 +1985,7 @@
      "id": "401862839",
      "kickoff": "2026-11-28T20:30Z",
      "state": "in",
-     "detail": "1:10 - 2nd",
+     "detail": "2:00 - 4th",
      "neutral": false,
      "completed": false,
      "away": {
@@ -1995,7 +1995,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2655.png",
       "rank": null,
       "record": "6-5",
-      "score": 10
+      "score": 24
      },
      "home": {
       "id": "58",
@@ -2004,7 +2004,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/58.png",
       "rank": null,
       "record": "6-5",
-      "score": 17
+      "score": 27
      },
      "line": {
       "spread": -7,
@@ -2033,7 +2033,7 @@
      "id": "401864550",
      "kickoff": "2026-11-28T20:30Z",
      "state": "in",
-     "detail": "Halftime",
+     "detail": "2:44 - 4th",
      "neutral": false,
      "completed": false,
      "away": {
@@ -2043,7 +2043,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2638.png",
       "rank": null,
       "record": "1-10",
-      "score": 7
+      "score": 24
      },
      "home": {
       "id": "2459",
@@ -2052,7 +2052,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2459.png",
       "rank": null,
       "record": "0-11",
-      "score": 24
+      "score": 31
      },
      "line": {
       "spread": -5.5,
@@ -2081,7 +2081,7 @@
      "id": "401866475",
      "kickoff": "2026-11-28T20:30Z",
      "state": "in",
-     "detail": "Halftime",
+     "detail": "0:01 - 4th",
      "neutral": false,
      "completed": false,
      "away": {
@@ -2091,7 +2091,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/113.png",
       "rank": null,
       "record": "5-6",
-      "score": 10
+      "score": 16
      },
      "home": {
       "id": "189",
@@ -2100,7 +2100,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/189.png",
       "rank": null,
       "record": "3-8",
-      "score": 7
+      "score": 13
      },
      "line": {
       "spread": -4,
@@ -2113,7 +2113,7 @@
      },
      "model": {
       "line": -3.1,
-      "fair": -3.8,
+      "fair": -3.9,
       "total": 43.3,
       "fairTotal": 40.1,
       "homeWin": null,
@@ -2129,7 +2129,7 @@
      "id": "401871062",
      "kickoff": "2026-11-28T20:30Z",
      "state": "in",
-     "detail": "0:21 - 2nd",
+     "detail": "3:17 - 4th",
      "neutral": false,
      "completed": false,
      "away": {
@@ -2139,7 +2139,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/55.png",
       "rank": null,
       "record": "8-3",
-      "score": 21
+      "score": 28
      },
      "home": {
       "id": "48",
@@ -2148,7 +2148,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/48.png",
       "rank": null,
       "record": "6-5",
-      "score": 0
+      "score": 14
      },
      "line": {
       "spread": -3,
@@ -2161,8 +2161,8 @@
      },
      "model": {
       "line": -0.3,
-      "fair": -2.5,
-      "total": 55.1,
+      "fair": -2.6,
+      "total": 54.9,
       "fairTotal": 57.1,
       "homeWin": null,
       "qualified": true,
@@ -2177,7 +2177,7 @@
      "id": "401862843",
      "kickoff": "2026-11-28T21:00Z",
      "state": "in",
-     "detail": "4:42 - 2nd",
+     "detail": "8:45 - 4th",
      "neutral": false,
      "completed": false,
      "away": {
@@ -2196,7 +2196,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/249.png",
       "rank": null,
       "record": "7-4",
-      "score": 3
+      "score": 23
      },
      "line": {
       "spread": -3,
@@ -2225,7 +2225,7 @@
      "id": "401856763",
      "kickoff": "2026-11-28T21:15Z",
      "state": "in",
-     "detail": "End of 1st",
+     "detail": "0:29 - 3rd",
      "neutral": false,
      "completed": false,
      "away": {
@@ -2235,7 +2235,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png",
       "rank": 17,
       "record": "7-4",
-      "score": 0
+      "score": 24
      },
      "home": {
       "id": "142",
@@ -2244,7 +2244,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
       "rank": 23,
       "record": "7-4",
-      "score": 17
+      "score": 20
      },
      "line": {
       "spread": 1.5,
@@ -2257,7 +2257,7 @@
      },
      "model": {
       "line": -0.5,
-      "fair": 1.1,
+      "fair": 1.2,
       "total": 44.2,
       "fairTotal": 42.8,
       "homeWin": null,
@@ -2273,7 +2273,7 @@
      "id": "401858542",
      "kickoff": "2026-11-28T21:15Z",
      "state": "in",
-     "detail": "12:50 - 2nd",
+     "detail": "1:42 - 3rd",
      "neutral": false,
      "completed": false,
      "away": {
@@ -2283,7 +2283,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
       "rank": null,
       "record": "3-8",
-      "score": 3
+      "score": 11
      },
      "home": {
       "id": "164",
@@ -2292,7 +2292,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/164.png",
       "rank": null,
       "record": "3-8",
-      "score": 7
+      "score": 14
      },
      "line": {
       "spread": 2.5,
@@ -2320,8 +2320,8 @@
     {
      "id": "401860926",
      "kickoff": "2026-11-28T23:00Z",
-     "state": "pre",
-     "detail": "11/28 - 6:00 PM EST",
+     "state": "in",
+     "detail": "0:30 - 1st",
      "neutral": false,
      "completed": false,
      "away": {
@@ -2331,7 +2331,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
       "rank": null,
       "record": "9-2",
-      "score": 0
+      "score": 7
      },
      "home": {
       "id": "36",
@@ -2340,22 +2340,22 @@
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/36.png",
       "rank": null,
       "record": "3-8",
-      "score": 0
+      "score": 21
      },
      "line": {
       "spread": 21.5,
       "total": 77.5,
       "mlHome": 1000,
       "mlAway": -1800,
-      "provider": "Draft Kings",
+      "provider": "DraftKings",
       "openSpread": 21,
       "openTotal": 75.5
      },
      "model": {
-      "line": 17.3,
-      "fair": 20.9,
-      "total": 67.9,
-      "fairTotal": 76.1,
+      "line": 18.1,
+      "fair": 21,
+      "total": 70.4,
+      "fairTotal": 76.4,
       "homeWin": null,
       "qualified": true,
       "gp": [
@@ -2363,18 +2363,13 @@
        11
       ]
      },
-     "best": {
-      "label": "Under 77.5",
-      "ev": 0.0125,
-      "win": 0.535,
-      "market": "total"
-     }
+     "best": null
     },
     {
      "id": "401856877",
      "kickoff": "2026-11-28T23:15Z",
-     "state": "pre",
-     "detail": "11/28 - 6:15 PM EST",
+     "state": "in",
+     "detail": "6:45 - 1st",
      "neutral": false,
      "completed": false,
      "away": {
@@ -2384,7 +2379,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2305.png",
       "rank": null,
       "record": "4-7",
-      "score": 0
+      "score": 6
      },
      "home": {
       "id": "197",
@@ -2400,28 +2395,23 @@
       "total": 65.5,
       "mlHome": -225,
       "mlAway": 185,
-      "provider": "Draft Kings",
+      "provider": "DraftKings",
       "openSpread": -6.5,
       "openTotal": 67.5
      },
      "model": {
-      "line": -9.6,
-      "fair": -6.6,
-      "total": 62.1,
-      "fairTotal": 65,
-      "homeWin": 0.676,
+      "line": -8.7,
+      "fair": -6.4,
+      "total": 63,
+      "fairTotal": 65.1,
+      "homeWin": null,
       "qualified": true,
       "gp": [
        11,
        11
       ]
      },
-     "best": {
-      "label": "OKST -6",
-      "ev": -0.0094,
-      "win": 0.501,
-      "market": "spread"
-     }
+     "best": null
     },
     {
      "id": "401860929",
@@ -2451,18 +2441,18 @@
      "line": {
       "spread": -3.5,
       "total": 46.5,
-      "mlHome": -162,
-      "mlAway": 136,
-      "provider": "Draft Kings",
+      "mlHome": -170,
+      "mlAway": 142,
+      "provider": "DraftKings",
       "openSpread": 3,
       "openTotal": 46.5
      },
      "model": {
-      "line": -2.6,
-      "fair": -3.2,
-      "total": 48.2,
-      "fairTotal": 46.8,
-      "homeWin": 0.585,
+      "line": -2.7,
+      "fair": -3.4,
+      "total": 47.5,
+      "fairTotal": 46.6,
+      "homeWin": 0.601,
       "qualified": true,
       "gp": [
        11,
@@ -2470,10 +2460,10 @@
       ]
      },
      "best": {
-      "label": "SDSU ML",
-      "ev": -0.0209,
-      "win": 0.415,
-      "market": "ml"
+      "label": "WSU -3.5",
+      "ev": -0.0159,
+      "win": 0.497,
+      "market": "spread"
      }
     },
     {
@@ -2503,18 +2493,18 @@
      },
      "line": {
       "spread": 13.5,
-      "total": 43.5,
+      "total": 42.5,
       "mlHome": 410,
       "mlAway": -550,
-      "provider": "Draft Kings",
+      "provider": "DraftKings",
       "openSpread": 3,
       "openTotal": 57.5
      },
      "model": {
       "line": 7.4,
-      "fair": 12.3,
+      "fair": 12.6,
       "total": 48,
-      "fairTotal": 44.2,
+      "fairTotal": 43.3,
       "homeWin": null,
       "qualified": true,
       "gp": [
@@ -2524,8 +2514,8 @@
      },
      "best": {
       "label": "VAN +13.5",
-      "ev": 0.0133,
-      "win": 0.531,
+      "ev": -0.0021,
+      "win": 0.523,
       "market": "spread"
      }
     },
@@ -2556,18 +2546,18 @@
      },
      "line": {
       "spread": -23.5,
-      "total": 52.5,
+      "total": 53.5,
       "mlHome": -2400,
       "mlAway": 1200,
-      "provider": "Draft Kings",
+      "provider": "DraftKings",
       "openSpread": -22.5,
       "openTotal": 52.5
      },
      "model": {
-      "line": -22.8,
+      "line": -22.9,
       "fair": -23.4,
       "total": 53.5,
-      "fairTotal": 52.7,
+      "fairTotal": 53.5,
       "homeWin": null,
       "qualified": true,
       "gp": [
@@ -2577,8 +2567,8 @@
      },
      "best": {
       "label": "PUR +23.5",
-      "ev": -0.0309,
-      "win": 0.503,
+      "ev": -0.0324,
+      "win": 0.502,
       "market": "spread"
      }
     },
@@ -2608,19 +2598,19 @@
       "score": 0
      },
      "line": {
-      "spread": -14,
-      "total": 51.5,
-      "mlHome": -650,
-      "mlAway": 470,
-      "provider": "Draft Kings",
+      "spread": -12.5,
+      "total": 52.5,
+      "mlHome": -535,
+      "mlAway": 400,
+      "provider": "DraftKings",
       "openSpread": -10,
       "openTotal": 52.5
      },
      "model": {
       "line": -12.6,
-      "fair": -13.7,
+      "fair": -12.5,
       "total": 53.8,
-      "fairTotal": 51.8,
+      "fairTotal": 52.7,
       "homeWin": null,
       "qualified": true,
       "gp": [
@@ -2629,10 +2619,10 @@
       ]
      },
      "best": {
-      "label": "AUB +14",
-      "ev": -0.0198,
-      "win": 0.496,
-      "market": "spread"
+      "label": "Over 52.5",
+      "ev": -0.0367,
+      "win": 0.505,
+      "market": "total"
      }
     },
     {
@@ -2665,16 +2655,16 @@
       "total": 47.5,
       "mlHome": 280,
       "mlAway": -355,
-      "provider": "Draft Kings",
+      "provider": "DraftKings",
       "openSpread": -7.5,
       "openTotal": 47.5
      },
      "model": {
-      "line": 6.2,
-      "fair": 8.5,
+      "line": 6.1,
+      "fair": 9,
       "total": 51.2,
       "fairTotal": 48.1,
-      "homeWin": 0.273,
+      "homeWin": 0.262,
       "qualified": true,
       "gp": [
        11,
@@ -2682,10 +2672,10 @@
       ]
      },
      "best": {
-      "label": "CAL ML",
-      "ev": 0.0379,
-      "win": 0.273,
-      "market": "ml"
+      "label": "CAL +9.5",
+      "ev": 0.0007,
+      "win": 0.513,
+      "market": "spread"
      }
     },
     {
@@ -2716,16 +2706,16 @@
      "line": {
       "spread": -13.5,
       "total": 51.5,
-      "mlHome": -600,
-      "mlAway": 440,
-      "provider": "Draft Kings",
+      "mlHome": -575,
+      "mlAway": 425,
+      "provider": "DraftKings",
       "openSpread": -15.5,
       "openTotal": 54.5
      },
      "model": {
       "line": -12.5,
-      "fair": -13.4,
-      "total": 49.1,
+      "fair": -13.3,
+      "total": 49,
       "fairTotal": 51.1,
       "homeWin": null,
       "qualified": true,
@@ -2736,8 +2726,8 @@
      },
      "best": {
       "label": "WASH +13.5",
-      "ev": -0.0053,
-      "win": 0.502,
+      "ev": -0.0296,
+      "win": 0.504,
       "market": "spread"
      }
     },
@@ -2771,14 +2761,14 @@
       "total": 52.5,
       "mlHome": -325,
       "mlAway": 260,
-      "provider": "Draft Kings",
+      "provider": "DraftKings",
       "openSpread": -4.5,
       "openTotal": 52.5
      },
      "model": {
       "line": -11,
-      "fair": -9.6,
-      "total": 51.6,
+      "fair": -9.7,
+      "total": 51.5,
       "fairTotal": 52.4,
       "homeWin": null,
       "qualified": true,
@@ -2789,7 +2779,7 @@
      },
      "best": {
       "label": "Under 52.5",
-      "ev": -0.0308,
+      "ev": -0.0304,
       "win": 0.503,
       "market": "total"
      }
@@ -2820,20 +2810,20 @@
       "score": 0
      },
      "line": {
-      "spread": -4.5,
+      "spread": -4,
       "total": 44.5,
-      "mlHome": -198,
-      "mlAway": 164,
-      "provider": "Draft Kings",
+      "mlHome": -192,
+      "mlAway": 160,
+      "provider": "DraftKings",
       "openSpread": -4.5,
       "openTotal": 45.5
      },
      "model": {
       "line": -7.9,
-      "fair": -5,
-      "total": 48,
+      "fair": -4.6,
+      "total": 48.1,
       "fairTotal": 45,
-      "homeWin": 0.649,
+      "homeWin": 0.645,
       "qualified": true,
       "gp": [
        11,
@@ -2841,10 +2831,10 @@
       ]
      },
      "best": {
-      "label": "Over 44.5",
-      "ev": -0.0209,
-      "win": 0.513,
-      "market": "total"
+      "label": "UNLV -4",
+      "ev": -0.0166,
+      "win": 0.502,
+      "market": "spread"
      }
     },
     {
@@ -2877,16 +2867,16 @@
       "total": 56.5,
       "mlHome": -162,
       "mlAway": 136,
-      "provider": "Draft Kings",
+      "provider": "DraftKings",
       "openSpread": -4.5,
       "openTotal": 54.5
      },
      "model": {
-      "line": -6.3,
+      "line": -6.2,
       "fair": -3.9,
       "total": 56.2,
       "fairTotal": 56.5,
-      "homeWin": 0.604,
+      "homeWin": 0.603,
       "qualified": true,
       "gp": [
        11,
@@ -2895,8 +2885,8 @@
      },
      "best": {
       "label": "HOU -3.5",
-      "ev": -0.0022,
-      "win": 0.511,
+      "ev": -0.0043,
+      "win": 0.51,
       "market": "spread"
      }
     },
@@ -2930,16 +2920,16 @@
       "total": 53.5,
       "mlHome": 235,
       "mlAway": -290,
-      "provider": "Draft Kings",
+      "provider": "DraftKings",
       "openSpread": 7.5,
       "openTotal": 53.5
      },
      "model": {
       "line": 5,
       "fair": 7.1,
-      "total": 57.3,
-      "fairTotal": 54.1,
-      "homeWin": 0.295,
+      "total": 57.1,
+      "fairTotal": 54,
+      "homeWin": 0.294,
       "qualified": true,
       "gp": [
        11,
@@ -2948,7 +2938,7 @@
      },
      "best": {
       "label": "TXST -7.5",
-      "ev": -0.0091,
+      "ev": -0.0088,
       "win": 0.491,
       "market": "spread"
      }
@@ -2983,16 +2973,16 @@
       "total": 59.5,
       "mlHome": -120,
       "mlAway": 100,
-      "provider": "Draft Kings",
+      "provider": "DraftKings",
       "openSpread": -1.5,
       "openTotal": 56.5
      },
      "model": {
-      "line": -1.2,
-      "fair": -1.5,
-      "total": 55.2,
-      "fairTotal": 58.9,
-      "homeWin": 0.521,
+      "line": -1.1,
+      "fair": -1.4,
+      "total": 54.8,
+      "fairTotal": 58.8,
+      "homeWin": 0.52,
       "qualified": true,
       "gp": [
        11,
@@ -3001,8 +2991,8 @@
      },
      "best": {
       "label": "Under 59.5",
-      "ev": -0.0362,
-      "win": 0.516,
+      "ev": -0.0336,
+      "win": 0.517,
       "market": "total"
      }
     },
@@ -3036,14 +3026,14 @@
       "total": 39.5,
       "mlHome": -575,
       "mlAway": 425,
-      "provider": "Draft Kings",
+      "provider": "DraftKings",
       "openSpread": -14.5,
       "openTotal": 44.5
      },
      "model": {
       "line": -15.5,
       "fair": -13.8,
-      "total": 47,
+      "total": 47.1,
       "fairTotal": 40.6,
       "homeWin": null,
       "qualified": true,
@@ -3054,19 +3044,19 @@
      },
      "best": {
       "label": "Over 39.5",
-      "ev": -0.0018,
+      "ev": -0.0016,
       "win": 0.527,
       "market": "total"
      }
     }
    ],
    "params": {
-    "a": 0.105,
+    "a": 0.103,
     "w": 0.15,
-    "at": 0.105,
+    "at": 0.103,
     "wt": 0.15,
-    "k": -0.031,
-    "n": 567
+    "k": 0,
+    "n": 577
    }
   },
   "nfl": {
@@ -3078,7 +3068,7 @@
    "publishAt": "2026-11-29T15:00:00.000Z",
    "publishedAt": null,
    "missed": false,
-   "linesAsOf": "2026-11-28T22:06:19.244Z",
+   "linesAsOf": "2026-11-28T23:45:35.149Z",
    "lockMode": null,
    "picks": [],
    "parlays": [],
@@ -3097,11 +3087,11 @@
      "market": "ml",
      "side": "home",
      "line": 0,
-     "price": 285,
-     "oppPrice": -356,
-     "win": 0.2724,
+     "price": 279,
+     "oppPrice": -346,
+     "win": 0.2768,
      "push": 0,
-     "ev": 0.0489,
+     "ev": 0.049,
      "tier": "crown",
      "units": 0.5,
      "modelLine": 0.8,
@@ -3114,7 +3104,7 @@
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "linesAsOf": "2026-11-28T22:06:19.244Z"
+     "linesAsOf": "2026-11-28T23:45:35.149Z"
     },
     {
      "id": "nfl-2026-11-29:401873088:ml:home",
@@ -3130,11 +3120,11 @@
      "market": "ml",
      "side": "home",
      "line": 0,
-     "price": 218,
-     "oppPrice": -263,
-     "win": 0.3294,
+     "price": 212,
+     "oppPrice": -255,
+     "win": 0.3355,
      "push": 0,
-     "ev": 0.0476,
+     "ev": 0.0468,
      "tier": "crown",
      "units": 0.5,
      "modelLine": -0.6,
@@ -3147,17 +3137,17 @@
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "linesAsOf": "2026-11-28T22:06:19.244Z"
+     "linesAsOf": "2026-11-28T23:45:35.149Z"
     }
    ],
    "previewParlays": [
     {
      "type": "hail-mary",
      "units": 0.5,
-     "dec": 75.167,
-     "price": 7417,
-     "prob": 0.0159,
-     "ev": 0.1926,
+     "dec": 78.398,
+     "price": 7740,
+     "prob": 0.0153,
+     "ev": 0.1976,
      "legs": [
       {
        "gameId": "401873093",
@@ -3174,9 +3164,9 @@
        "market": "ml",
        "side": "home",
        "line": 0,
-       "price": 285,
+       "price": 279,
        "label": "ARI ML",
-       "win": 0.2724,
+       "win": 0.2768,
        "matchup": "WSH @ ARI"
       },
       {
@@ -3184,20 +3174,20 @@
        "market": "ml",
        "side": "home",
        "line": 0,
-       "price": 218,
+       "price": 212,
        "label": "IND ML",
-       "win": 0.3294,
+       "win": 0.3355,
        "matchup": "NYG @ IND"
       },
       {
-       "gameId": "401873089",
+       "gameId": "401873086",
        "market": "ml",
-       "side": "home",
+       "side": "away",
        "line": 0,
-       "price": 213,
-       "label": "MIA ML",
-       "win": 0.3262,
-       "matchup": "NYJ @ MIA"
+       "price": 238,
+       "label": "LV ML",
+       "win": 0.3035,
+       "matchup": "LV @ CLE"
       }
      ],
      "id": "nfl-2026-11-29:hail-mary",
@@ -3235,20 +3225,20 @@
       "score": 0
      },
      "line": {
-      "spread": -7,
+      "spread": -6.5,
       "total": 41.5,
-      "mlHome": -309,
-      "mlAway": 252,
-      "provider": "Draft Kings",
+      "mlHome": -300,
+      "mlAway": 245,
+      "provider": "DraftKings",
       "openSpread": -4.5,
       "openTotal": 43.5
      },
      "model": {
       "line": -3.6,
-      "fair": -6.4,
+      "fair": -6,
       "total": 42.2,
       "fairTotal": 41.6,
-      "homeWin": null,
+      "homeWin": 0.709,
       "qualified": true,
       "gp": [
        10,
@@ -3256,10 +3246,10 @@
       ]
      },
      "best": {
-      "label": "ATL ML",
-      "ev": 0.012,
-      "win": 0.288,
-      "market": "ml"
+      "label": "ATL +6.5",
+      "ev": 0.0043,
+      "win": 0.514,
+      "market": "spread"
      }
     },
     {
@@ -3292,7 +3282,7 @@
       "total": 47.5,
       "mlHome": -330,
       "mlAway": 265,
-      "provider": "Draft Kings",
+      "provider": "DraftKings",
       "openSpread": -1.5,
       "openTotal": 45.5
      },
@@ -3309,10 +3299,10 @@
       ]
      },
      "best": {
-      "label": "Under 47.5",
-      "ev": -0.0193,
-      "win": 0.52,
-      "market": "total"
+      "label": "BAL +6.5",
+      "ev": -0.0121,
+      "win": 0.506,
+      "market": "spread"
      }
     },
     {
@@ -3343,9 +3333,9 @@
      "line": {
       "spread": -9.5,
       "total": 48.5,
-      "mlHome": -549,
-      "mlAway": 417,
-      "provider": "Draft Kings",
+      "mlHome": -547,
+      "mlAway": 416,
+      "provider": "DraftKings",
       "openSpread": -6.5,
       "openTotal": 48.5
      },
@@ -3396,9 +3386,9 @@
      "line": {
       "spread": 5.5,
       "total": 41.5,
-      "mlHome": 218,
-      "mlAway": -263,
-      "provider": "Draft Kings",
+      "mlHome": 212,
+      "mlAway": -255,
+      "provider": "DraftKings",
       "openSpread": -2.5,
       "openTotal": 47.5
      },
@@ -3407,7 +3397,7 @@
       "fair": 4.5,
       "total": 43.5,
       "fairTotal": 41.8,
-      "homeWin": 0.329,
+      "homeWin": 0.336,
       "qualified": true,
       "gp": [
        10,
@@ -3416,8 +3406,8 @@
      },
      "best": {
       "label": "IND ML",
-      "ev": 0.0476,
-      "win": 0.329,
+      "ev": 0.0468,
+      "win": 0.336,
       "market": "ml"
      }
     },
@@ -3449,9 +3439,9 @@
      "line": {
       "spread": 5.5,
       "total": 39.5,
-      "mlHome": 213,
-      "mlAway": -259,
-      "provider": "Draft Kings",
+      "mlHome": 212,
+      "mlAway": -258,
+      "provider": "DraftKings",
       "openSpread": -1.5,
       "openTotal": 41.5
      },
@@ -3460,7 +3450,7 @@
       "fair": 4.8,
       "total": 41.1,
       "fairTotal": 39.7,
-      "homeWin": 0.326,
+      "homeWin": 0.327,
       "qualified": true,
       "gp": [
        11,
@@ -3469,8 +3459,8 @@
      },
      "best": {
       "label": "MIA ML",
-      "ev": 0.021,
-      "win": 0.326,
+      "ev": 0.0207,
+      "win": 0.327,
       "market": "ml"
      }
     },
@@ -3502,9 +3492,9 @@
      "line": {
       "spread": -14,
       "total": 48.5,
-      "mlHome": -960,
-      "mlAway": 640,
-      "provider": "Draft Kings",
+      "mlHome": -920,
+      "mlAway": 620,
+      "provider": "DraftKings",
       "openSpread": -5.5,
       "openTotal": 45.5
      },
@@ -3555,9 +3545,9 @@
      "line": {
       "spread": 3,
       "total": 35.5,
-      "mlHome": 130,
-      "mlAway": -154,
-      "provider": "Draft Kings",
+      "mlHome": 133,
+      "mlAway": -157,
+      "provider": "DraftKings",
       "openSpread": -2.5,
       "openTotal": 45.5
      },
@@ -3566,7 +3556,7 @@
       "fair": 2.7,
       "total": 44.6,
       "fairTotal": 36.9,
-      "homeWin": 0.426,
+      "homeWin": 0.421,
       "qualified": true,
       "gp": [
        10,
@@ -3608,9 +3598,9 @@
      "line": {
       "spread": 1.5,
       "total": 41.5,
-      "mlHome": 101,
-      "mlAway": -119,
-      "provider": "Draft Kings",
+      "mlHome": 103,
+      "mlAway": -122,
+      "provider": "DraftKings",
       "openSpread": -1.5,
       "openTotal": 46.5
      },
@@ -3619,7 +3609,7 @@
       "fair": 1,
       "total": 46.1,
       "fairTotal": 42.2,
-      "homeWin": 0.493,
+      "homeWin": 0.488,
       "qualified": true,
       "gp": [
        10,
@@ -3628,8 +3618,8 @@
      },
      "best": {
       "label": "SF ML",
-      "ev": -0.0088,
-      "win": 0.493,
+      "ev": -0.0097,
+      "win": 0.488,
       "market": "ml"
      }
     },
@@ -3661,9 +3651,9 @@
      "line": {
       "spread": 6.5,
       "total": 41.5,
-      "mlHome": 285,
-      "mlAway": -356,
-      "provider": "Draft Kings",
+      "mlHome": 279,
+      "mlAway": -346,
+      "provider": "DraftKings",
       "openSpread": 4.5,
       "openTotal": 47.5
      },
@@ -3672,7 +3662,7 @@
       "fair": 5.6,
       "total": 45.2,
       "fairTotal": 42,
-      "homeWin": 0.272,
+      "homeWin": 0.277,
       "qualified": true,
       "gp": [
        10,
@@ -3681,8 +3671,8 @@
      },
      "best": {
       "label": "ARI ML",
-      "ev": 0.0489,
-      "win": 0.272,
+      "ev": 0.049,
+      "win": 0.277,
       "market": "ml"
      }
     },
@@ -3712,20 +3702,20 @@
       "score": 0
      },
      "line": {
-      "spread": -4.5,
+      "spread": -6,
       "total": 38.5,
-      "mlHome": -239,
-      "mlAway": 197,
-      "provider": "Draft Kings",
+      "mlHome": -292,
+      "mlAway": 238,
+      "provider": "DraftKings",
       "openSpread": -2.5,
       "openTotal": 39.5
      },
      "model": {
       "line": -1.5,
-      "fair": -4,
+      "fair": -5.2,
       "total": 44.4,
       "fairTotal": 39.4,
-      "homeWin": 0.663,
+      "homeWin": 0.696,
       "qualified": true,
       "gp": [
        11,
@@ -3734,8 +3724,8 @@
      },
      "best": {
       "label": "LV ML",
-      "ev": 0.0002,
-      "win": 0.337,
+      "ev": 0.0259,
+      "win": 0.304,
       "market": "ml"
      }
     }

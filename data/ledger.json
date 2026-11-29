@@ -415,9 +415,14 @@
    "fairTotal": 75.2,
    "marketTotal": 76.5,
    "publishedAt": "2026-11-28T15:00:00.000Z",
-   "status": "open",
-   "profit": null,
-   "linesAsOf": "2026-11-28T08:27:13.098Z"
+   "status": "L",
+   "profit": -1,
+   "linesAsOf": "2026-11-28T08:27:13.098Z",
+   "final": "BOIS 49 – CSU 28",
+   "closeLine": 77.5,
+   "clvPts": -1,
+   "clvProb": -0.0242,
+   "gradedAt": "2026-11-29T03:17:23.187Z"
   }
  ],
  "parlays": [
@@ -767,7 +772,7 @@
      "label": "UNT ML",
      "win": 0.5957,
      "matchup": "UAB @ UNT",
-     "result": null
+     "result": "W"
     },
     {
      "gameId": "401860926",
@@ -778,7 +783,7 @@
      "label": "Under 76.5",
      "win": 0.531,
      "matchup": "BOIS @ CSU",
-     "result": null
+     "result": "L"
     },
     {
      "gameId": "401856764",
@@ -811,22 +816,24 @@
      "label": "Under 57.5",
      "win": 0.5121,
      "matchup": "JXST @ DEL",
-     "result": null
+     "result": "W"
     }
    ],
    "id": "cfb-2026-11-28:hail-mary",
    "slateId": "cfb-2026-11-28",
    "sport": "cfb",
    "date": "2026-11-28",
-   "status": "open",
-   "profit": null,
+   "status": "L",
+   "profit": -0.5,
    "publishedAt": "2026-11-28T15:00:00.000Z",
-   "linesAsOf": "2026-11-28T08:27:13.098Z"
+   "linesAsOf": "2026-11-28T08:27:13.098Z",
+   "legsHit": 4,
+   "gradedAt": "2026-11-29T03:17:23.187Z"
   }
  ],
  "pending": {
   "nfl-2026-11-29": {
-   "computedAt": "2026-11-28T23:45:35.149Z",
+   "computedAt": "2026-11-29T03:17:19.303Z",
    "gamesConsidered": 10,
    "picks": [
     {
@@ -843,11 +850,11 @@
      "market": "ml",
      "side": "home",
      "line": 0,
-     "price": 279,
-     "oppPrice": -346,
-     "win": 0.2768,
+     "price": 277,
+     "oppPrice": -344,
+     "win": 0.2781,
      "push": 0,
-     "ev": 0.049,
+     "ev": 0.0484,
      "tier": "crown",
      "units": 0.5,
      "modelLine": 0.8,
@@ -860,7 +867,7 @@
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "linesAsOf": "2026-11-28T23:45:35.149Z"
+     "linesAsOf": "2026-11-29T03:17:19.303Z"
     },
     {
      "id": "nfl-2026-11-29:401873088:ml:home",
@@ -876,11 +883,11 @@
      "market": "ml",
      "side": "home",
      "line": 0,
-     "price": 212,
-     "oppPrice": -255,
-     "win": 0.3355,
+     "price": 217,
+     "oppPrice": -261,
+     "win": 0.3306,
      "push": 0,
-     "ev": 0.0468,
+     "ev": 0.048,
      "tier": "crown",
      "units": 0.5,
      "modelLine": -0.6,
@@ -893,17 +900,17 @@
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "linesAsOf": "2026-11-28T23:45:35.149Z"
+     "linesAsOf": "2026-11-29T03:17:19.303Z"
     }
    ],
    "parlays": [
     {
      "type": "hail-mary",
      "units": 0.5,
-     "dec": 78.398,
-     "price": 7740,
+     "dec": 78.062,
+     "price": 7706,
      "prob": 0.0153,
-     "ev": 0.1976,
+     "ev": 0.1978,
      "legs": [
       {
        "gameId": "401873093",
@@ -920,9 +927,9 @@
        "market": "ml",
        "side": "home",
        "line": 0,
-       "price": 279,
+       "price": 277,
        "label": "ARI ML",
-       "win": 0.2768,
+       "win": 0.2781,
        "matchup": "WSH @ ARI"
       },
       {
@@ -930,9 +937,9 @@
        "market": "ml",
        "side": "home",
        "line": 0,
-       "price": 212,
+       "price": 217,
        "label": "IND ML",
-       "win": 0.3355,
+       "win": 0.3306,
        "matchup": "NYG @ IND"
       },
       {
@@ -940,9 +947,9 @@
        "market": "ml",
        "side": "away",
        "line": 0,
-       "price": 238,
+       "price": 233,
        "label": "LV ML",
-       "win": 0.3035,
+       "win": 0.308,
        "matchup": "LV @ CLE"
       }
      ],

@@ -21319,12 +21319,12 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "spread": -3,
-    "spreadHomePrice": -112,
-    "spreadAwayPrice": -108,
-    "mlHome": -142,
-    "mlAway": 120,
+    "spreadHomePrice": -115,
+    "spreadAwayPrice": -105,
+    "mlHome": -162,
+    "mlAway": 136,
     "total": 58.5,
     "overPrice": -108,
     "underPrice": -112,
@@ -21335,7 +21335,7 @@
      "mlAway": 124
     }
    },
-   "closeAt": "2026-11-29T07:40:36.791Z",
+   "closeAt": "2026-11-29T17:57:40.549Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": -3,
@@ -48036,12 +48036,12 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "spread": -7.5,
     "spreadHomePrice": -110,
     "spreadAwayPrice": -110,
-    "mlHome": -270,
-    "mlAway": 220,
+    "mlHome": -285,
+    "mlAway": 230,
     "total": 53.5,
     "overPrice": -110,
     "underPrice": -110,
@@ -48052,7 +48052,7 @@
      "mlAway": 220
     }
    },
-   "closeAt": "2026-11-29T07:40:36.791Z",
+   "closeAt": "2026-11-29T17:57:40.549Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": -7.5,
@@ -48096,7 +48096,7 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "spread": -2.5,
     "spreadHomePrice": -120,
     "spreadAwayPrice": 100,
@@ -48112,7 +48112,7 @@
      "mlAway": 110
     }
    },
-   "closeAt": "2026-11-29T07:40:36.791Z",
+   "closeAt": "2026-11-29T17:57:40.549Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": -2.5,
@@ -48156,7 +48156,7 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "spread": 13.5,
     "spreadHomePrice": -110,
     "spreadAwayPrice": -110,
@@ -48172,7 +48172,7 @@
      "mlAway": -425
     }
    },
-   "closeAt": "2026-11-29T07:40:36.791Z",
+   "closeAt": "2026-11-29T17:57:40.549Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": 11.5,
@@ -48183,14 +48183,14 @@
   },
   "401869535": {
    "id": "401869535",
-   "date": "2026-12-05T00:00Z",
+   "date": "2026-12-04T23:00Z",
    "week": 14,
    "seasonType": 2,
    "neutral": false,
    "state": "pre",
    "completed": false,
    "canceled": false,
-   "detail": "12/4 - 7:00 PM EST",
+   "detail": "12/4 - 6:00 PM EST",
    "home": {
     "id": "2335",
     "abbr": "LIB",
@@ -48216,12 +48216,12 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "spread": -13.5,
     "spreadHomePrice": -115,
     "spreadAwayPrice": -105,
-    "mlHome": -575,
-    "mlAway": 425,
+    "mlHome": -600,
+    "mlAway": 440,
     "total": 52.5,
     "overPrice": -110,
     "underPrice": -110,
@@ -48232,7 +48232,7 @@
      "mlAway": 370
     }
    },
-   "closeAt": "2026-11-29T07:40:36.791Z",
+   "closeAt": "2026-11-29T17:57:40.549Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": -12.5,
@@ -48276,7 +48276,7 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "spread": 7,
     "spreadHomePrice": -110,
     "spreadAwayPrice": -110,
@@ -48292,7 +48292,7 @@
      "mlAway": -225
     }
    },
-   "closeAt": "2026-11-29T07:40:36.791Z",
+   "closeAt": "2026-11-29T17:57:40.549Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": 6,
@@ -48336,7 +48336,7 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "spread": -16.5,
     "spreadHomePrice": -105,
     "spreadAwayPrice": -115,
@@ -48352,7 +48352,7 @@
      "mlAway": 525
     }
    },
-   "closeAt": "2026-11-29T07:40:36.791Z",
+   "closeAt": "2026-11-29T17:57:40.549Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": -15.5,
@@ -48396,15 +48396,15 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "spread": -9.5,
-    "spreadHomePrice": -115,
-    "spreadAwayPrice": -105,
-    "mlHome": -305,
-    "mlAway": 245,
+    "spreadHomePrice": -112,
+    "spreadAwayPrice": -108,
+    "mlHome": -340,
+    "mlAway": 270,
     "total": 44.5,
-    "overPrice": -115,
-    "underPrice": -105,
+    "overPrice": -112,
+    "underPrice": -108,
     "open": {
      "spread": -9.5,
      "total": 44.5,
@@ -48412,7 +48412,7 @@
      "mlAway": 245
     }
    },
-   "closeAt": "2026-11-29T07:40:36.791Z",
+   "closeAt": "2026-11-29T17:57:40.549Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": -9.5,
@@ -48456,7 +48456,7 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "spread": -3.5,
     "spreadHomePrice": -105,
     "spreadAwayPrice": -115,
@@ -48472,7 +48472,7 @@
      "mlAway": 140
     }
    },
-   "closeAt": "2026-11-29T07:40:36.791Z",
+   "closeAt": "2026-11-29T17:57:40.549Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": -3.5,
@@ -55342,18 +55342,43 @@
     "record": "10-2"
    },
    "away": {
-    "id": "-2",
-    "abbr": "TBD",
-    "name": "TBD",
-    "full": "TBD",
-    "logo": null,
-    "color": null,
-    "fbs": null,
+    "id": "2449",
+    "abbr": "NDSU",
+    "name": "N Dakota St",
+    "full": "North Dakota State Bison",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2449.png",
+    "color": "01402A",
+    "fbs": true,
     "rank": null,
-    "record": null
+    "record": "10-2"
    },
    "hs": 0,
-   "as": 0
+   "as": 0,
+   "close": {
+    "provider": "Draft Kings",
+    "spread": -7,
+    "spreadHomePrice": -110,
+    "spreadAwayPrice": -110,
+    "mlHome": -238,
+    "mlAway": 195,
+    "total": 41.5,
+    "overPrice": -110,
+    "underPrice": -110,
+    "open": {
+     "spread": -7.5,
+     "total": 43.5,
+     "mlHome": -245,
+     "mlAway": 200
+    }
+   },
+   "closeAt": "2026-11-29T17:57:40.549Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": -7.5,
+    "total": 43.5,
+    "mlHome": -245,
+    "mlAway": 200
+   }
   },
   "401934095": {
    "id": "401934095",
@@ -55636,5 +55661,5 @@
    "as": 0
   }
  },
- "updated": "2026-11-29T07:40:36.791Z"
+ "updated": "2026-11-29T17:57:40.549Z"
 }

@@ -504,9 +504,13 @@
    "fairTotal": 41.8,
    "marketTotal": 41.5,
    "publishedAt": "2026-11-29T15:00:00.000Z",
-   "status": "open",
-   "profit": null,
-   "linesAsOf": "2026-11-29T07:40:36.791Z"
+   "status": "L",
+   "profit": -0.5,
+   "linesAsOf": "2026-11-29T07:40:36.791Z",
+   "final": "NYG 34 – IND 30",
+   "closePrice": 178,
+   "clvProb": 0.029,
+   "gradedAt": "2026-11-29T22:07:30.302Z"
   }
  ],
  "parlays": [
@@ -953,7 +957,7 @@
      "label": "IND ML",
      "win": 0.3396,
      "matchup": "NYG @ IND",
-     "result": null
+     "result": "L"
     },
     {
      "gameId": "401873089",
@@ -964,22 +968,24 @@
      "label": "MIA ML",
      "win": 0.3137,
      "matchup": "NYJ @ MIA",
-     "result": null
+     "result": "L"
     }
    ],
    "id": "nfl-2026-11-29:hail-mary",
    "slateId": "nfl-2026-11-29",
    "sport": "nfl",
    "date": "2026-11-29",
-   "status": "open",
-   "profit": null,
+   "status": "L",
+   "profit": -0.5,
    "publishedAt": "2026-11-29T15:00:00.000Z",
-   "linesAsOf": "2026-11-29T07:40:36.791Z"
+   "linesAsOf": "2026-11-29T07:40:36.791Z",
+   "legsHit": 0,
+   "gradedAt": "2026-11-29T22:07:30.302Z"
   }
  ],
  "pending": {
   "cfb-2026-12-05": {
-   "computedAt": "2026-11-29T19:02:08.440Z",
+   "computedAt": "2026-11-29T22:07:26.209Z",
    "gamesConsidered": 5,
    "picks": [],
    "parlays": [],

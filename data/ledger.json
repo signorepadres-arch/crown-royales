@@ -833,7 +833,7 @@
  ],
  "pending": {
   "nfl-2026-11-29": {
-   "computedAt": "2026-11-29T03:17:19.303Z",
+   "computedAt": "2026-11-29T07:40:36.791Z",
    "gamesConsidered": 10,
    "picks": [
     {
@@ -850,11 +850,11 @@
      "market": "ml",
      "side": "home",
      "line": 0,
-     "price": 277,
-     "oppPrice": -344,
-     "win": 0.2781,
+     "price": 265,
+     "oppPrice": -326,
+     "win": 0.287,
      "push": 0,
-     "ev": 0.0484,
+     "ev": 0.0477,
      "tier": "crown",
      "units": 0.5,
      "modelLine": 0.8,
@@ -867,7 +867,7 @@
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "linesAsOf": "2026-11-29T03:17:19.303Z"
+     "linesAsOf": "2026-11-29T07:40:36.791Z"
     },
     {
      "id": "nfl-2026-11-29:401873088:ml:home",
@@ -883,34 +883,34 @@
      "market": "ml",
      "side": "home",
      "line": 0,
-     "price": 217,
-     "oppPrice": -261,
-     "win": 0.3306,
+     "price": 204,
+     "oppPrice": -244,
+     "win": 0.3396,
      "push": 0,
-     "ev": 0.048,
-     "tier": "crown",
+     "ev": 0.0323,
+     "tier": "lean",
      "units": 0.5,
      "modelLine": -0.6,
-     "lineMove": -8,
-     "fairLine": 4.5,
-     "marketLine": 5.5,
+     "lineMove": -7,
+     "fairLine": 3.7,
+     "marketLine": 4.5,
      "modelTotal": 43.5,
      "fairTotal": 41.8,
      "marketTotal": 41.5,
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "linesAsOf": "2026-11-29T03:17:19.303Z"
+     "linesAsOf": "2026-11-29T07:40:36.791Z"
     }
    ],
    "parlays": [
     {
      "type": "hail-mary",
      "units": 0.5,
-     "dec": 78.062,
-     "price": 7706,
-     "prob": 0.0153,
-     "ev": 0.1978,
+     "dec": 71.39,
+     "price": 7039,
+     "prob": 0.0166,
+     "ev": 0.1832,
      "legs": [
       {
        "gameId": "401873093",
@@ -927,9 +927,9 @@
        "market": "ml",
        "side": "home",
        "line": 0,
-       "price": 277,
+       "price": 265,
        "label": "ARI ML",
-       "win": 0.2781,
+       "win": 0.287,
        "matchup": "WSH @ ARI"
       },
       {
@@ -937,20 +937,20 @@
        "market": "ml",
        "side": "home",
        "line": 0,
-       "price": 217,
+       "price": 204,
        "label": "IND ML",
-       "win": 0.3306,
+       "win": 0.3396,
        "matchup": "NYG @ IND"
       },
       {
-       "gameId": "401873086",
+       "gameId": "401873089",
        "market": "ml",
-       "side": "away",
+       "side": "home",
        "line": 0,
-       "price": 233,
-       "label": "LV ML",
-       "win": 0.308,
-       "matchup": "LV @ CLE"
+       "price": 228,
+       "label": "MIA ML",
+       "win": 0.3137,
+       "matchup": "NYJ @ MIA"
       }
      ],
      "id": "nfl-2026-11-29:hail-mary",
@@ -967,6 +967,19 @@
     "at": 0.278,
     "wt": 0.15,
     "k": 0
+   }
+  },
+  "cfb-2026-12-05": {
+   "computedAt": "2026-11-29T07:40:36.791Z",
+   "gamesConsidered": 5,
+   "picks": [],
+   "parlays": [],
+   "params": {
+    "a": 0.099,
+    "w": 0.15,
+    "at": 0.099,
+    "wt": 0.15,
+    "k": -0.096
    }
   }
  }

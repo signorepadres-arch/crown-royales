@@ -989,7 +989,7 @@
  ],
  "pending": {
   "cfb-2026-12-05": {
-   "computedAt": "2026-11-30T03:42:33.474Z",
+   "computedAt": "2026-11-30T13:57:24.857Z",
    "gamesConsidered": 5,
    "picks": [],
    "parlays": [],
@@ -999,6 +999,110 @@
     "at": 0.099,
     "wt": 0.15,
     "k": -0.096
+   }
+  },
+  "nfl-2026-12-06": {
+   "computedAt": "2026-11-30T13:57:24.857Z",
+   "gamesConsidered": 12,
+   "picks": [
+    {
+     "id": "nfl-2026-12-06:401873105:total:over",
+     "slateId": "nfl-2026-12-06",
+     "sport": "nfl",
+     "date": "2026-12-06",
+     "gameId": "401873105",
+     "kickoff": "2026-12-06T21:25Z",
+     "matchup": "BUF @ NE",
+     "away": "BUF",
+     "home": "NE",
+     "label": "Over 43.5",
+     "market": "total",
+     "side": "over",
+     "line": 43.5,
+     "price": -101,
+     "oppPrice": -119,
+     "win": 0.5243,
+     "push": 0,
+     "ev": 0.0434,
+     "tier": "crown",
+     "units": 1,
+     "modelLine": 2.5,
+     "lineMove": -11.5,
+     "fairLine": 9,
+     "marketLine": 10,
+     "modelTotal": 48.8,
+     "fairTotal": 44.3,
+     "marketTotal": 43.5,
+     "publishedAt": null,
+     "status": "open",
+     "profit": null,
+     "linesAsOf": "2026-11-30T13:57:24.857Z"
+    }
+   ],
+   "parlays": [
+    {
+     "type": "hail-mary",
+     "units": 0.5,
+     "dec": 33.184,
+     "price": 3218,
+     "prob": 0.0324,
+     "ev": 0.0759,
+     "legs": [
+      {
+       "gameId": "401873105",
+       "market": "total",
+       "side": "over",
+       "line": 43.5,
+       "price": -101,
+       "label": "Over 43.5",
+       "win": 0.5243,
+       "matchup": "BUF @ NE"
+      },
+      {
+       "gameId": "401873099",
+       "market": "ml",
+       "side": "home",
+       "line": 0,
+       "price": 236,
+       "label": "NO ML",
+       "win": 0.3024,
+       "matchup": "GB @ NO"
+      },
+      {
+       "gameId": "401873100",
+       "market": "ml",
+       "side": "away",
+       "line": 0,
+       "price": 153,
+       "label": "JAX ML",
+       "win": 0.3991,
+       "matchup": "JAX @ CHI"
+      },
+      {
+       "gameId": "401873101",
+       "market": "spread",
+       "side": "away",
+       "line": 6.5,
+       "price": -104,
+       "label": "LAC +6.5",
+       "win": 0.5124,
+       "matchup": "LAC @ TB"
+      }
+     ],
+     "id": "nfl-2026-12-06:hail-mary",
+     "slateId": "nfl-2026-12-06",
+     "sport": "nfl",
+     "date": "2026-12-06",
+     "status": "open",
+     "profit": null
+    }
+   ],
+   "params": {
+    "a": 0.268,
+    "w": 0.161,
+    "at": 0.268,
+    "wt": 0.15,
+    "k": 0.014
    }
   }
  }

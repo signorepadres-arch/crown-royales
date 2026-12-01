@@ -989,7 +989,7 @@
  ],
  "pending": {
   "cfb-2026-12-05": {
-   "computedAt": "2026-12-01T05:52:55.042Z",
+   "computedAt": "2026-12-01T11:12:35.722Z",
    "gamesConsidered": 5,
    "picks": [],
    "parlays": [
@@ -1028,7 +1028,7 @@
        "line": -3.5,
        "price": -105,
        "label": "MIA -3.5",
-       "win": 0.5193,
+       "win": 0.5192,
        "matchup": "WAKE @ MIA"
       },
       {
@@ -1059,7 +1059,7 @@
    }
   },
   "nfl-2026-12-06": {
-   "computedAt": "2026-12-01T05:52:55.042Z",
+   "computedAt": "2026-12-01T11:12:35.722Z",
    "gamesConsidered": 12,
    "picks": [
     {
@@ -1093,17 +1093,17 @@
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "linesAsOf": "2026-12-01T05:52:55.042Z"
+     "linesAsOf": "2026-12-01T11:12:35.722Z"
     }
    ],
    "parlays": [
     {
      "type": "hail-mary",
      "units": 0.5,
-     "dec": 63.454,
-     "price": 6245,
-     "prob": 0.017,
-     "ev": 0.0763,
+     "dec": 71.551,
+     "price": 7055,
+     "prob": 0.0151,
+     "ev": 0.0778,
      "legs": [
       {
        "gameId": "401873105",
@@ -1130,20 +1130,20 @@
        "market": "ml",
        "side": "away",
        "line": 0,
-       "price": 237,
+       "price": 252,
        "label": "CAR ML",
-       "win": 0.3003,
+       "win": 0.2879,
        "matchup": "CAR @ MIN"
       },
       {
-       "gameId": "401873100",
+       "gameId": "401873104",
        "market": "ml",
-       "side": "away",
+       "side": "home",
        "line": 0,
-       "price": 164,
-       "label": "JAX ML",
-       "win": 0.3829,
-       "matchup": "JAX @ CHI"
+       "price": 185,
+       "label": "ARI ML",
+       "win": 0.3546,
+       "matchup": "PHI @ ARI"
       }
      ],
      "id": "nfl-2026-12-06:hail-mary",

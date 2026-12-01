@@ -989,10 +989,67 @@
  ],
  "pending": {
   "cfb-2026-12-05": {
-   "computedAt": "2026-11-30T13:57:24.857Z",
+   "computedAt": "2026-12-01T05:52:55.042Z",
    "gamesConsidered": 5,
    "picks": [],
-   "parlays": [],
+   "parlays": [
+    {
+     "type": "hail-mary",
+     "units": 0.5,
+     "dec": 28.605,
+     "price": 2760,
+     "prob": 0.0375,
+     "ev": 0.0734,
+     "legs": [
+      {
+       "gameId": "401869532",
+       "market": "total",
+       "side": "over",
+       "line": 54.5,
+       "price": -108,
+       "label": "Over 54.5",
+       "win": 0.537,
+       "matchup": "UNT @ UTSA"
+      },
+      {
+       "gameId": "401869534",
+       "market": "total",
+       "side": "over",
+       "line": 38.5,
+       "price": -108,
+       "label": "Over 38.5",
+       "win": 0.528,
+       "matchup": "IU @ UCLA"
+      },
+      {
+       "gameId": "401858318",
+       "market": "spread",
+       "side": "home",
+       "line": -3.5,
+       "price": -105,
+       "label": "MIA -3.5",
+       "win": 0.5193,
+       "matchup": "WAKE @ MIA"
+      },
+      {
+       "gameId": "401869545",
+       "market": "ml",
+       "side": "away",
+       "line": 0,
+       "price": 295,
+       "label": "TEX ML",
+       "win": 0.2549,
+       "matchup": "TEX @ UGA"
+      }
+     ],
+     "id": "cfb-2026-12-05:hail-mary",
+     "slateId": "cfb-2026-12-05",
+     "sport": "cfb",
+     "date": "2026-12-05",
+     "status": "open",
+     "profit": null
+    }
+   ],
    "params": {
     "a": 0.099,
     "w": 0.15,
@@ -1002,11 +1059,11 @@
    }
   },
   "nfl-2026-12-06": {
-   "computedAt": "2026-11-30T13:57:24.857Z",
+   "computedAt": "2026-12-01T05:52:55.042Z",
    "gamesConsidered": 12,
    "picks": [
     {
-     "id": "nfl-2026-12-06:401873105:total:over",
+     "id": "nfl-2026-12-06:401873105:spread:home",
      "slateId": "nfl-2026-12-06",
      "sport": "nfl",
      "date": "2026-12-06",
@@ -1015,47 +1072,47 @@
      "matchup": "BUF @ NE",
      "away": "BUF",
      "home": "NE",
-     "label": "Over 43.5",
-     "market": "total",
-     "side": "over",
-     "line": 43.5,
-     "price": -101,
-     "oppPrice": -119,
-     "win": 0.5243,
+     "label": "NE +9.5",
+     "market": "spread",
+     "side": "home",
+     "line": 9.5,
+     "price": -106,
+     "oppPrice": -113,
+     "win": 0.5284,
      "push": 0,
-     "ev": 0.0434,
-     "tier": "crown",
-     "units": 1,
+     "ev": 0.0268,
+     "tier": "lean",
+     "units": 0.5,
      "modelLine": 2.5,
-     "lineMove": -11.5,
-     "fairLine": 9,
-     "marketLine": 10,
+     "lineMove": -11,
+     "fairLine": 8.5,
+     "marketLine": 9.5,
      "modelTotal": 48.8,
-     "fairTotal": 44.3,
-     "marketTotal": 43.5,
+     "fairTotal": 43.4,
+     "marketTotal": 42.5,
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "linesAsOf": "2026-11-30T13:57:24.857Z"
+     "linesAsOf": "2026-12-01T05:52:55.042Z"
     }
    ],
    "parlays": [
     {
      "type": "hail-mary",
      "units": 0.5,
-     "dec": 33.184,
-     "price": 3218,
-     "prob": 0.0324,
-     "ev": 0.0759,
+     "dec": 63.454,
+     "price": 6245,
+     "prob": 0.017,
+     "ev": 0.0763,
      "legs": [
       {
        "gameId": "401873105",
-       "market": "total",
-       "side": "over",
-       "line": 43.5,
-       "price": -101,
-       "label": "Over 43.5",
-       "win": 0.5243,
+       "market": "spread",
+       "side": "home",
+       "line": 9.5,
+       "price": -106,
+       "label": "NE +9.5",
+       "win": 0.5284,
        "matchup": "BUF @ NE"
       },
       {
@@ -1063,30 +1120,30 @@
        "market": "ml",
        "side": "home",
        "line": 0,
-       "price": 236,
+       "price": 267,
        "label": "NO ML",
-       "win": 0.3024,
+       "win": 0.2792,
        "matchup": "GB @ NO"
+      },
+      {
+       "gameId": "401873106",
+       "market": "ml",
+       "side": "away",
+       "line": 0,
+       "price": 237,
+       "label": "CAR ML",
+       "win": 0.3003,
+       "matchup": "CAR @ MIN"
       },
       {
        "gameId": "401873100",
        "market": "ml",
        "side": "away",
        "line": 0,
-       "price": 153,
+       "price": 164,
        "label": "JAX ML",
-       "win": 0.3991,
+       "win": 0.3829,
        "matchup": "JAX @ CHI"
-      },
-      {
-       "gameId": "401873101",
-       "market": "spread",
-       "side": "away",
-       "line": 6.5,
-       "price": -104,
-       "label": "LAC +6.5",
-       "win": 0.5124,
-       "matchup": "LAC @ TB"
       }
      ],
      "id": "nfl-2026-12-06:hail-mary",
@@ -1098,9 +1155,9 @@
     }
    ],
    "params": {
-    "a": 0.268,
-    "w": 0.161,
-    "at": 0.268,
+    "a": 0.267,
+    "w": 0.16,
+    "at": 0.267,
     "wt": 0.15,
     "k": 0.014
    }

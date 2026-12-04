@@ -989,7 +989,7 @@
  ],
  "pending": {
   "cfb-2026-12-05": {
-   "computedAt": "2026-12-04T15:00:42.714Z",
+   "computedAt": "2026-12-04T22:35:14.491Z",
    "gamesConsidered": 5,
    "picks": [
     {
@@ -1023,7 +1023,7 @@
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "linesAsOf": "2026-12-04T15:00:42.714Z"
+     "linesAsOf": "2026-12-04T22:35:14.491Z"
     }
    ],
    "parlays": [],
@@ -1036,7 +1036,7 @@
    }
   },
   "nfl-2026-12-06": {
-   "computedAt": "2026-12-04T15:00:42.714Z",
+   "computedAt": "2026-12-04T22:35:14.491Z",
    "gamesConsidered": 12,
    "picks": [
     {
@@ -1070,18 +1070,28 @@
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "linesAsOf": "2026-12-04T15:00:42.714Z"
+     "linesAsOf": "2026-12-04T22:35:14.491Z"
     }
    ],
    "parlays": [
     {
      "type": "hail-mary",
      "units": 0.5,
-     "dec": 53.488,
-     "price": 5249,
-     "prob": 0.0211,
-     "ev": 0.1294,
+     "dec": 57.25,
+     "price": 5625,
+     "prob": 0.0208,
+     "ev": 0.1932,
      "legs": [
+      {
+       "gameId": "401873103",
+       "market": "spread",
+       "side": "away",
+       "line": 16.5,
+       "price": 102,
+       "label": "MIA +16.5",
+       "win": 0.5248,
+       "matchup": "MIA @ DEN"
+      },
       {
        "gameId": "401873099",
        "market": "spread",
@@ -1103,34 +1113,24 @@
        "matchup": "BUF @ NE"
       },
       {
+       "gameId": "401873107",
+       "market": "total",
+       "side": "over",
+       "line": 37.5,
+       "price": -101,
+       "label": "Over 37.5",
+       "win": 0.5172,
+       "matchup": "HOU @ PIT"
+      },
+      {
        "gameId": "401873106",
        "market": "ml",
        "side": "away",
        "line": 0,
-       "price": 254,
+       "price": 256,
        "label": "CAR ML",
-       "win": 0.2883,
+       "win": 0.287,
        "matchup": "CAR @ MIN"
-      },
-      {
-       "gameId": "401873100",
-       "market": "total",
-       "side": "over",
-       "line": 44.5,
-       "price": -105,
-       "label": "Over 44.5",
-       "win": 0.5216,
-       "matchup": "JAX @ CHI"
-      },
-      {
-       "gameId": "401873103",
-       "market": "spread",
-       "side": "away",
-       "line": 16.5,
-       "price": -107,
-       "label": "MIA +16.5",
-       "win": 0.5248,
-       "matchup": "MIA @ DEN"
       }
      ],
      "id": "nfl-2026-12-06:hail-mary",

@@ -21293,7 +21293,7 @@
    "state": "in",
    "completed": false,
    "canceled": false,
-   "detail": "9:00 - 2nd",
+   "detail": "10:57 - 3rd",
    "home": {
     "id": "2390",
     "abbr": "MIA",
@@ -21316,8 +21316,8 @@
     "rank": 7,
     "record": "11-1"
    },
-   "hs": 14,
-   "as": 10,
+   "hs": 24,
+   "as": 24,
    "close": {
     "provider": "DraftKings",
     "spread": -3,
@@ -38174,7 +38174,7 @@
      "mlAway": -142
     }
    },
-   "closeAt": "2026-12-05T18:08:44.966Z",
+   "closeAt": "2026-12-05T19:08:16.099Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": 2.5,
@@ -48119,7 +48119,7 @@
      "mlAway": 220
     }
    },
-   "closeAt": "2026-12-05T18:08:44.966Z",
+   "closeAt": "2026-12-05T19:08:16.099Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": -7.5,
@@ -48238,8 +48238,8 @@
     "mlHome": -650,
     "mlAway": 470,
     "total": 39.5,
-    "overPrice": -110,
-    "underPrice": -110,
+    "overPrice": -118,
+    "underPrice": -102,
     "open": {
      "spread": 11.5,
      "total": 39.5,
@@ -48247,7 +48247,7 @@
      "mlAway": 330
     }
    },
-   "closeAt": "2026-12-05T18:08:44.966Z",
+   "closeAt": "2026-12-05T19:08:16.099Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": 11.5,
@@ -48333,7 +48333,7 @@
    "state": "in",
    "completed": false,
    "canceled": false,
-   "detail": "7:48 - 2nd",
+   "detail": "13:30 - 3rd",
    "home": {
     "id": "2084",
     "abbr": "BUFF",
@@ -48510,7 +48510,7 @@
      "mlAway": 245
     }
    },
-   "closeAt": "2026-12-05T18:08:44.966Z",
+   "closeAt": "2026-12-05T19:08:16.099Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": -9.5,
@@ -55775,5 +55775,5 @@
    "as": 0
   }
  },
- "updated": "2026-12-05T18:08:44.966Z"
+ "updated": "2026-12-05T19:08:16.099Z"
 }

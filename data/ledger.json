@@ -105,6 +105,24 @@
     "wt": 0.15,
     "k": 0
    }
+  },
+  "cfb-2026-12-05": {
+   "sport": "cfb",
+   "date": "2026-12-05",
+   "publishedAt": "2026-12-05T15:00:00.000Z",
+   "linesAsOf": "2026-12-05T08:26:49.077Z",
+   "committedAt": "2026-12-05T18:08:44.966Z",
+   "lockMode": "snapshot",
+   "picks": 1,
+   "parlays": 0,
+   "gamesConsidered": 5,
+   "params": {
+    "a": 0.099,
+    "w": 0.15,
+    "at": 0.099,
+    "wt": 0.15,
+    "k": -0.096
+   }
   }
  },
  "picks": [
@@ -515,6 +533,39 @@
    "closePrice": 178,
    "clvProb": 0.029,
    "gradedAt": "2026-11-29T22:07:30.302Z"
+  },
+  {
+   "id": "cfb-2026-12-05:401869534:spread:away",
+   "slateId": "cfb-2026-12-05",
+   "sport": "cfb",
+   "date": "2026-12-05",
+   "gameId": "401869534",
+   "kickoff": "2026-12-06T01:00Z",
+   "matchup": "UCLA @ IU",
+   "away": "UCLA",
+   "home": "IU",
+   "label": "UCLA +14",
+   "market": "spread",
+   "side": "away",
+   "line": 14,
+   "price": -110,
+   "oppPrice": -110,
+   "win": 0.5601,
+   "push": 0.0245,
+   "ev": 0.0939,
+   "tier": "royal",
+   "units": 2.5,
+   "modelLine": -10.8,
+   "lineMove": 25.5,
+   "fairLine": -11.1,
+   "marketLine": -14,
+   "modelTotal": 46.3,
+   "fairTotal": 39.7,
+   "marketTotal": 38.5,
+   "publishedAt": "2026-12-05T15:00:00.000Z",
+   "status": "open",
+   "profit": null,
+   "linesAsOf": "2026-12-05T08:26:49.077Z"
   }
  ],
  "parlays": [
@@ -988,55 +1039,8 @@
   }
  ],
  "pending": {
-  "cfb-2026-12-05": {
-   "computedAt": "2026-12-05T08:26:49.077Z",
-   "gamesConsidered": 5,
-   "picks": [
-    {
-     "id": "cfb-2026-12-05:401869534:spread:away",
-     "slateId": "cfb-2026-12-05",
-     "sport": "cfb",
-     "date": "2026-12-05",
-     "gameId": "401869534",
-     "kickoff": "2026-12-06T01:00Z",
-     "matchup": "UCLA @ IU",
-     "away": "UCLA",
-     "home": "IU",
-     "label": "UCLA +14",
-     "market": "spread",
-     "side": "away",
-     "line": 14,
-     "price": -110,
-     "oppPrice": -110,
-     "win": 0.5601,
-     "push": 0.0245,
-     "ev": 0.0939,
-     "tier": "royal",
-     "units": 2.5,
-     "modelLine": -10.8,
-     "lineMove": 25.5,
-     "fairLine": -11.1,
-     "marketLine": -14,
-     "modelTotal": 46.3,
-     "fairTotal": 39.7,
-     "marketTotal": 38.5,
-     "publishedAt": null,
-     "status": "open",
-     "profit": null,
-     "linesAsOf": "2026-12-05T08:26:49.077Z"
-    }
-   ],
-   "parlays": [],
-   "params": {
-    "a": 0.099,
-    "w": 0.15,
-    "at": 0.099,
-    "wt": 0.15,
-    "k": -0.096
-   }
-  },
   "nfl-2026-12-06": {
-   "computedAt": "2026-12-05T08:26:49.077Z",
+   "computedAt": "2026-12-05T18:08:44.966Z",
    "gamesConsidered": 12,
    "picks": [
     {
@@ -1057,7 +1061,7 @@
      "oppPrice": -122,
      "win": 0.5146,
      "push": 0,
-     "ev": 0.0395,
+     "ev": 0.0396,
      "tier": "lean",
      "units": 1,
      "modelLine": 2.3,
@@ -1070,17 +1074,17 @@
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "linesAsOf": "2026-12-05T08:26:49.077Z"
+     "linesAsOf": "2026-12-05T18:08:44.966Z"
     }
    ],
    "parlays": [
     {
      "type": "hail-mary",
      "units": 0.5,
-     "dec": 58.859,
-     "price": 5786,
-     "prob": 0.0203,
-     "ev": 0.194,
+     "dec": 57.743,
+     "price": 5674,
+     "prob": 0.0206,
+     "ev": 0.1918,
      "legs": [
       {
        "gameId": "401873103",
@@ -1113,14 +1117,14 @@
        "matchup": "BUF @ NE"
       },
       {
-       "gameId": "401873107",
+       "gameId": "401873100",
        "market": "total",
        "side": "over",
-       "line": 37.5,
-       "price": -101,
-       "label": "Over 37.5",
-       "win": 0.5172,
-       "matchup": "HOU @ PIT"
+       "line": 43.5,
+       "price": -105,
+       "label": "Over 43.5",
+       "win": 0.5262,
+       "matchup": "JAX @ CHI"
       },
       {
        "gameId": "401873106",

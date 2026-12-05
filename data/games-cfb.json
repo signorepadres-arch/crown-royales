@@ -21290,10 +21290,10 @@
    "week": 14,
    "seasonType": 2,
    "neutral": true,
-   "state": "pre",
+   "state": "in",
    "completed": false,
    "canceled": false,
-   "detail": "12/5 - 12:00 PM EST",
+   "detail": "9:00 - 2nd",
    "home": {
     "id": "2390",
     "abbr": "MIA",
@@ -21316,18 +21316,18 @@
     "rank": 7,
     "record": "11-1"
    },
-   "hs": 0,
-   "as": 0,
+   "hs": 14,
+   "as": 10,
    "close": {
     "provider": "DraftKings",
     "spread": -3,
     "spreadHomePrice": -108,
     "spreadAwayPrice": -112,
-    "mlHome": -155,
-    "mlAway": 130,
+    "mlHome": -162,
+    "mlAway": 136,
     "total": 58.5,
-    "overPrice": -105,
-    "underPrice": -115,
+    "overPrice": -115,
+    "underPrice": -105,
     "open": {
      "spread": -3,
      "total": 56.5,
@@ -21336,12 +21336,19 @@
     }
    },
    "closeAt": "2026-12-05T08:26:49.077Z",
-   "closeSource": "scoreboard",
+   "closeSource": "core",
    "open": {
     "spread": -3,
     "total": 56.5,
     "mlHome": -148,
     "mlAway": 124
+   },
+   "lastSeen": {
+    "spread": -3,
+    "total": 58.5,
+    "mlHome": -155,
+    "mlAway": 130,
+    "at": "2026-12-05T08:26:49.077Z"
    }
   },
   "401858422": {
@@ -38157,7 +38164,7 @@
     "spreadAwayPrice": -115,
     "mlHome": -115,
     "mlAway": -105,
-    "total": 40.5,
+    "total": 38.5,
     "overPrice": -110,
     "underPrice": -110,
     "open": {
@@ -38167,7 +38174,7 @@
      "mlAway": -142
     }
    },
-   "closeAt": "2026-12-05T08:26:49.077Z",
+   "closeAt": "2026-12-05T18:08:44.966Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": 2.5,
@@ -48100,8 +48107,8 @@
     "spread": -4.5,
     "spreadHomePrice": -110,
     "spreadAwayPrice": -110,
-    "mlHome": -205,
-    "mlAway": 170,
+    "mlHome": -198,
+    "mlAway": 164,
     "total": 57.5,
     "overPrice": -110,
     "underPrice": -110,
@@ -48112,7 +48119,7 @@
      "mlAway": 220
     }
    },
-   "closeAt": "2026-12-05T08:26:49.077Z",
+   "closeAt": "2026-12-05T18:08:44.966Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": -7.5,
@@ -48230,9 +48237,9 @@
     "spreadAwayPrice": -110,
     "mlHome": -650,
     "mlAway": 470,
-    "total": 38.5,
-    "overPrice": -105,
-    "underPrice": -115,
+    "total": 39.5,
+    "overPrice": -110,
+    "underPrice": -110,
     "open": {
      "spread": 11.5,
      "total": 39.5,
@@ -48240,7 +48247,7 @@
      "mlAway": 330
     }
    },
-   "closeAt": "2026-12-05T08:26:49.077Z",
+   "closeAt": "2026-12-05T18:08:44.966Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": 11.5,
@@ -48323,10 +48330,10 @@
    "week": 14,
    "seasonType": 2,
    "neutral": true,
-   "state": "pre",
+   "state": "in",
    "completed": false,
    "canceled": false,
-   "detail": "12/5 - 12:00 PM EST",
+   "detail": "7:48 - 2nd",
    "home": {
     "id": "2084",
     "abbr": "BUFF",
@@ -48350,17 +48357,17 @@
     "record": "10-2"
    },
    "hs": 0,
-   "as": 0,
+   "as": 7,
    "close": {
     "provider": "DraftKings",
-    "spread": 7.5,
-    "spreadHomePrice": -110,
-    "spreadAwayPrice": -110,
-    "mlHome": 245,
-    "mlAway": -305,
+    "spread": 8.5,
+    "spreadHomePrice": -115,
+    "spreadAwayPrice": -105,
+    "mlHome": 260,
+    "mlAway": -325,
     "total": 49.5,
-    "overPrice": -105,
-    "underPrice": -115,
+    "overPrice": -108,
+    "underPrice": -112,
     "open": {
      "spread": 6,
      "total": 49.5,
@@ -48369,12 +48376,19 @@
     }
    },
    "closeAt": "2026-12-05T08:26:49.077Z",
-   "closeSource": "scoreboard",
+   "closeSource": "core",
    "open": {
     "spread": 6,
     "total": 49.5,
     "mlHome": 185,
     "mlAway": -225
+   },
+   "lastSeen": {
+    "spread": 7.5,
+    "total": 49.5,
+    "mlHome": 245,
+    "mlAway": -305,
+    "at": "2026-12-05T08:26:49.077Z"
    }
   },
   "401869542": {
@@ -48481,14 +48495,14 @@
    "as": 0,
    "close": {
     "provider": "DraftKings",
-    "spread": -8.5,
-    "spreadHomePrice": -105,
-    "spreadAwayPrice": -115,
+    "spread": -7.5,
+    "spreadHomePrice": -115,
+    "spreadAwayPrice": -105,
     "mlHome": -345,
     "mlAway": 275,
     "total": 43.5,
-    "overPrice": -110,
-    "underPrice": -110,
+    "overPrice": -105,
+    "underPrice": -115,
     "open": {
      "spread": -9.5,
      "total": 44.5,
@@ -48496,7 +48510,7 @@
      "mlAway": 245
     }
    },
-   "closeAt": "2026-12-05T08:26:49.077Z",
+   "closeAt": "2026-12-05T18:08:44.966Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": -9.5,
@@ -55761,5 +55775,5 @@
    "as": 0
   }
  },
- "updated": "2026-12-05T08:26:49.077Z"
+ "updated": "2026-12-05T18:08:44.966Z"
 }

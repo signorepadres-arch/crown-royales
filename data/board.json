@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T07:59:32.993Z",
+ "generated": "2026-12-05T08:26:49.077Z",
  "sports": {
   "cfb": {
    "sport": "cfb",
@@ -10,7 +10,7 @@
    "publishAt": "2026-12-05T15:00:00.000Z",
    "publishedAt": null,
    "missed": false,
-   "linesAsOf": "2026-12-05T07:59:32.993Z",
+   "linesAsOf": "2026-12-05T08:26:49.077Z",
    "lockMode": null,
    "picks": [],
    "parlays": [],
@@ -46,7 +46,7 @@
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "linesAsOf": "2026-12-05T07:59:32.993Z"
+     "linesAsOf": "2026-12-05T08:26:49.077Z"
     }
    ],
    "previewParlays": [],
@@ -335,7 +335,7 @@
    "publishAt": "2026-12-06T15:00:00.000Z",
    "publishedAt": null,
    "missed": false,
-   "linesAsOf": "2026-12-05T07:59:32.993Z",
+   "linesAsOf": "2026-12-05T08:26:49.077Z",
    "lockMode": null,
    "picks": [],
    "parlays": [],
@@ -371,7 +371,7 @@
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "linesAsOf": "2026-12-05T07:59:32.993Z"
+     "linesAsOf": "2026-12-05T08:26:49.077Z"
     }
    ],
    "previewParlays": [
@@ -471,7 +471,7 @@
      "line": {
       "spread": 6.5,
       "total": 46.5,
-      "mlHome": 245,
+      "mlHome": 246,
       "mlAway": -302,
       "provider": "DraftKings",
       "openSpread": 3,
@@ -491,7 +491,7 @@
      },
      "best": {
       "label": "NYG ML",
-      "ev": -0.009,
+      "ev": -0.0082,
       "win": 0.287,
       "market": "ml"
      }
@@ -524,8 +524,8 @@
      "line": {
       "spread": 7,
       "total": 40.5,
-      "mlHome": 285,
-      "mlAway": -356,
+      "mlHome": 284,
+      "mlAway": -355,
       "provider": "DraftKings",
       "openSpread": 4.5,
       "openTotal": 45.5
@@ -535,7 +535,7 @@
       "fair": 6.7,
       "total": 44.8,
       "fairTotal": 41.1,
-      "homeWin": 0.256,
+      "homeWin": 0.257,
       "qualified": true,
       "gp": [
        11,

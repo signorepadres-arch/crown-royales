@@ -1040,7 +1040,7 @@
  ],
  "pending": {
   "nfl-2026-12-06": {
-   "computedAt": "2026-12-05T19:08:16.099Z",
+   "computedAt": "2026-12-05T22:15:15.790Z",
    "gamesConsidered": 12,
    "picks": [
     {
@@ -1074,17 +1074,17 @@
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "linesAsOf": "2026-12-05T19:08:16.099Z"
+     "linesAsOf": "2026-12-05T22:15:15.790Z"
     }
    ],
    "parlays": [
     {
      "type": "hail-mary",
      "units": 0.5,
-     "dec": 57.743,
-     "price": 5674,
-     "prob": 0.0206,
-     "ev": 0.1918,
+     "dec": 57.585,
+     "price": 5659,
+     "prob": 0.0207,
+     "ev": 0.1909,
      "legs": [
       {
        "gameId": "401873103",
@@ -1131,9 +1131,9 @@
        "market": "ml",
        "side": "away",
        "line": 0,
-       "price": 266,
+       "price": 265,
        "label": "CAR ML",
-       "win": 0.2793,
+       "win": 0.2799,
        "matchup": "CAR @ MIN"
       }
      ],

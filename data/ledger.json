@@ -989,7 +989,7 @@
  ],
  "pending": {
   "cfb-2026-12-05": {
-   "computedAt": "2026-12-04T22:35:14.491Z",
+   "computedAt": "2026-12-05T07:59:32.993Z",
    "gamesConsidered": 5,
    "picks": [
     {
@@ -1006,14 +1006,14 @@
      "market": "spread",
      "side": "away",
      "line": 14,
-     "price": -105,
-     "oppPrice": -115,
+     "price": -110,
+     "oppPrice": -110,
      "win": 0.5601,
      "push": 0.0245,
-     "ev": 0.118,
+     "ev": 0.0939,
      "tier": "royal",
-     "units": 3,
-     "modelLine": -10.9,
+     "units": 2.5,
+     "modelLine": -10.8,
      "lineMove": 25.5,
      "fairLine": -11.1,
      "marketLine": -14,
@@ -1023,7 +1023,7 @@
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "linesAsOf": "2026-12-04T22:35:14.491Z"
+     "linesAsOf": "2026-12-05T07:59:32.993Z"
     }
    ],
    "parlays": [],
@@ -1036,7 +1036,7 @@
    }
   },
   "nfl-2026-12-06": {
-   "computedAt": "2026-12-04T22:35:14.491Z",
+   "computedAt": "2026-12-05T07:59:32.993Z",
    "gamesConsidered": 12,
    "picks": [
     {
@@ -1070,17 +1070,17 @@
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "linesAsOf": "2026-12-04T22:35:14.491Z"
+     "linesAsOf": "2026-12-05T07:59:32.993Z"
     }
    ],
    "parlays": [
     {
      "type": "hail-mary",
      "units": 0.5,
-     "dec": 57.25,
-     "price": 5625,
-     "prob": 0.0208,
-     "ev": 0.1932,
+     "dec": 58.859,
+     "price": 5786,
+     "prob": 0.0203,
+     "ev": 0.194,
      "legs": [
       {
        "gameId": "401873103",
@@ -1089,7 +1089,7 @@
        "line": 16.5,
        "price": 102,
        "label": "MIA +16.5",
-       "win": 0.5248,
+       "win": 0.5249,
        "matchup": "MIA @ DEN"
       },
       {
@@ -1127,9 +1127,9 @@
        "market": "ml",
        "side": "away",
        "line": 0,
-       "price": 256,
+       "price": 266,
        "label": "CAR ML",
-       "win": 0.287,
+       "win": 0.2793,
        "matchup": "CAR @ MIN"
       }
      ],

@@ -219,7 +219,7 @@ async function main() {
         if (!ledger.shadow.some(p => p.slateId === slateId)) {
           const live = entries.filter(e => Date.parse(e.g.date) > nowMs + 5 * 60e3);
           const used = new Set(ledger.picks.filter(p => p.slateId === slateId).map(p => p.gameId));
-          const added = bestAvailable(live, sport, learned.thresholds, used).map(e => ({ ...pickRecord(sport, slateId, slateYmd, e, NOW.toISOString()), linesAsOf: NOW.toISOString(), addedAfterLock: true }));
+          const added = bestAvailable(live, sport, learned.thresholds, used).map(e => { const r = { ...pickRecord(sport, slateId, slateYmd, e, NOW.toISOString()), linesAsOf: NOW.toISOString(), addedAfterLock: true }; if (r.ev >= r.minEv) r.reason = 'Edge appeared after the 10 AM lock (lines moved), so it stays unofficial'; return r; });
           ledger.shadow.push(...added);
           if (added.length) log(`${sport}: added ${added.length} Best Available picks after lock (feature launch)`);
         }

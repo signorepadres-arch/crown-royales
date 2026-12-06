@@ -63,6 +63,10 @@ nav.tabs button:hover{color:var(--text)}
 .tier.royal{background:var(--gold);color:#1a1404}
 .tier.crown{background:rgba(214,178,94,.16);color:var(--gold2);border:1px solid rgba(214,178,94,.35)}
 .tier.lean{background:#22222b;color:var(--text2);border:1px solid var(--line2)}
+.tier.best{background:transparent;color:var(--text2);border:1px dashed var(--line2)}
+.card.best{background:var(--surface);border-style:dashed}
+.card.best .edge-pos.below{color:var(--text2)}
+.bestnote{color:var(--muted);font-size:12.5px;margin:-4px 0 10px}
 .tier.parlay{background:rgba(90,168,255,.12);color:#a9cfff;border:1px solid rgba(90,168,255,.3)}
 .tier.hail{background:rgba(240,101,111,.1);color:#ffb3b8;border:1px solid rgba(240,101,111,.3)}
 .units{font-family:var(--mono);font-size:12.5px;color:var(--text2)}
@@ -157,7 +161,7 @@ const ln = l => l == null ? '—' : l === 0 ? 'PK' : l > 0 ? '+' + l : '' + l;
 const etTime = iso => new Date(iso).toLocaleString('en-US', {timeZone:'America/New_York', weekday:'short', hour:'numeric', minute:'2-digit'}) + ' ET';
 const etDate = ymd => new Date(ymd + 'T12:00:00Z').toLocaleDateString('en-US', {weekday:'long', month:'short', day:'numeric', timeZone:'UTC'});
 const ago = iso => { const m = Math.max(0, Math.round((Date.now() - Date.parse(iso)) / 60000)); if (m < 2) return 'just now'; return m < 60 ? m + 'm ago' : m < 1440 ? Math.round(m / 60) + 'h ago' : Math.round(m / 1440) + 'd ago'; };
-const TIER = {royal:'Crown Royal', crown:'Crown', lean:'Lean'};
+const TIER = {royal:'Crown Royal', crown:'Crown', lean:'Lean', best:'Best Available'};
 const MARKET = {spread:'Spread', ml:'Moneyline', total:'Total'};
 const UNIT = 20; // $ per unit for display
 let D = {}; let live = {};
@@ -222,13 +226,13 @@ function pickCard(p, opts = {}) {
   const lineCmp = p.market === 'total' ? `Model total ${p.modelTotal ?? '—'} vs market ${p.marketTotal ?? '—'}` : `Model ${p.home} ${ln(p.modelLine)} · market ${ln(p.marketLine)}`;
   const clv = p.clvPts != null ? ` · CLV ${sgn(p.clvPts, 1)} pts` : p.clvProb != null && p.status !== 'open' ? ` · CLV ${sgn(p.clvProb * 100, 1)}%` : '';
   return `<article class="card ${p.tier} ${opts.preview ? 'preview' : ''}">
-    <div class="top"><span class="tier ${p.tier}">${TIER[p.tier]}</span><span class="units">${p.units}u · $${(p.units * UNIT).toFixed(0)}</span></div>
+    <div class="top"><span class="tier ${p.tier}">${TIER[p.tier]}</span><span class="units">${p.tier === 'best' ? 'not official · tracked 1u' : `${p.units}u · $${(p.units * UNIT).toFixed(0)}`}</span></div>
     <div class="pick">${esc(p.label)}<span class="price">${am(p.price)}</span></div>
     <div class="matchup">${esc(p.matchup)} · ${etTime(p.kickoff)}</div>
     ${stateRow(p, p.sport)}
-    <div class="metrics"><div>Win %<b class="num">${pct(p.win, 1)}</b></div><div>Edge<b class="num edge-pos">${sgn(p.ev * 100, 1)}%</b></div><div>${p.market === 'ml' ? 'Odds' : MARKET[p.market]}<b class="num">${p.market === 'total' ? p.line : p.market === 'ml' ? am(p.price) : ln(p.line)}</b></div></div>
+    <div class="metrics"><div>Win %<b class="num">${pct(p.win, 1)}</b></div><div>Edge<b class="num edge-pos ${p.tier === 'best' && p.ev < (p.minEv ?? 0) ? 'below' : ''}">${sgn(p.ev * 100, 1)}%</b></div><div>${p.market === 'ml' ? 'Odds' : MARKET[p.market]}<b class="num">${p.market === 'total' ? p.line : p.market === 'ml' ? am(p.price) : ln(p.line)}</b></div></div>
     <div class="edgebar"><span style="width:${Math.min(100, p.ev / 0.12 * 100).toFixed(0)}%"></span></div>
-    <div class="why">${lineCmp}${clv}</div>
+    <div class="why">${lineCmp}${clv}</div>${p.tier === 'best' && p.reason ? `<div class="why">${esc(p.reason)}${p.addedAfterLock ? ` · added ${etTime(p.publishedAt)}` : ''}</div>` : ''}
   </article>`;
 }
 function parlayCard(t) {
@@ -273,15 +277,19 @@ function renderBoard() {
     // The card locks at release time even if the engine hasn't run yet: the snapshot on screen is what gets committed.
     if (s.status === 'preview' && Date.now() >= Date.parse(s.publishAt)) {
       s.status = 'official'; s.publishedAt = s.publishAt; s.clientLocked = true;
-      s.picks = s.preview; s.parlays = s.previewParlays || [];
+      s.picks = s.preview; s.parlays = s.previewParlays || []; s.shadow = s.previewShadow || [];
     }
     const asOf = s.linesAsOf ? ` · lines as of ${etTime(s.linesAsOf)}` : '';
     const pill = s.status === 'official' ? '<span class="pill official">Official · locked</span>' : s.status === 'final' ? '<span class="pill final">Final</span>' : s.status === 'preview' ? '<span class="pill preview">Early look</span>' : '<span class="pill">No games</span>';
     const sub = s.status === 'preview' ? `Official card locks ${etTime(s.publishAt)}. Early picks below can change as lines move${asOf}.` : s.publishedAt ? `Locked ${etTime(s.publishedAt)}${asOf} · ${s.games.length} games on the slate` : s.missed ? 'Release window was missed — no card for this slate.' : '';
     let body;
-    if (s.status === 'preview') body = (s.preview.length ? `<div class="cards">${s.preview.map(p => pickCard(p, {preview: true})).join('')}</div>` : '<div class="empty">No bets clear the edge threshold yet. That\'s a feature: no edge, no bet.</div>') + ((s.previewParlays || []).length ? `<h3 class="sec">Parlays (early look)</h3><div class="cards">${s.previewParlays.map(parlayCard).join('')}</div>` : '');
+    const shadowList = s.status === 'preview' ? (s.previewShadow || []) : (s.shadow || []);
+    const offCount = s.status === 'preview' ? s.preview.length : s.picks.length;
+    const shadowSec = shadowList.length ? `<h3 class="sec">Best Available — below the edge bar</h3><p class="bestnote">${offCount ? 'Other games the model leans on.' : 'Nothing cleared the edge bar, so there is no official play.'} If you bet anyway, these are the model's highest-probability-adjusted plays. Not official; tracked separately at 1u so you can see how they do.</p><div class="cards">${shadowList.map(p => pickCard(p)).join('')}</div>` : '';
+    if (s.status === 'preview') body = (s.preview.length ? `<div class="cards">${s.preview.map(p => pickCard(p, {preview: true})).join('')}</div>` : '<div class="empty">No bets clear the edge threshold yet — no official play unless lines move. See Best Available below.</div>') + ((s.previewParlays || []).length ? `<h3 class="sec">Parlays (early look)</h3><div class="cards">${s.previewParlays.map(parlayCard).join('')}</div>` : '');
     else if (s.status === 'off') body = '<div class="empty">No games on this slate.</div>';
-    else body = (s.picks.length ? `<div class="cards">${s.picks.map(p => pickCard(p)).join('')}</div>` : '<div class="empty">No bet cleared the edge threshold for this slate, so the model passed.</div>') + (s.parlays.length ? `<h3 class="sec">Parlays</h3><div class="cards">${s.parlays.map(parlayCard).join('')}</div>` : '');
+    else body = (s.picks.length ? `<div class="cards">${s.picks.map(p => pickCard(p)).join('')}</div>` : '<div class="empty">No bet cleared the edge threshold for this slate, so there is no official play. See Best Available below.</div>') + (s.parlays.length ? `<h3 class="sec">Parlays</h3><div class="cards">${s.parlays.map(parlayCard).join('')}</div>` : '');
+    body += shadowSec;
     return `<section class="slate"><div class="slate-h"><div><h2>${esc(s.label)} · ${etDate(s.date)}</h2><div class="sub">${sub}</div></div><div>${pill}${s.status === 'preview' ? `<div class="countdown" data-until="${s.publishAt}"></div>` : ''}</div></div>${body}${slateTable(s)}</section>`;
   }).join('');
   tick();
@@ -373,13 +381,24 @@ function renderResults() {
     ${splitTable('Tier', L?.byTier, TIER)}${splitTable('Market', L?.byMarket, MARKET)}${splitTable('Sport', L?.bySport, {nfl:'NFL', cfb:'CFB'})}${splitTable('Side', L?.bySide)}
     ${pl ? `<div class="statgrid"><div class="mini"><div class="l">Crown Parlay</div><div class="v num">${pl.crown.w}-${pl.crown.l}</div><div class="s">${sgn(pl.crown.units)}u</div></div><div class="mini"><div class="l">Hail Mary</div><div class="v num">${pl.hail.w}-${pl.hail.l}</div><div class="s">${sgn(pl.hail.units)}u</div></div><div class="mini"><div class="l">Parlay legs hit</div><div class="v num">${pl.legs.hit}/${pl.legs.n}</div><div class="s">${pl.legs.n ? pct(pl.legs.hit / pl.legs.n, 0) : '—'}</div></div></div>` : ''}
     </div></div>`;
-  h += `<h3 class="sec">Pick ledger</h3><div class="filters"><select id="fSport"><option value="">All sports</option><option value="nfl">NFL</option><option value="cfb">CFB</option></select><select id="fTier"><option value="">All tiers</option><option value="royal">Crown Royal</option><option value="crown">Crown</option><option value="lean">Lean</option></select><select id="fRes"><option value="">All results</option><option value="W">Wins</option><option value="L">Losses</option><option value="P">Pushes</option><option value="open">Open</option></select></div><div id="ledgerTable"></div>`;
+  const SH = D.stats?.shadow;
+  if (SH && (SH.overall.n || SH.overall.open)) {
+    const o = SH.overall, off = L?.overall;
+    h += `<h3 class="sec">Best Available (not official, flat 1u)</h3><div class="box"><p class="note">The model's top plays from games that didn't clear the edge bar. If these beat the official picks over time, the bar is too strict; if they lose, it's doing its job.</p>
+      <div class="statgrid"><div class="mini"><div class="l">Record</div><div class="v num">${o.w}-${o.l}${o.p ? '-' + o.p : ''}</div><div class="s">${o.open} open</div></div>
+      <div class="mini"><div class="l">Units (1u each)</div><div class="v num ${o.units >= 0 ? 'pos' : 'neg'}">${sgn(o.units)}</div><div class="s">ROI ${o.roi != null ? sgn(o.roi * 100, 1) + '%' : '—'}</div></div>
+      <div class="mini"><div class="l">vs official ROI</div><div class="v num">${off?.roi != null ? sgn(off.roi * 100, 1) + '%' : '—'}</div><div class="s">official picks</div></div>
+      <div class="mini"><div class="l">Beat the close</div><div class="v num">${pct(o.beatClose, 0)}</div><div class="s">avg CLV ${o.avgClv != null ? sgn(o.avgClv * 100, 1) + '%' : '—'}</div></div></div>
+      <div style="margin-top:12px">${splitTable('Edge at pick', SH.byEdge)}${splitTable('Market', SH.byMarket, MARKET)}</div></div>`;
+  }
+  h += `<h3 class="sec">Pick ledger</h3><div class="filters"><select id="fSport"><option value="">All sports</option><option value="nfl">NFL</option><option value="cfb">CFB</option></select><select id="fTier"><option value="">All tiers</option><option value="royal">Crown Royal</option><option value="crown">Crown</option><option value="lean">Lean</option><option value="best">Best Available (not official)</option></select><select id="fRes"><option value="">All results</option><option value="W">Wins</option><option value="L">Losses</option><option value="P">Pushes</option><option value="open">Open</option></select></div><div id="ledgerTable"></div>`;
   if (D.legacy) h += `<h3 class="sec">v1 archive (manual picks, Sep 26 – Oct 3)</h3><p class="note" style="color:var(--muted);font-size:12.5px">${esc(D.legacy.note)}</p><div class="tablewrap"><table><thead><tr><th>Date</th><th>Sport</th><th>Tier</th><th>Play</th><th class="r">Result</th></tr></thead><tbody>${D.legacy.picks.map(p => `<tr><td>${p.date.slice(5)}</td><td>${p.sport}</td><td>${esc(p.tier)}</td><td>${esc(p.label)}</td><td class="r res-${p.status}"><b>${p.status === 'W' ? 'WIN' : 'LOSS'}</b></td></tr>`).join('')}</tbody></table></div>`;
   $('#tab-results').innerHTML = h;
   wireLineChart($('#tab-results'));
   const draw = () => {
     const fs = $('#fSport').value, ft = $('#fTier').value, fr = $('#fRes').value;
-    const picks = (led?.picks || []).filter(p => (!fs || p.sport === fs) && (!ft || p.tier === ft) && (!fr || p.status === fr)).sort((a, b) => b.date.localeCompare(a.date) || (b.kickoff || '').localeCompare(a.kickoff || ''));
+    const pool = ft === 'best' ? (led?.shadow || []) : (led?.picks || []);
+    const picks = pool.filter(p => (!fs || p.sport === fs) && (!ft || p.tier === ft) && (!fr || p.status === fr)).sort((a, b) => b.date.localeCompare(a.date) || (b.kickoff || '').localeCompare(a.kickoff || ''));
     $('#ledgerTable').innerHTML = picks.length ? `<div class="tablewrap"><table><thead><tr><th>Date</th><th>Sport</th><th>Tier</th><th>Pick</th><th class="r">Price</th><th class="r">Units</th><th class="r">Win %</th><th class="r">Edge</th><th class="r">Close</th><th class="r">CLV</th><th>Final</th><th class="r">Result</th></tr></thead><tbody>${picks.map(p => `<tr><td>${p.date.slice(5)}</td><td>${p.sport.toUpperCase()}</td><td><span class="tier ${p.tier}">${TIER[p.tier]}</span></td><td><b>${esc(p.label)}</b> <span class="rk">${esc(p.matchup)}</span></td><td class="r num">${am(p.price)}</td><td class="r num">${p.units}</td><td class="r num">${pct(p.win, 0)}</td><td class="r num">${pct(p.ev, 1)}</td><td class="r num">${p.closeLine != null ? (p.market === 'total' ? p.closeLine : ln(p.closeLine)) : p.closePrice != null ? am(p.closePrice) : '—'}</td><td class="r num ${p.clvProb > 0 ? 'pos' : p.clvProb < 0 ? 'neg' : ''}">${p.clvProb != null ? sgn(p.clvProb * 100, 1) + '%' : '—'}</td><td>${esc(p.final || '')}</td><td class="r res-${p.status}"><b>${{W:'WIN',L:'LOSS',P:'PUSH',V:'VOID',open:'OPEN'}[p.status]}</b>${p.profit != null ? ` <span class="num">${sgn(p.profit)}</span>` : ''}</td></tr>`).join('')}</tbody></table></div>` : '<div class="empty">No picks match. The ledger fills in as official cards are published (10 AM ET on slate day).</div>';
   };
   ['#fSport', '#fTier', '#fRes'].forEach(s => $(s).addEventListener('change', draw));

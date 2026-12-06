@@ -3,8 +3,8 @@
 //   fetch ESPN → save lines → backfill closing lines → learn params (walk-forward backtest)
 //   → project the upcoming slate → publish the card at release time → grade → write data/*.json
 import { LEAGUES, scoreboard, parseEvent, coreOdds, parseOdds, stats as fetchStats } from './lib/espn.mjs';
-import { CFG, buildModel, components, lineMove, project, evaluate, selectPicks, buildParlays, backtestRows, tune } from './lib/model.mjs';
-import { gradeLedger, liveStats, simulateBacktest, learnThresholds, summarize } from './lib/grade.mjs';
+import { CFG, buildModel, components, lineMove, project, evaluate, selectPicks, bestAvailable, buildParlays, backtestRows, tune } from './lib/model.mjs';
+import { gradeLedger, liveStats, shadowStats, simulateBacktest, learnThresholds, summarize } from './lib/grade.mjs';
 import { readJSON, writeJSON, etParts, etToDate, addDaysYMD, seasonYear, round } from './lib/util.mjs';
 
 const VERSION = '2.0.0';
@@ -105,12 +105,14 @@ function pickRecord(sport, slateId, slateYmd, e, publishedAt) {
     modelLine: round(-e.proj.muModel, 1), lineMove: round(e.proj.move, 1), fairLine: round(-e.proj.mu, 1), marketLine: round(-e.proj.muMkt, 1),
     modelTotal: round(e.proj.totModel, 1), fairTotal: round(e.proj.tot, 1), marketTotal: e.proj.totMkt,
     publishedAt, status: 'open', profit: null,
+    ...(p.tier === 'best' ? { reason: p.reason, minEv: p.minEv } : {}),
   };
 }
 
 async function main() {
   const t0 = Date.now();
   const ledger = readJSON('ledger.json', { version: 2, slates: {}, picks: [], parlays: [] });
+  ledger.shadow ||= [];
   const model = readJSON('model.json', { params: {}, thresholds: {}, log: [] });
   const board = { generated: NOW.toISOString(), sports: {} };
   const backtests = {};
@@ -175,10 +177,12 @@ async function main() {
       // Snapshot freezes 10 min before release so the site has the final version deployed well before 10:00.
       if (!ledger.slates[slateId] && nowMs < relMs - 10 * 60e3) {
         const pre = entries.filter(e => Date.parse(e.g.date) > relMs);
-        const picks = selectPicks(pre, sport, learned.thresholds).map(e => pickRecord(sport, slateId, slateYmd, e, null));
+        const card = selectPicks(pre, sport, learned.thresholds);
+        const picks = card.map(e => pickRecord(sport, slateId, slateYmd, e, null));
+        const shadow = bestAvailable(pre, sport, learned.thresholds, new Set(card.map(e => e.g.id))).map(e => ({ ...pickRecord(sport, slateId, slateYmd, e, null), linesAsOf: NOW.toISOString() }));
         const parlays = buildParlays(pre).map(t => ({ ...t, id: `${slateId}:${t.type}`, slateId, sport, date: slateYmd, status: 'open', profit: null }));
         picks.forEach(p => { p.linesAsOf = NOW.toISOString(); });
-        ledger.pending[slateId] = { computedAt: NOW.toISOString(), gamesConsidered: pre.length, picks, parlays, params: { a: params.a, w: params.w, at: params.at, wt: params.wt, k: params.k } };
+        ledger.pending[slateId] = { computedAt: NOW.toISOString(), gamesConsidered: pre.length, picks, parlays, shadow, params: { a: params.a, w: params.w, at: params.at, wt: params.wt, k: params.k } };
       }
       if (!ledger.slates[slateId] && nowMs >= relMs && slateGames.length) {
         const snap = ledger.pending[slateId];
@@ -188,6 +192,7 @@ async function main() {
           const parlays = snap.parlays.map(t => ({ ...t, publishedAt: lockedAt, linesAsOf: snap.computedAt }));
           ledger.picks.push(...picks);
           ledger.parlays.push(...parlays);
+          if (snap.shadow) ledger.shadow.push(...snap.shadow.filter(p => Date.parse(p.kickoff) > relMs).map(p => ({ ...p, publishedAt: lockedAt })));
           ledger.slates[slateId] = { sport, date: slateYmd, publishedAt: lockedAt, linesAsOf: snap.computedAt, committedAt: NOW.toISOString(), lockMode: 'snapshot', picks: picks.length, parlays: parlays.length, gamesConsidered: snap.gamesConsidered, params: snap.params };
           log(`${sport}: LOCKED ${slateId} from ${snap.computedAt} snapshot — ${picks.length} picks, ${parlays.length} parlays`);
         } else {
@@ -199,6 +204,8 @@ async function main() {
             const parlays = buildParlays(live).map(t => ({ ...t, id: `${slateId}:${t.type}`, slateId, sport, date: slateYmd, publishedAt, linesAsOf: publishedAt, status: 'open', profit: null }));
             ledger.picks.push(...picks);
             ledger.parlays.push(...parlays);
+            const used = new Set(picks.map(p => p.gameId));
+            ledger.shadow.push(...bestAvailable(live, sport, learned.thresholds, used).map(e => ({ ...pickRecord(sport, slateId, slateYmd, e, publishedAt), linesAsOf: publishedAt })));
             ledger.slates[slateId] = { sport, date: slateYmd, publishedAt, linesAsOf: publishedAt, lockMode: 'late', picks: picks.length, parlays: parlays.length, gamesConsidered: live.length, params: { a: params.a, w: params.w, at: params.at, wt: params.wt, k: params.k } };
             log(`${sport}: LATE LOCK ${slateId} (no snapshot) — ${picks.length} picks`);
           } else {
@@ -207,12 +214,24 @@ async function main() {
         }
         delete ledger.pending[slateId];
       }
+      const pubSlate = ledger.slates[slateId];
+      if (pubSlate?.publishedAt && !pubSlate.shadowDone) {
+        if (!ledger.shadow.some(p => p.slateId === slateId)) {
+          const live = entries.filter(e => Date.parse(e.g.date) > nowMs + 5 * 60e3);
+          const used = new Set(ledger.picks.filter(p => p.slateId === slateId).map(p => p.gameId));
+          const added = bestAvailable(live, sport, learned.thresholds, used).map(e => ({ ...pickRecord(sport, slateId, slateYmd, e, NOW.toISOString()), linesAsOf: NOW.toISOString(), addedAfterLock: true }));
+          ledger.shadow.push(...added);
+          if (added.length) log(`${sport}: added ${added.length} Best Available picks after lock (feature launch)`);
+        }
+        pubSlate.shadowDone = true;
+      }
       for (const k of Object.keys(ledger.pending)) if (ledger.slates[k] || k.slice(4) < etParts(NOW).ymd) delete ledger.pending[k];
       const pub = ledger.slates[slateId];
       if (pub) status = slateGames.every(g => g.completed || g.canceled) ? 'final' : 'official';
       const snap = ledger.pending[slateId];
       const preview = !pub && snap ? snap.picks : [];
       const previewParlays = !pub && snap ? snap.parlays : [];
+      const previewShadow = !pub && snap ? (snap.shadow || []) : [];
 
       board.sports[sport] = {
         sport, label: SLATE_LABEL[sport], slateId, date: slateYmd, status,
@@ -220,7 +239,7 @@ async function main() {
         linesAsOf: pub?.linesAsOf || snap?.computedAt || null, lockMode: pub?.lockMode || null,
         picks: ledger.picks.filter(p => p.slateId === slateId),
         parlays: ledger.parlays.filter(t => t.slateId === slateId),
-        preview, previewParlays, games: gameRows,
+        preview, previewParlays, previewShadow, shadow: ledger.shadow.filter(p => p.slateId === slateId), games: gameRows,
         params: { a: params.a, w: params.w, at: params.at, wt: params.wt, k: params.k, n: params.n },
       };
     } catch (e) { errors.push(`${sport} model: ${e.stack || e.message}`); log('ERROR', e.stack || e.message); }
@@ -232,11 +251,13 @@ async function main() {
   for (const s of Object.values(board.sports)) {
     s.picks = ledger.picks.filter(p => p.slateId === s.slateId);
     s.parlays = ledger.parlays.filter(t => t.slateId === s.slateId);
+    s.shadow = ledger.shadow.filter(p => p.slateId === s.slateId);
   }
   const legacy = readJSON('legacy.json', null);
   const stats = {
     generated: NOW.toISOString(),
     live: liveStats(ledger),
+    shadow: shadowStats(ledger.shadow),
     backtest: backtests,
     legacy: legacy ? summarize(legacy.picks.map(p => ({ ...p, units: 1, profit: 0 }))) : null,
     modelLog: model.log.slice(0, 40),

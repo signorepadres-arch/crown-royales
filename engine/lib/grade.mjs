@@ -44,7 +44,7 @@ export function clv(bet, g, sport) {
 
 export function gradeLedger(ledger, gamesById) {
   let changed = 0;
-  for (const p of ledger.picks) {
+  for (const p of [...ledger.picks, ...(ledger.shadow || [])]) {
     if (p.status !== 'open') continue;
     const g = gamesById[p.sport]?.[p.gameId];
     const r = outcome(p, g);
@@ -191,4 +191,16 @@ export function learnThresholds(ledger, sport, model) {
     }
   }
   return { thresholds: th, log };
+}
+
+// Best Available picks: tracked at a flat 1u, never part of the official record.
+export function shadowStats(shadow = []) {
+  const graded = shadow.filter(p => ['W', 'L', 'P'].includes(p.status));
+  return {
+    overall: summarize(shadow),
+    bySport: group(shadow, p => p.sport),
+    byMarket: group(shadow, p => p.market),
+    byEdge: group(shadow, p => (p.ev >= (p.minEv ?? 0.03) ? 'cleared bar' : p.ev >= 0 ? 'small + edge' : 'negative edge')),
+    calibration: calibration(graded.filter(p => p.status !== 'P').map(p => ({ p: p.win, hit: p.status === 'W' }))),
+  };
 }

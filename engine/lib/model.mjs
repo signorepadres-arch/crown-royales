@@ -164,6 +164,35 @@ export function selectPicks(entries, sport, thresholds) {
   return card;
 }
 
+// Best Available: the model's top plays among games that did NOT make the official card.
+// They don't clear the edge bar (or were cut by card size), so they're tracked separately at a flat 1u.
+export const BEST_N = 3, BEST_MIN_EV = -0.03;
+export function bestAvailable(entries, sport, thresholds, excludeGameIds = new Set(), n = BEST_N) {
+  const cfg = CFG[sport];
+  const out = [];
+  for (const e of entries) {
+    const { comp, proj, cands, g } = e;
+    if (excludeGameIds.has(g.id) || !comp.qualified || proj.mu == null) continue;
+    const sideOk = c => (c.market === 'total'
+      ? proj.totModel != null && Math.abs(proj.totModel - proj.totMkt) <= cfg.maxTotDisagree
+      : Math.abs(proj.muModel - proj.muMkt) <= cfg.maxDisagree);
+    const sane = c => (c.market !== 'spread' || Math.abs(c.line) <= cfg.maxSpread) && (c.market !== 'ml' || (Math.abs(proj.muMkt) <= cfg.maxSpread && c.win >= 0.35));
+    const ok = cands.filter(c => c.ev >= BEST_MIN_EV && c.ev <= cfg.maxEV && sideOk(c) && sane(c));
+    if (!ok.length) continue;
+    ok.sort((x, y) => (y.ev - x.ev) || (y.win - x.win));
+    out.push({ ...e, pick: ok[0] });
+  }
+  out.sort((x, y) => (y.pick.ev - x.pick.ev) || (y.pick.win - x.pick.win));
+  return out.slice(0, n).map(e => {
+    const p = e.pick, min = thresholds[p.market] ?? cfg.minEV[p.market];
+    p.tier = 'best';
+    p.units = 1;
+    p.minEv = min;
+    p.reason = p.ev >= min ? 'Cleared the bar but missed the card-size cap' : `Edge ${(p.ev * 100).toFixed(1)}% is below the ${(min * 100).toFixed(1)}% minimum`;
+    return e;
+  });
+}
+
 // Parlays: a short "Crown Parlay" of high-probability +EV legs, and a long-shot "Hail Mary".
 export function buildParlays(entries) {
   const legs = [];

@@ -38158,7 +38158,7 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "spread": -1.5,
     "spreadHomePrice": -105,
     "spreadAwayPrice": -115,
@@ -38174,7 +38174,7 @@
      "mlAway": -142
     }
    },
-   "closeAt": "2026-12-05T22:15:15.790Z",
+   "closeAt": "2026-12-06T00:14:09.723Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": 2.5,
@@ -48103,15 +48103,15 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "DraftKings",
-    "spread": -4.5,
-    "spreadHomePrice": -110,
-    "spreadAwayPrice": -110,
-    "mlHome": -198,
-    "mlAway": 164,
+    "provider": "Draft Kings",
+    "spread": -4,
+    "spreadHomePrice": -105,
+    "spreadAwayPrice": -115,
+    "mlHome": -192,
+    "mlAway": 160,
     "total": 58.5,
-    "overPrice": -105,
-    "underPrice": -115,
+    "overPrice": -108,
+    "underPrice": -112,
     "open": {
      "spread": -7.5,
      "total": 53.5,
@@ -48119,7 +48119,7 @@
      "mlAway": 220
     }
    },
-   "closeAt": "2026-12-05T22:15:15.790Z",
+   "closeAt": "2026-12-06T00:14:09.723Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": -7.5,
@@ -48231,15 +48231,15 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "spread": -14,
     "spreadHomePrice": -110,
     "spreadAwayPrice": -110,
     "mlHome": -650,
     "mlAway": 470,
     "total": 40.5,
-    "overPrice": -110,
-    "underPrice": -110,
+    "overPrice": -115,
+    "underPrice": -105,
     "open": {
      "spread": 11.5,
      "total": 39.5,
@@ -48247,7 +48247,7 @@
      "mlAway": 330
     }
    },
-   "closeAt": "2026-12-05T22:15:15.790Z",
+   "closeAt": "2026-12-06T00:14:09.723Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": 11.5,
@@ -48468,7 +48468,7 @@
    "state": "in",
    "completed": false,
    "canceled": false,
-   "detail": "10:51 - 2nd",
+   "detail": "10:49 - 4th",
    "home": {
     "id": "61",
     "abbr": "UGA",
@@ -48492,7 +48492,7 @@
     "record": "10-2"
    },
    "hs": 24,
-   "as": 3,
+   "as": 17,
    "close": {
     "provider": "DraftKings",
     "spread": -7.5,
@@ -55782,5 +55782,5 @@
    "as": 0
   }
  },
- "updated": "2026-12-05T22:15:15.790Z"
+ "updated": "2026-12-06T00:14:09.723Z"
 }

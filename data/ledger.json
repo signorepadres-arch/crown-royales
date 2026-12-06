@@ -176,7 +176,7 @@
    "publishedAt": "2026-11-14T18:15:34.089Z",
    "status": "W",
    "profit": 2.232,
-   "final": "TENN 22 \u2013 TA&M 7",
+   "final": "TENN 22 – TA&M 7",
    "closePrice": -115,
    "clvProb": 0.0065,
    "gradedAt": "2026-11-15T02:07:38.468Z"
@@ -212,7 +212,7 @@
    "publishedAt": "2026-11-14T18:15:34.089Z",
    "status": "L",
    "profit": -2,
-   "final": "ORST 41 \u2013 BOIS 46",
+   "final": "ORST 41 – BOIS 46",
    "closeLine": -17.5,
    "clvPts": 1,
    "clvProb": 0.0249,
@@ -249,7 +249,7 @@
    "publishedAt": "2026-11-14T18:15:34.089Z",
    "status": "L",
    "profit": -1,
-   "final": "NEV 28 \u2013 NIU 7",
+   "final": "NEV 28 – NIU 7",
    "closePrice": 195,
    "clvProb": -0.006,
    "gradedAt": "2026-11-15T02:07:38.468Z"
@@ -285,7 +285,7 @@
    "publishedAt": "2026-11-14T18:15:34.089Z",
    "status": "L",
    "profit": -1,
-   "final": "AUB 41 \u2013 MSST 9",
+   "final": "AUB 41 – MSST 9",
    "closeLine": 2.5,
    "clvPts": 0,
    "clvProb": 0,
@@ -323,7 +323,7 @@
    "status": "L",
    "profit": -0.5,
    "linesAsOf": "2026-11-21T11:21:36.491Z",
-   "final": "GASO 45 \u2013 TROY 7",
+   "final": "GASO 45 – TROY 7",
    "closePrice": 250,
    "clvProb": 0.022,
    "gradedAt": "2026-11-22T01:25:08.674Z"
@@ -360,7 +360,7 @@
    "status": "W",
    "profit": 0.98,
    "linesAsOf": "2026-11-21T11:21:36.491Z",
-   "final": "ODU 21 \u2013 CONN 29",
+   "final": "ODU 21 – CONN 29",
    "closeLine": 14,
    "clvPts": -0.5,
    "clvProb": -0.0125,
@@ -398,7 +398,7 @@
    "status": "W",
    "profit": 0.75,
    "linesAsOf": "2026-11-21T11:21:36.491Z",
-   "final": "UCLA 16 \u2013 MICH 18",
+   "final": "UCLA 16 – MICH 18",
    "closePrice": 150,
    "clvProb": 0,
    "gradedAt": "2026-11-22T01:25:08.674Z"
@@ -435,7 +435,7 @@
    "status": "L",
    "profit": -1,
    "linesAsOf": "2026-11-21T11:21:36.491Z",
-   "final": "STAN 44 \u2013 CAL 28",
+   "final": "STAN 44 – CAL 28",
    "closeLine": 2.5,
    "clvPts": 0,
    "clvProb": 0,
@@ -473,7 +473,7 @@
    "status": "L",
    "profit": -1,
    "linesAsOf": "2026-11-28T08:27:13.098Z",
-   "final": "BOIS 49 \u2013 CSU 28",
+   "final": "BOIS 49 – CSU 28",
    "closeLine": 77.5,
    "clvPts": -1,
    "clvProb": -0.0242,
@@ -511,7 +511,7 @@
    "status": "L",
    "profit": -0.5,
    "linesAsOf": "2026-11-29T07:40:36.791Z",
-   "final": "WSH 27 \u2013 ARI 17",
+   "final": "WSH 27 – ARI 17",
    "closePrice": 257,
    "clvProb": 0.0056,
    "gradedAt": "2026-11-30T00:26:23.978Z"
@@ -548,7 +548,7 @@
    "status": "L",
    "profit": -0.5,
    "linesAsOf": "2026-11-29T07:40:36.791Z",
-   "final": "NYG 34 \u2013 IND 30",
+   "final": "NYG 34 – IND 30",
    "closePrice": 178,
    "clvProb": 0.029,
    "gradedAt": "2026-11-29T22:07:30.302Z"
@@ -585,7 +585,7 @@
    "status": "W",
    "profit": 2.273,
    "linesAsOf": "2026-12-05T08:26:49.077Z",
-   "final": "UCLA 21 \u2013 IU 31",
+   "final": "UCLA 21 – IU 31",
    "closeLine": 14,
    "clvPts": 0,
    "clvProb": 0,
@@ -1148,7 +1148,7 @@
  ],
  "pending": {
   "cfb-2026-12-12": {
-   "computedAt": "2026-12-06T16:47:56.918Z",
+   "computedAt": "2026-12-06T17:58:32.243Z",
    "gamesConsidered": 1,
    "picks": [],
    "parlays": [],
@@ -1186,7 +1186,7 @@
      "profit": null,
      "reason": "Edge -1.9% is below the 3.5% minimum",
      "minEv": 0.035,
-     "linesAsOf": "2026-12-06T16:47:56.918Z"
+     "linesAsOf": "2026-12-06T17:58:32.243Z"
     }
    ],
    "params": {

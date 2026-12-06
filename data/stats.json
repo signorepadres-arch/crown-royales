@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T07:49:43.249Z",
+ "generated": "2026-12-06T16:47:56.918Z",
  "live": {
   "overall": {
    "n": 12,
@@ -199,7 +199,7 @@
     "p": 0,
     "units": -3,
     "staked": 3,
-    "open": 0,
+    "open": 1,
     "roi": -1,
     "hit": 0,
     "avgEv": 0.2046,
@@ -264,6 +264,99 @@
     "actual": 0.6667
    }
   ]
+ },
+ "shadow": {
+  "overall": {
+   "n": 0,
+   "w": 0,
+   "l": 0,
+   "p": 0,
+   "units": 0,
+   "staked": 0,
+   "open": 3,
+   "roi": null,
+   "hit": null,
+   "avgEv": null,
+   "avgClv": null,
+   "beatClose": null
+  },
+  "bySport": {
+   "nfl": {
+    "n": 0,
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "units": 0,
+    "staked": 0,
+    "open": 3,
+    "roi": null,
+    "hit": null,
+    "avgEv": null,
+    "avgClv": null,
+    "beatClose": null
+   }
+  },
+  "byMarket": {
+   "total": {
+    "n": 0,
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "units": 0,
+    "staked": 0,
+    "open": 1,
+    "roi": null,
+    "hit": null,
+    "avgEv": null,
+    "avgClv": null,
+    "beatClose": null
+   },
+   "spread": {
+    "n": 0,
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "units": 0,
+    "staked": 0,
+    "open": 2,
+    "roi": null,
+    "hit": null,
+    "avgEv": null,
+    "avgClv": null,
+    "beatClose": null
+   }
+  },
+  "byEdge": {
+   "cleared bar": {
+    "n": 0,
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "units": 0,
+    "staked": 0,
+    "open": 2,
+    "roi": null,
+    "hit": null,
+    "avgEv": null,
+    "avgClv": null,
+    "beatClose": null
+   },
+   "small + edge": {
+    "n": 0,
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "units": 0,
+    "staked": 0,
+    "open": 1,
+    "roi": null,
+    "hit": null,
+    "avgEv": null,
+    "avgClv": null,
+    "beatClose": null
+   }
+  },
+  "calibration": []
  },
  "backtest": {
   "cfb": {

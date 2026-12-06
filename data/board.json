@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T07:49:43.249Z",
+ "generated": "2026-12-06T16:47:56.918Z",
  "sports": {
   "cfb": {
    "sport": "cfb",
@@ -10,12 +10,50 @@
    "publishAt": "2026-12-12T15:00:00.000Z",
    "publishedAt": null,
    "missed": false,
-   "linesAsOf": "2026-12-06T07:49:43.249Z",
+   "linesAsOf": "2026-12-06T16:47:56.918Z",
    "lockMode": null,
    "picks": [],
    "parlays": [],
    "preview": [],
    "previewParlays": [],
+   "previewShadow": [
+    {
+     "id": "cfb-2026-12-12:401862844:ml:away",
+     "slateId": "cfb-2026-12-12",
+     "sport": "cfb",
+     "date": "2026-12-12",
+     "gameId": "401862844",
+     "kickoff": "2026-12-12T20:00Z",
+     "matchup": "NAVY @ ARMY",
+     "away": "NAVY",
+     "home": "ARMY",
+     "label": "NAVY ML",
+     "market": "ml",
+     "side": "away",
+     "line": 0,
+     "price": -105,
+     "oppPrice": -115,
+     "win": 0.5027,
+     "push": 0,
+     "ev": -0.0186,
+     "tier": "best",
+     "units": 1,
+     "modelLine": -0.4,
+     "lineMove": 4,
+     "fairLine": -1,
+     "marketLine": -1.5,
+     "modelTotal": 50.1,
+     "fairTotal": 40.2,
+     "marketTotal": 38.5,
+     "publishedAt": null,
+     "status": "open",
+     "profit": null,
+     "reason": "Edge -1.9% is below the 3.5% minimum",
+     "minEv": 0.035,
+     "linesAsOf": "2026-12-06T16:47:56.918Z"
+    }
+   ],
+   "shadow": [],
    "games": [
     {
      "id": "401862844",
@@ -85,16 +123,14 @@
    "label": "Sunday NFL",
    "slateId": "nfl-2026-12-06",
    "date": "2026-12-06",
-   "status": "preview",
+   "status": "official",
    "publishAt": "2026-12-06T15:00:00.000Z",
-   "publishedAt": null,
+   "publishedAt": "2026-12-06T15:00:00.000Z",
    "missed": false,
    "linesAsOf": "2026-12-06T07:49:43.249Z",
-   "lockMode": null,
+   "lockMode": "snapshot",
    "picks": [],
-   "parlays": [],
-   "preview": [],
-   "previewParlays": [
+   "parlays": [
     {
      "type": "hail-mary",
      "units": 0.5,
@@ -111,7 +147,8 @@
        "price": 101,
        "label": "MIA +16.5",
        "win": 0.5249,
-       "matchup": "MIA @ DEN"
+       "matchup": "MIA @ DEN",
+       "result": null
       },
       {
        "gameId": "401873097",
@@ -121,7 +158,8 @@
        "price": -102,
        "label": "Over 40.5",
        "win": 0.5199,
-       "matchup": "CIN @ CLE"
+       "matchup": "CIN @ CLE",
+       "result": null
       },
       {
        "gameId": "401873105",
@@ -131,7 +169,8 @@
        "price": -102,
        "label": "Over 44.5",
        "win": 0.5199,
-       "matchup": "BUF @ NE"
+       "matchup": "BUF @ NE",
+       "result": null
       },
       {
        "gameId": "401873100",
@@ -141,7 +180,8 @@
        "price": -105,
        "label": "Over 43.5",
        "win": 0.5262,
-       "matchup": "JAX @ CHI"
+       "matchup": "JAX @ CHI",
+       "result": null
       },
       {
        "gameId": "401873104",
@@ -151,7 +191,8 @@
        "price": -101,
        "label": "ARI +3.5",
        "win": 0.5144,
-       "matchup": "PHI @ ARI"
+       "matchup": "PHI @ ARI",
+       "result": null
       },
       {
        "gameId": "401873106",
@@ -161,7 +202,8 @@
        "price": 266,
        "label": "CAR ML",
        "win": 0.2793,
-       "matchup": "CAR @ MIN"
+       "matchup": "CAR @ MIN",
+       "result": null
       }
      ],
      "id": "nfl-2026-12-06:hail-mary",
@@ -169,7 +211,122 @@
      "sport": "nfl",
      "date": "2026-12-06",
      "status": "open",
-     "profit": null
+     "profit": null,
+     "publishedAt": "2026-12-06T15:00:00.000Z",
+     "linesAsOf": "2026-12-06T07:49:43.249Z"
+    }
+   ],
+   "preview": [],
+   "previewParlays": [],
+   "previewShadow": [],
+   "shadow": [
+    {
+     "id": "nfl-2026-12-06:401873097:total:over",
+     "slateId": "nfl-2026-12-06",
+     "sport": "nfl",
+     "date": "2026-12-06",
+     "gameId": "401873097",
+     "kickoff": "2026-12-06T18:00Z",
+     "matchup": "CIN @ CLE",
+     "away": "CIN",
+     "home": "CLE",
+     "label": "Over 39.5",
+     "market": "total",
+     "side": "over",
+     "line": 39.5,
+     "price": -103,
+     "oppPrice": -116,
+     "win": 0.5245,
+     "push": 0,
+     "ev": 0.0337,
+     "tier": "best",
+     "units": 1,
+     "modelLine": 5,
+     "lineMove": -2.5,
+     "fairLine": 6.7,
+     "marketLine": 7,
+     "modelTotal": 44.8,
+     "fairTotal": 40.3,
+     "marketTotal": 39.5,
+     "publishedAt": "2026-12-06T16:47:56.918Z",
+     "status": "open",
+     "profit": null,
+     "reason": "Cleared the bar but missed the card-size cap",
+     "minEv": 0.03,
+     "linesAsOf": "2026-12-06T16:47:56.918Z",
+     "addedAfterLock": true
+    },
+    {
+     "id": "nfl-2026-12-06:401873100:spread:away",
+     "slateId": "nfl-2026-12-06",
+     "sport": "nfl",
+     "date": "2026-12-06",
+     "gameId": "401873100",
+     "kickoff": "2026-12-06T18:00Z",
+     "matchup": "JAX @ CHI",
+     "away": "JAX",
+     "home": "CHI",
+     "label": "JAX +3",
+     "market": "spread",
+     "side": "away",
+     "line": 3,
+     "price": -101,
+     "oppPrice": -119,
+     "win": 0.5031,
+     "push": 0.0295,
+     "ev": 0.0307,
+     "tier": "best",
+     "units": 1,
+     "modelLine": 0.8,
+     "lineMove": 0.5,
+     "fairLine": -2.4,
+     "marketLine": -3,
+     "modelTotal": 49.2,
+     "fairTotal": 43.5,
+     "marketTotal": 42.5,
+     "publishedAt": "2026-12-06T16:47:56.918Z",
+     "status": "open",
+     "profit": null,
+     "reason": "Cleared the bar but missed the card-size cap",
+     "minEv": 0.025,
+     "linesAsOf": "2026-12-06T16:47:56.918Z",
+     "addedAfterLock": true
+    },
+    {
+     "id": "nfl-2026-12-06:401873104:spread:home",
+     "slateId": "nfl-2026-12-06",
+     "sport": "nfl",
+     "date": "2026-12-06",
+     "gameId": "401873104",
+     "kickoff": "2026-12-06T21:05Z",
+     "matchup": "PHI @ ARI",
+     "away": "PHI",
+     "home": "ARI",
+     "label": "ARI +3.5",
+     "market": "spread",
+     "side": "home",
+     "line": 3.5,
+     "price": -101,
+     "oppPrice": -119,
+     "win": 0.5144,
+     "push": 0,
+     "ev": 0.0238,
+     "tier": "best",
+     "units": 1,
+     "modelLine": 0.9,
+     "lineMove": 5,
+     "fairLine": 3,
+     "marketLine": 3.5,
+     "modelTotal": 41.2,
+     "fairTotal": 38.9,
+     "marketTotal": 38.5,
+     "publishedAt": "2026-12-06T16:47:56.918Z",
+     "status": "open",
+     "profit": null,
+     "reason": "Edge 2.4% is below the 2.5% minimum",
+     "minEv": 0.025,
+     "linesAsOf": "2026-12-06T16:47:56.918Z",
+     "addedAfterLock": true
     }
    ],
    "games": [
@@ -201,8 +358,8 @@
      "line": {
       "spread": 7.5,
       "total": 47.5,
-      "mlHome": 295,
-      "mlAway": -370,
+      "mlHome": 293,
+      "mlAway": -367,
       "provider": "DraftKings",
       "openSpread": 3,
       "openTotal": 47.5
@@ -212,7 +369,7 @@
       "fair": 7,
       "total": 46.9,
       "fairTotal": 47.4,
-      "homeWin": 0.255,
+      "homeWin": 0.256,
       "qualified": true,
       "gp": [
        11,
@@ -222,7 +379,7 @@
      "best": {
       "label": "NYG ML",
       "ev": 0.0076,
-      "win": 0.255,
+      "win": 0.256,
       "market": "ml"
      }
     },
@@ -253,9 +410,9 @@
      },
      "line": {
       "spread": 7,
-      "total": 40.5,
-      "mlHome": 288,
-      "mlAway": -361,
+      "total": 39.5,
+      "mlHome": 275,
+      "mlAway": -342,
       "provider": "DraftKings",
       "openSpread": 4.5,
       "openTotal": 45.5
@@ -264,8 +421,8 @@
       "line": 5,
       "fair": 6.7,
       "total": 44.8,
-      "fairTotal": 41.1,
-      "homeWin": 0.254,
+      "fairTotal": 40.3,
+      "homeWin": 0.263,
       "qualified": true,
       "gp": [
        11,
@@ -273,9 +430,9 @@
       ]
      },
      "best": {
-      "label": "Over 40.5",
-      "ev": 0.0296,
-      "win": 0.52,
+      "label": "Over 39.5",
+      "ev": 0.0337,
+      "win": 0.524,
       "market": "total"
      }
     },
@@ -306,9 +463,9 @@
      },
      "line": {
       "spread": 6.5,
-      "total": 53.5,
-      "mlHome": 254,
-      "mlAway": -313,
+      "total": 54.5,
+      "mlHome": 258,
+      "mlAway": -318,
       "provider": "DraftKings",
       "openSpread": 3.5,
       "openTotal": 47.5
@@ -317,8 +474,8 @@
       "line": 3,
       "fair": 6,
       "total": 51.5,
-      "fairTotal": 53.2,
-      "homeWin": 0.284,
+      "fairTotal": 54.1,
+      "homeWin": 0.281,
       "qualified": true,
       "gp": [
        11,
@@ -326,10 +483,10 @@
       ]
      },
      "best": {
-      "label": "ATL ML",
-      "ev": 0.0071,
-      "win": 0.284,
-      "market": "ml"
+      "label": "ATL +6.5",
+      "ev": 0.011,
+      "win": 0.515,
+      "market": "spread"
      }
     },
     {
@@ -358,20 +515,20 @@
       "score": 0
      },
      "line": {
-      "spread": 5.5,
-      "total": 43.5,
-      "mlHome": 221,
-      "mlAway": -268,
+      "spread": 6.5,
+      "total": 44.5,
+      "mlHome": 250,
+      "mlAway": -308,
       "provider": "DraftKings",
       "openSpread": 4.5,
       "openTotal": 45.5
      },
      "model": {
       "line": 2.3,
-      "fair": 5,
+      "fair": 5.9,
       "total": 45.1,
-      "fairTotal": 43.7,
-      "homeWin": 0.312,
+      "fairTotal": 44.6,
+      "homeWin": 0.291,
       "qualified": true,
       "gp": [
        11,
@@ -379,10 +536,10 @@
       ]
      },
      "best": {
-      "label": "NO +5.5",
-      "ev": 0.0143,
-      "win": 0.515,
-      "market": "spread"
+      "label": "NO ML",
+      "ev": 0.0173,
+      "win": 0.291,
+      "market": "ml"
      }
     },
     {
@@ -412,9 +569,9 @@
      },
      "line": {
       "spread": -3,
-      "total": 43.5,
-      "mlHome": -169,
-      "mlAway": 143,
+      "total": 42.5,
+      "mlHome": -174,
+      "mlAway": 146,
       "provider": "DraftKings",
       "openSpread": -2.5,
       "openTotal": 47.5
@@ -423,8 +580,8 @@
       "line": 0.8,
       "fair": -2.4,
       "total": 49.2,
-      "fairTotal": 44.4,
-      "homeWin": 0.587,
+      "fairTotal": 43.5,
+      "homeWin": 0.592,
       "qualified": true,
       "gp": [
        11,
@@ -432,10 +589,10 @@
       ]
      },
      "best": {
-      "label": "Over 43.5",
-      "ev": 0.0273,
-      "win": 0.526,
-      "market": "total"
+      "label": "JAX +3",
+      "ev": 0.0307,
+      "win": 0.503,
+      "market": "spread"
      }
     },
     {
@@ -466,8 +623,8 @@
      "line": {
       "spread": -6,
       "total": 41.5,
-      "mlHome": -290,
-      "mlAway": 237,
+      "mlHome": -284,
+      "mlAway": 232,
       "provider": "DraftKings",
       "openSpread": 1.5,
       "openTotal": 46.5
@@ -477,7 +634,7 @@
       "fair": -5.6,
       "total": 41.8,
       "fairTotal": 41.6,
-      "homeWin": 0.705,
+      "homeWin": 0.701,
       "qualified": true,
       "gp": [
        11,
@@ -486,8 +643,8 @@
      },
      "best": {
       "label": "LAC ML",
-      "ev": -0.0069,
-      "win": 0.295,
+      "ev": -0.0075,
+      "win": 0.299,
       "market": "ml"
      }
     },
@@ -518,9 +675,9 @@
      },
      "line": {
       "spread": 3.5,
-      "total": 42.5,
-      "mlHome": 158,
-      "mlAway": -189,
+      "total": 41.5,
+      "mlHome": 173,
+      "mlAway": -207,
       "provider": "DraftKings",
       "openSpread": 1.5,
       "openTotal": 46.5
@@ -529,8 +686,8 @@
       "line": 3.2,
       "fair": 3.5,
       "total": 45.1,
-      "fairTotal": 42.9,
-      "homeWin": 0.373,
+      "fairTotal": 42,
+      "homeWin": 0.353,
       "qualified": true,
       "gp": [
        11,
@@ -538,10 +695,10 @@
       ]
      },
      "best": {
-      "label": "Over 42.5",
-      "ev": -0.0047,
-      "win": 0.512,
-      "market": "total"
+      "label": "TEN +3.5",
+      "ev": -0.0223,
+      "win": 0.501,
+      "market": "spread"
      }
     },
     {
@@ -624,9 +781,9 @@
      },
      "line": {
       "spread": 3.5,
-      "total": 37.5,
-      "mlHome": 171,
-      "mlAway": -204,
+      "total": 38.5,
+      "mlHome": 173,
+      "mlAway": -207,
       "provider": "DraftKings",
       "openSpread": 8.5,
       "openTotal": 43.5
@@ -635,8 +792,8 @@
       "line": 0.9,
       "fair": 3,
       "total": 41.2,
-      "fairTotal": 38.1,
-      "homeWin": 0.368,
+      "fairTotal": 38.9,
+      "homeWin": 0.366,
       "qualified": true,
       "gp": [
        11,
@@ -678,8 +835,8 @@
      "line": {
       "spread": 8.5,
       "total": 44.5,
-      "mlHome": 350,
-      "mlAway": -450,
+      "mlHome": 354,
+      "mlAway": -456,
       "provider": "DraftKings",
       "openSpread": -1.5,
       "openTotal": 48.5
@@ -697,10 +854,10 @@
       ]
      },
      "best": {
-      "label": "Over 44.5",
-      "ev": 0.0295,
-      "win": 0.52,
-      "market": "total"
+      "label": "NE +8.5",
+      "ev": 0.0005,
+      "win": 0.524,
+      "market": "spread"
      }
     },
     {
@@ -731,8 +888,8 @@
      "line": {
       "spread": -7,
       "total": 44.5,
-      "mlHome": -329,
-      "mlAway": 266,
+      "mlHome": -326,
+      "mlAway": 263,
       "provider": "DraftKings",
       "openSpread": -3.5,
       "openTotal": 42.5
@@ -751,8 +908,8 @@
      },
      "best": {
       "label": "CAR ML",
-      "ev": 0.0223,
-      "win": 0.279,
+      "ev": 0.0215,
+      "win": 0.281,
       "market": "ml"
      }
     },
@@ -784,8 +941,8 @@
      "line": {
       "spread": 2.5,
       "total": 36.5,
-      "mlHome": 116,
-      "mlAway": -137,
+      "mlHome": 109,
+      "mlAway": -129,
       "provider": "DraftKings",
       "openSpread": 1.5,
       "openTotal": 41.5
@@ -795,7 +952,7 @@
       "fair": 2.4,
       "total": 41.2,
       "fairTotal": 37.2,
-      "homeWin": 0.449,
+      "homeWin": 0.463,
       "qualified": true,
       "gp": [
        11,
@@ -804,7 +961,7 @@
      },
      "best": {
       "label": "Over 36.5",
-      "ev": -0.0123,
+      "ev": 0.0006,
       "win": 0.522,
       "market": "total"
      }

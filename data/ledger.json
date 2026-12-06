@@ -1148,7 +1148,7 @@
  ],
  "pending": {
   "cfb-2026-12-12": {
-   "computedAt": "2026-12-06T17:58:32.243Z",
+   "computedAt": "2026-12-06T19:05:20.172Z",
    "gamesConsidered": 1,
    "picks": [],
    "parlays": [],
@@ -1167,11 +1167,11 @@
      "market": "ml",
      "side": "away",
      "line": 0,
-     "price": -105,
-     "oppPrice": -115,
-     "win": 0.5027,
+     "price": -108,
+     "oppPrice": -112,
+     "win": 0.5092,
      "push": 0,
-     "ev": -0.0186,
+     "ev": -0.0194,
      "tier": "best",
      "units": 1,
      "modelLine": -0.4,
@@ -1186,7 +1186,7 @@
      "profit": null,
      "reason": "Edge -1.9% is below the 3.5% minimum",
      "minEv": 0.035,
-     "linesAsOf": "2026-12-06T17:58:32.243Z"
+     "linesAsOf": "2026-12-06T19:05:20.172Z"
     }
    ],
    "params": {

@@ -20898,7 +20898,7 @@
     "name": "Wake Forest",
     "full": "Wake Forest Demon Deacons",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
-    "color": "ceb888",
+    "color": "2c2a29",
     "fbs": true,
     "rank": 8,
     "record": "11-1"
@@ -21311,7 +21311,7 @@
     "name": "Wake Forest",
     "full": "Wake Forest Demon Deacons",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
-    "color": "ceb888",
+    "color": "2c2a29",
     "fbs": true,
     "rank": 7,
     "record": "12-1"
@@ -38160,13 +38160,13 @@
    "close": {
     "provider": "Draft Kings",
     "spread": -1.5,
-    "spreadHomePrice": -105,
-    "spreadAwayPrice": -115,
-    "mlHome": -115,
-    "mlAway": -105,
+    "spreadHomePrice": -102,
+    "spreadAwayPrice": -118,
+    "mlHome": -112,
+    "mlAway": -108,
     "total": 38.5,
-    "overPrice": -110,
-    "underPrice": -110,
+    "overPrice": 100,
+    "underPrice": -120,
     "open": {
      "spread": 2.5,
      "total": 37.5,
@@ -38174,7 +38174,7 @@
      "mlAway": -142
     }
    },
-   "closeAt": "2026-12-06T17:58:32.243Z",
+   "closeAt": "2026-12-06T19:05:20.172Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": 2.5,
@@ -55796,5 +55796,5 @@
    "as": 0
   }
  },
- "updated": "2026-12-06T17:58:32.243Z"
+ "updated": "2026-12-06T19:05:20.172Z"
 }

@@ -1089,7 +1089,7 @@
      "label": "Over 40.5",
      "win": 0.5199,
      "matchup": "CIN @ CLE",
-     "result": null
+     "result": "L"
     },
     {
      "gameId": "401873105",
@@ -1111,7 +1111,7 @@
      "label": "Over 43.5",
      "win": 0.5262,
      "matchup": "JAX @ CHI",
-     "result": null
+     "result": "L"
     },
     {
      "gameId": "401873104",
@@ -1140,15 +1140,17 @@
    "slateId": "nfl-2026-12-06",
    "sport": "nfl",
    "date": "2026-12-06",
-   "status": "open",
-   "profit": null,
+   "status": "L",
+   "profit": -0.5,
    "publishedAt": "2026-12-06T15:00:00.000Z",
-   "linesAsOf": "2026-12-06T07:49:43.249Z"
+   "linesAsOf": "2026-12-06T07:49:43.249Z",
+   "legsHit": 0,
+   "gradedAt": "2026-12-06T22:20:20.840Z"
   }
  ],
  "pending": {
   "cfb-2026-12-12": {
-   "computedAt": "2026-12-06T19:05:20.172Z",
+   "computedAt": "2026-12-06T22:20:17.337Z",
    "gamesConsidered": 1,
    "picks": [],
    "parlays": [],
@@ -1174,7 +1176,7 @@
      "ev": -0.0194,
      "tier": "best",
      "units": 1,
-     "modelLine": -0.4,
+     "modelLine": -0.5,
      "lineMove": 4,
      "fairLine": -1,
      "marketLine": -1.5,
@@ -1186,7 +1188,7 @@
      "profit": null,
      "reason": "Edge -1.9% is below the 3.5% minimum",
      "minEv": 0.035,
-     "linesAsOf": "2026-12-06T19:05:20.172Z"
+     "linesAsOf": "2026-12-06T22:20:17.337Z"
     }
    ],
    "params": {
@@ -1228,12 +1230,17 @@
    "fairTotal": 40.3,
    "marketTotal": 39.5,
    "publishedAt": "2026-12-06T16:47:56.918Z",
-   "status": "open",
-   "profit": null,
+   "status": "L",
+   "profit": -1,
    "reason": "Edge appeared after the 10 AM lock (lines moved), so it stays unofficial",
    "minEv": 0.03,
    "linesAsOf": "2026-12-06T16:47:56.918Z",
-   "addedAfterLock": true
+   "addedAfterLock": true,
+   "final": "CIN 10 – CLE 27",
+   "closeLine": 39.5,
+   "clvPts": 0,
+   "clvProb": 0,
+   "gradedAt": "2026-12-06T22:20:20.840Z"
   },
   {
    "id": "nfl-2026-12-06:401873100:spread:away",
@@ -1264,12 +1271,17 @@
    "fairTotal": 43.5,
    "marketTotal": 42.5,
    "publishedAt": "2026-12-06T16:47:56.918Z",
-   "status": "open",
-   "profit": null,
+   "status": "L",
+   "profit": -1,
    "reason": "Edge appeared after the 10 AM lock (lines moved), so it stays unofficial",
    "minEv": 0.025,
    "linesAsOf": "2026-12-06T16:47:56.918Z",
-   "addedAfterLock": true
+   "addedAfterLock": true,
+   "final": "JAX 9 – CHI 27",
+   "closeLine": 3,
+   "clvPts": 0,
+   "clvProb": 0,
+   "gradedAt": "2026-12-06T22:20:20.840Z"
   },
   {
    "id": "nfl-2026-12-06:401873104:spread:home",

@@ -563,9 +563,14 @@
    "fairTotal": 39.7,
    "marketTotal": 38.5,
    "publishedAt": "2026-12-05T15:00:00.000Z",
-   "status": "open",
-   "profit": null,
-   "linesAsOf": "2026-12-05T08:26:49.077Z"
+   "status": "W",
+   "profit": 2.273,
+   "linesAsOf": "2026-12-05T08:26:49.077Z",
+   "final": "UCLA 21 – IU 31",
+   "closeLine": 14,
+   "clvPts": 0,
+   "clvProb": 0,
+   "gradedAt": "2026-12-06T07:49:46.759Z"
   }
  ],
  "parlays": [
@@ -1040,17 +1045,17 @@
  ],
  "pending": {
   "nfl-2026-12-06": {
-   "computedAt": "2026-12-06T03:29:53.438Z",
+   "computedAt": "2026-12-06T07:49:43.249Z",
    "gamesConsidered": 12,
    "picks": [],
    "parlays": [
     {
      "type": "hail-mary",
      "units": 0.5,
-     "dec": 56.452,
-     "price": 5545,
-     "prob": 0.0207,
-     "ev": 0.1676,
+     "dec": 112.103,
+     "price": 11110,
+     "prob": 0.0107,
+     "ev": 0.2024,
      "legs": [
       {
        "gameId": "401873103",
@@ -1061,6 +1066,16 @@
        "label": "MIA +16.5",
        "win": 0.5249,
        "matchup": "MIA @ DEN"
+      },
+      {
+       "gameId": "401873097",
+       "market": "total",
+       "side": "over",
+       "line": 40.5,
+       "price": -102,
+       "label": "Over 40.5",
+       "win": 0.5199,
+       "matchup": "CIN @ CLE"
       },
       {
        "gameId": "401873105",
@@ -1097,9 +1112,9 @@
        "market": "ml",
        "side": "away",
        "line": 0,
-       "price": 265,
+       "price": 266,
        "label": "CAR ML",
-       "win": 0.28,
+       "win": 0.2793,
        "matchup": "CAR @ MIN"
       }
      ],
@@ -1117,6 +1132,19 @@
     "at": 0.266,
     "wt": 0.15,
     "k": 0.014
+   }
+  },
+  "cfb-2026-12-12": {
+   "computedAt": "2026-12-06T07:49:43.249Z",
+   "gamesConsidered": 1,
+   "picks": [],
+   "parlays": [],
+   "params": {
+    "a": 0.098,
+    "w": 0.15,
+    "at": 0.098,
+    "wt": 0.15,
+    "k": -0.096
    }
   }
  }

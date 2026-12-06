@@ -38174,7 +38174,7 @@
      "mlAway": -142
     }
    },
-   "closeAt": "2026-12-06T03:29:53.438Z",
+   "closeAt": "2026-12-06T07:49:43.249Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": 2.5,
@@ -48074,10 +48074,10 @@
    "week": 14,
    "seasonType": 2,
    "neutral": false,
-   "state": "in",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "canceled": false,
-   "detail": "8:56 - 3rd",
+   "detail": "Final/OT",
    "home": {
     "id": "2636",
     "abbr": "UTSA",
@@ -48087,7 +48087,7 @@
     "color": "0c2340",
     "fbs": true,
     "rank": null,
-    "record": "10-2"
+    "record": "11-2"
    },
    "away": {
     "id": "249",
@@ -48098,10 +48098,10 @@
     "color": "068f33",
     "fbs": true,
     "rank": null,
-    "record": "8-4"
+    "record": "8-5"
    },
-   "hs": 21,
-   "as": 17,
+   "hs": 39,
+   "as": 38,
    "close": {
     "provider": "DraftKings",
     "spread": -4.5,
@@ -48209,10 +48209,10 @@
    "week": 14,
    "seasonType": 2,
    "neutral": true,
-   "state": "in",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "canceled": false,
-   "detail": "5:35 - 3rd",
+   "detail": "Final",
    "home": {
     "id": "84",
     "abbr": "IU",
@@ -48222,7 +48222,7 @@
     "color": "970310",
     "fbs": true,
     "rank": 11,
-    "record": "10-2"
+    "record": "11-2"
    },
    "away": {
     "id": "26",
@@ -48233,10 +48233,10 @@
     "color": "2774ae",
     "fbs": true,
     "rank": 14,
-    "record": "10-2"
+    "record": "10-3"
    },
-   "hs": 24,
-   "as": 14,
+   "hs": 31,
+   "as": 21,
    "close": {
     "provider": "DraftKings",
     "spread": -14,
@@ -55796,5 +55796,5 @@
    "as": 0
   }
  },
- "updated": "2026-12-06T03:29:53.438Z"
+ "updated": "2026-12-06T07:49:43.249Z"
 }

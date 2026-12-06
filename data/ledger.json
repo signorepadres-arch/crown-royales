@@ -1040,71 +1040,27 @@
  ],
  "pending": {
   "nfl-2026-12-06": {
-   "computedAt": "2026-12-06T00:14:09.723Z",
+   "computedAt": "2026-12-06T03:29:53.438Z",
    "gamesConsidered": 12,
-   "picks": [
-    {
-     "id": "nfl-2026-12-06:401873099:spread:home",
-     "slateId": "nfl-2026-12-06",
-     "sport": "nfl",
-     "date": "2026-12-06",
-     "gameId": "401873099",
-     "kickoff": "2026-12-06T18:00Z",
-     "matchup": "GB @ NO",
-     "away": "GB",
-     "home": "NO",
-     "label": "NO +5.5",
-     "market": "spread",
-     "side": "home",
-     "line": 5.5,
-     "price": 102,
-     "oppPrice": -122,
-     "win": 0.5146,
-     "push": 0,
-     "ev": 0.0396,
-     "tier": "lean",
-     "units": 1,
-     "modelLine": 2.3,
-     "lineMove": -1,
-     "fairLine": 5,
-     "marketLine": 5.5,
-     "modelTotal": 45.1,
-     "fairTotal": 43.7,
-     "marketTotal": 43.5,
-     "publishedAt": null,
-     "status": "open",
-     "profit": null,
-     "linesAsOf": "2026-12-06T00:14:09.723Z"
-    }
-   ],
+   "picks": [],
    "parlays": [
     {
      "type": "hail-mary",
      "units": 0.5,
-     "dec": 57.743,
-     "price": 5674,
-     "prob": 0.0206,
-     "ev": 0.1919,
+     "dec": 56.452,
+     "price": 5545,
+     "prob": 0.0207,
+     "ev": 0.1676,
      "legs": [
       {
        "gameId": "401873103",
        "market": "spread",
        "side": "away",
        "line": 16.5,
-       "price": 102,
+       "price": 101,
        "label": "MIA +16.5",
        "win": 0.5249,
        "matchup": "MIA @ DEN"
-      },
-      {
-       "gameId": "401873099",
-       "market": "spread",
-       "side": "home",
-       "line": 5.5,
-       "price": 102,
-       "label": "NO +5.5",
-       "win": 0.5146,
-       "matchup": "GB @ NO"
       },
       {
        "gameId": "401873105",
@@ -1127,13 +1083,23 @@
        "matchup": "JAX @ CHI"
       },
       {
+       "gameId": "401873104",
+       "market": "spread",
+       "side": "home",
+       "line": 3.5,
+       "price": -101,
+       "label": "ARI +3.5",
+       "win": 0.5144,
+       "matchup": "PHI @ ARI"
+      },
+      {
        "gameId": "401873106",
        "market": "ml",
        "side": "away",
        "line": 0,
-       "price": 266,
+       "price": 265,
        "label": "CAR ML",
-       "win": 0.2793,
+       "win": 0.28,
        "matchup": "CAR @ MIN"
       }
      ],

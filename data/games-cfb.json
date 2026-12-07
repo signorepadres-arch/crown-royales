@@ -38158,7 +38158,7 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "spread": -1.5,
     "spreadHomePrice": -102,
     "spreadAwayPrice": -118,
@@ -38174,7 +38174,7 @@
      "mlAway": -142
     }
    },
-   "closeAt": "2026-12-06T22:20:17.337Z",
+   "closeAt": "2026-12-07T00:21:44.297Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": 2.5,
@@ -55796,5 +55796,5 @@
    "as": 0
   }
  },
- "updated": "2026-12-06T22:20:17.337Z"
+ "updated": "2026-12-07T00:21:44.297Z"
 }

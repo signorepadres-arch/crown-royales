@@ -1150,7 +1150,7 @@
  ],
  "pending": {
   "cfb-2026-12-12": {
-   "computedAt": "2026-12-06T22:20:17.337Z",
+   "computedAt": "2026-12-07T00:21:44.297Z",
    "gamesConsidered": 1,
    "picks": [],
    "parlays": [],
@@ -1188,7 +1188,7 @@
      "profit": null,
      "reason": "Edge -1.9% is below the 3.5% minimum",
      "minEv": 0.035,
-     "linesAsOf": "2026-12-06T22:20:17.337Z"
+     "linesAsOf": "2026-12-07T00:21:44.297Z"
     }
    ],
    "params": {
@@ -1312,12 +1312,17 @@
    "fairTotal": 38.9,
    "marketTotal": 38.5,
    "publishedAt": "2026-12-06T16:47:56.918Z",
-   "status": "open",
-   "profit": null,
+   "status": "W",
+   "profit": 0.99,
    "reason": "Edge 2.4% is below the 2.5% minimum",
    "minEv": 0.025,
    "linesAsOf": "2026-12-06T16:47:56.918Z",
-   "addedAfterLock": true
+   "addedAfterLock": true,
+   "final": "PHI 38 – ARI 39",
+   "closeLine": 3.5,
+   "clvPts": 0,
+   "clvProb": 0,
+   "gradedAt": "2026-12-07T00:21:48.314Z"
   }
  ]
 }

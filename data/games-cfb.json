@@ -38159,11 +38159,11 @@
    "as": 0,
    "close": {
     "provider": "Draft Kings",
-    "spread": 1.5,
-    "spreadHomePrice": -105,
-    "spreadAwayPrice": -115,
-    "mlHome": 102,
-    "mlAway": -122,
+    "spread": 2.5,
+    "spreadHomePrice": -112,
+    "spreadAwayPrice": -108,
+    "mlHome": 114,
+    "mlAway": -135,
     "total": 37.5,
     "overPrice": -102,
     "underPrice": -118,
@@ -38174,7 +38174,7 @@
      "mlAway": -142
     }
    },
-   "closeAt": "2026-12-08T18:44:29.844Z",
+   "closeAt": "2026-12-09T05:54:44.038Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": 2.5,
@@ -55796,5 +55796,5 @@
    "as": 0
   }
  },
- "updated": "2026-12-08T18:44:29.844Z"
+ "updated": "2026-12-09T05:54:44.038Z"
 }

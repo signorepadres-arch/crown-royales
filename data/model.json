@@ -18,27 +18,27 @@
    },
    "mseTotMarket": 231.49,
    "mseTotBlend": 233.09,
-   "updated": "2026-12-10T14:34:34.596Z"
+   "updated": "2026-12-11T07:39:39.422Z"
   },
   "nfl": {
-   "n": 145,
-   "a": 0.254,
-   "w": 0.153,
-   "at": 0.254,
+   "n": 146,
+   "a": 0.253,
+   "w": 0.152,
+   "at": 0.253,
    "wt": 0.15,
-   "k": 0.03,
-   "mseMarket": 129.89,
-   "mseModel": 143.73,
-   "mseBlend": 130.86,
-   "nMove": 129,
+   "k": 0.015,
+   "mseMarket": 129.09,
+   "mseModel": 142.76,
+   "mseBlend": 130,
+   "nMove": 130,
    "steam": {
-    "n": 127,
+    "n": 128,
     "w": 66,
-    "hit": 0.5197
+    "hit": 0.5156
    },
-   "mseTotMarket": 167.63,
-   "mseTotBlend": 169.2,
-   "updated": "2026-12-10T14:34:34.596Z"
+   "mseTotMarket": 169.36,
+   "mseTotBlend": 171,
+   "updated": "2026-12-11T07:39:39.422Z"
   }
  },
  "thresholds": {

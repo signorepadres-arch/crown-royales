@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T02:35:10.302Z",
+ "generated": "2026-12-12T15:05:43.139Z",
  "live": {
   "overall": {
    "n": 12,
@@ -277,7 +277,7 @@
    "p": 0,
    "units": -1.01,
    "staked": 3,
-   "open": 0,
+   "open": 1,
    "roi": -0.3367,
    "hit": 0.3333,
    "avgEv": 0.0294,
@@ -298,6 +298,20 @@
     "avgEv": 0.0294,
     "avgClv": 0,
     "beatClose": 0
+   },
+   "cfb": {
+    "n": 0,
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "units": 0,
+    "staked": 0,
+    "open": 1,
+    "roi": null,
+    "hit": null,
+    "avgEv": null,
+    "avgClv": null,
+    "beatClose": null
    }
   },
   "byMarket": {
@@ -328,6 +342,20 @@
     "avgEv": 0.0273,
     "avgClv": 0,
     "beatClose": 0
+   },
+   "ml": {
+    "n": 0,
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "units": 0,
+    "staked": 0,
+    "open": 1,
+    "roi": null,
+    "hit": null,
+    "avgEv": null,
+    "avgClv": null,
+    "beatClose": null
    }
   },
   "byEdge": {
@@ -358,6 +386,20 @@
     "avgEv": 0.0238,
     "avgClv": 0,
     "beatClose": 0
+   },
+   "negative edge": {
+    "n": 0,
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "units": 0,
+    "staked": 0,
+    "open": 1,
+    "roi": null,
+    "hit": null,
+    "avgEv": null,
+    "avgClv": null,
+    "beatClose": null
    }
   },
   "calibration": [

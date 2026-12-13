@@ -1169,7 +1169,7 @@
  ],
  "pending": {
   "nfl-2026-12-13": {
-   "computedAt": "2026-12-13T02:36:42.949Z",
+   "computedAt": "2026-12-13T05:55:19.645Z",
    "gamesConsidered": 13,
    "picks": [],
    "parlays": [
@@ -1264,7 +1264,7 @@
      "profit": null,
      "reason": "Edge 2.3% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-13T02:36:42.949Z"
+     "linesAsOf": "2026-12-13T05:55:19.645Z"
     },
     {
      "id": "nfl-2026-12-13:401873119:spread:home",
@@ -1299,7 +1299,7 @@
      "profit": null,
      "reason": "Edge 0.9% is below the 2.5% minimum",
      "minEv": 0.025,
-     "linesAsOf": "2026-12-13T02:36:42.949Z"
+     "linesAsOf": "2026-12-13T05:55:19.645Z"
     },
     {
      "id": "nfl-2026-12-13:401873117:total:under",
@@ -1319,7 +1319,7 @@
      "oppPrice": -114,
      "win": 0.5139,
      "push": 0,
-     "ev": 0.0032,
+     "ev": 0.0033,
      "tier": "best",
      "units": 1,
      "modelLine": -10.2,
@@ -1334,7 +1334,7 @@
      "profit": null,
      "reason": "Edge 0.3% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-13T02:36:42.949Z"
+     "linesAsOf": "2026-12-13T05:55:19.645Z"
     }
    ],
    "params": {
@@ -1343,6 +1343,91 @@
     "at": 0.253,
     "wt": 0.15,
     "k": 0.015
+   }
+  },
+  "cfb-2026-12-19": {
+   "computedAt": "2026-12-13T05:55:19.645Z",
+   "gamesConsidered": 3,
+   "picks": [],
+   "parlays": [],
+   "shadow": [
+    {
+     "id": "cfb-2026-12-19:401874297:spread:away",
+     "slateId": "cfb-2026-12-19",
+     "sport": "cfb",
+     "date": "2026-12-19",
+     "gameId": "401874297",
+     "kickoff": "2026-12-19T20:30Z",
+     "matchup": "BOIS @ TEX",
+     "away": "BOIS",
+     "home": "TEX",
+     "label": "BOIS +20.5",
+     "market": "spread",
+     "side": "away",
+     "line": 20.5,
+     "price": -110,
+     "oppPrice": -110,
+     "win": 0.5272,
+     "push": 0,
+     "ev": 0.0065,
+     "tier": "best",
+     "units": 1,
+     "modelLine": -12.9,
+     "lineMove": -0.5,
+     "fairLine": -19.4,
+     "marketLine": -20.5,
+     "modelTotal": 53.8,
+     "fairTotal": 51.8,
+     "marketTotal": 51.5,
+     "publishedAt": null,
+     "status": "open",
+     "profit": null,
+     "reason": "Edge 0.6% is below the 3.0% minimum",
+     "minEv": 0.03,
+     "linesAsOf": "2026-12-13T05:55:19.645Z"
+    },
+    {
+     "id": "cfb-2026-12-19:401874298:total:under",
+     "slateId": "cfb-2026-12-19",
+     "sport": "cfb",
+     "date": "2026-12-19",
+     "gameId": "401874298",
+     "kickoff": "2026-12-20T00:30Z",
+     "matchup": "TTU @ MIA",
+     "away": "TTU",
+     "home": "MIA",
+     "label": "Under 64.5",
+     "market": "total",
+     "side": "under",
+     "line": 64.5,
+     "price": -112,
+     "oppPrice": -108,
+     "win": 0.5145,
+     "push": 0,
+     "ev": -0.0262,
+     "tier": "best",
+     "units": 1,
+     "modelLine": -9.3,
+     "lineMove": 0.5,
+     "fairLine": -7.3,
+     "marketLine": -7,
+     "modelTotal": 60.5,
+     "fairTotal": 63.9,
+     "marketTotal": 64.5,
+     "publishedAt": null,
+     "status": "open",
+     "profit": null,
+     "reason": "Edge -2.6% is below the 3.5% minimum",
+     "minEv": 0.035,
+     "linesAsOf": "2026-12-13T05:55:19.645Z"
+    }
+   ],
+   "params": {
+    "a": 0.098,
+    "w": 0.15,
+    "at": 0.098,
+    "wt": 0.15,
+    "k": -0.096
    }
   }
  },

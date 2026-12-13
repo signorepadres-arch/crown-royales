@@ -55523,6 +55523,2651 @@
    },
    "coreTried": true
   },
+  "401874295": {
+   "id": "401874295",
+   "date": "2026-12-19T01:00Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": false,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/18 - 8:00 PM EST",
+   "home": {
+    "id": "252",
+    "abbr": "BYU",
+    "name": "BYU",
+    "full": "BYU Cougars",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
+    "color": "0047ba",
+    "fbs": true,
+    "rank": 8,
+    "record": "10-2"
+   },
+   "away": {
+    "id": "84",
+    "abbr": "IU",
+    "name": "Indiana",
+    "full": "Indiana Hoosiers",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
+    "color": "970310",
+    "fbs": true,
+    "rank": 9,
+    "record": "11-2"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": -1.5,
+    "spreadHomePrice": -115,
+    "spreadAwayPrice": -105,
+    "mlHome": -125,
+    "mlAway": 105,
+    "total": 43.5,
+    "overPrice": -118,
+    "underPrice": -102,
+    "open": {
+     "spread": 2.5,
+     "total": 43.5,
+     "mlHome": 120,
+     "mlAway": -142
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": 2.5,
+    "total": 43.5,
+    "mlHome": 120,
+    "mlAway": -142
+   }
+  },
+  "401874296": {
+   "id": "401874296",
+   "date": "2026-12-19T17:00Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": false,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/19 - 12:00 PM EST",
+   "home": {
+    "id": "2633",
+    "abbr": "TENN",
+    "name": "Tennessee",
+    "full": "Tennessee Volunteers",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png",
+    "color": "ff8200",
+    "fbs": true,
+    "rank": 6,
+    "record": "10-2"
+   },
+   "away": {
+    "id": "2294",
+    "abbr": "IOWA",
+    "name": "Iowa",
+    "full": "Iowa Hawkeyes",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
+    "color": "231f20",
+    "fbs": true,
+    "rank": 11,
+    "record": "10-2"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": -4,
+    "spreadHomePrice": -112,
+    "spreadAwayPrice": -108,
+    "mlHome": -198,
+    "mlAway": 164,
+    "total": 36.5,
+    "overPrice": -120,
+    "underPrice": 100,
+    "open": {
+     "spread": -6,
+     "total": 37.5,
+     "mlHome": -250,
+     "mlAway": 205
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": -6,
+    "total": 37.5,
+    "mlHome": -250,
+    "mlAway": 205
+   }
+  },
+  "401874297": {
+   "id": "401874297",
+   "date": "2026-12-19T20:30Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": false,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/19 - 3:30 PM EST",
+   "home": {
+    "id": "251",
+    "abbr": "TEX",
+    "name": "Texas",
+    "full": "Texas Longhorns",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
+    "color": "af5c37",
+    "fbs": true,
+    "rank": 5,
+    "record": "10-3"
+   },
+   "away": {
+    "id": "68",
+    "abbr": "BOIS",
+    "name": "Boise St",
+    "full": "Boise State Broncos",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
+    "color": "0033a0",
+    "fbs": true,
+    "rank": 12,
+    "record": "11-2"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": -20.5,
+    "spreadHomePrice": -110,
+    "spreadAwayPrice": -110,
+    "mlHome": -1450,
+    "mlAway": 850,
+    "total": 51.5,
+    "overPrice": -108,
+    "underPrice": -112,
+    "open": {
+     "spread": -21,
+     "total": 50.5,
+     "mlHome": -1650,
+     "mlAway": 950
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": -21,
+    "total": 50.5,
+    "mlHome": -1650,
+    "mlAway": 950
+   }
+  },
+  "401874298": {
+   "id": "401874298",
+   "date": "2026-12-20T00:30Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": false,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/19 - 7:30 PM EST",
+   "home": {
+    "id": "2390",
+    "abbr": "MIA",
+    "name": "Miami",
+    "full": "Miami Hurricanes",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
+    "color": "f47423",
+    "fbs": true,
+    "rank": 7,
+    "record": "11-2"
+   },
+   "away": {
+    "id": "2641",
+    "abbr": "TTU",
+    "name": "Texas Tech",
+    "full": "Texas Tech Red Raiders",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
+    "color": "da291c",
+    "fbs": true,
+    "rank": 10,
+    "record": "11-2"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": -7,
+    "spreadHomePrice": -112,
+    "spreadAwayPrice": -108,
+    "mlHome": -265,
+    "mlAway": 215,
+    "total": 64.5,
+    "overPrice": -108,
+    "underPrice": -112,
+    "open": {
+     "spread": -6.5,
+     "total": 64.5,
+     "mlHome": -245,
+     "mlAway": 200
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": -6.5,
+    "total": 64.5,
+    "mlHome": -245,
+    "mlAway": 200
+   }
+  },
+  "401874299": {
+   "id": "401874299",
+   "date": "2026-12-31T00:30Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/30 - 7:30 PM EST",
+   "home": {
+    "id": "254",
+    "abbr": "UTAH",
+    "name": "Utah",
+    "full": "Utah Utes",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
+    "color": "be0000",
+    "fbs": true,
+    "rank": 2,
+    "record": "13-0"
+   },
+   "away": {
+    "id": "-2",
+    "abbr": "TBD",
+    "name": "TBD",
+    "full": "TBD",
+    "logo": null,
+    "color": null,
+    "fbs": null,
+    "rank": null,
+    "record": null
+   },
+   "hs": 0,
+   "as": 0
+  },
+  "401874300": {
+   "id": "401874300",
+   "date": "2027-01-15T00:30Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "1/14 - 7:30 PM EST",
+   "home": {
+    "id": "-1",
+    "abbr": "TBD",
+    "name": "TBD",
+    "full": "TBD",
+    "logo": null,
+    "color": null,
+    "fbs": null,
+    "rank": null,
+    "record": null
+   },
+   "away": {
+    "id": "-2",
+    "abbr": "TBD",
+    "name": "TBD",
+    "full": "TBD",
+    "logo": null,
+    "color": null,
+    "fbs": null,
+    "rank": null,
+    "record": null
+   },
+   "hs": 0,
+   "as": 0
+  },
+  "401874301": {
+   "id": "401874301",
+   "date": "2027-01-16T00:30Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "1/15 - 7:30 PM EST",
+   "home": {
+    "id": "-1",
+    "abbr": "TBD",
+    "name": "TBD",
+    "full": "TBD",
+    "logo": null,
+    "color": null,
+    "fbs": null,
+    "rank": null,
+    "record": null
+   },
+   "away": {
+    "id": "-2",
+    "abbr": "TBD",
+    "name": "TBD",
+    "full": "TBD",
+    "logo": null,
+    "color": null,
+    "fbs": null,
+    "rank": null,
+    "record": null
+   },
+   "hs": 0,
+   "as": 0
+  },
+  "401874320": {
+   "id": "401874320",
+   "date": "2027-01-01T17:00Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "1/1 - 12:00 PM EST",
+   "home": {
+    "id": "87",
+    "abbr": "ND",
+    "name": "Notre Dame",
+    "full": "Notre Dame Fighting Irish",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
+    "color": "062340",
+    "fbs": true,
+    "rank": 3,
+    "record": "11-1"
+   },
+   "away": {
+    "id": "-2",
+    "abbr": "TBD",
+    "name": "TBD",
+    "full": "TBD",
+    "logo": null,
+    "color": null,
+    "fbs": null,
+    "rank": null,
+    "record": null
+   },
+   "hs": 0,
+   "as": 0
+  },
+  "401874321": {
+   "id": "401874321",
+   "date": "2027-01-02T01:00Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "1/1 - 8:00 PM EST",
+   "home": {
+    "id": "154",
+    "abbr": "WAKE",
+    "name": "Wake Forest",
+    "full": "Wake Forest Demon Deacons",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
+    "color": "2c2a29",
+    "fbs": true,
+    "rank": 4,
+    "record": "12-1"
+   },
+   "away": {
+    "id": "-2",
+    "abbr": "TBD",
+    "name": "TBD",
+    "full": "TBD",
+    "logo": null,
+    "color": null,
+    "fbs": null,
+    "rank": null,
+    "record": null
+   },
+   "hs": 0,
+   "as": 0
+  },
+  "401874322": {
+   "id": "401874322",
+   "date": "2027-01-26T00:30Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "1/25 - 7:30 PM EST",
+   "home": {
+    "id": "-1",
+    "abbr": "TBD",
+    "name": "TBD",
+    "full": "TBD",
+    "logo": null,
+    "color": null,
+    "fbs": null,
+    "rank": null,
+    "record": null
+   },
+   "away": {
+    "id": "-2",
+    "abbr": "TBD",
+    "name": "TBD",
+    "full": "TBD",
+    "logo": null,
+    "color": null,
+    "fbs": null,
+    "rank": null,
+    "record": null
+   },
+   "hs": 0,
+   "as": 0
+  },
+  "401874342": {
+   "id": "401874342",
+   "date": "2027-01-01T21:00Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "1/1 - 4:00 PM EST",
+   "home": {
+    "id": "61",
+    "abbr": "UGA",
+    "name": "Georgia",
+    "full": "Georgia Bulldogs",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
+    "color": "ba0c2f",
+    "fbs": true,
+    "rank": 1,
+    "record": "12-1"
+   },
+   "away": {
+    "id": "-2",
+    "abbr": "TBD",
+    "name": "TBD",
+    "full": "TBD",
+    "logo": null,
+    "color": null,
+    "fbs": null,
+    "rank": null,
+    "record": null
+   },
+   "hs": 0,
+   "as": 0
+  },
+  "401874395": {
+   "id": "401874395",
+   "date": "2027-01-03T00:30Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "1/2 - 7:30 PM EST",
+   "home": {
+    "id": "99",
+    "abbr": "LSU",
+    "name": "LSU",
+    "full": "LSU Tigers",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
+    "color": "461d76",
+    "fbs": true,
+    "rank": null,
+    "record": "7-5"
+   },
+   "away": {
+    "id": "66",
+    "abbr": "ISU",
+    "name": "Iowa State",
+    "full": "Iowa State Cyclones",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/66.png",
+    "color": "ae192d",
+    "fbs": true,
+    "rank": null,
+    "record": "6-6"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": -6.5,
+    "spreadHomePrice": -112,
+    "spreadAwayPrice": -108,
+    "mlHome": -258,
+    "mlAway": 210,
+    "total": 51.5,
+    "overPrice": -115,
+    "underPrice": -105,
+    "open": {
+     "spread": -6.5,
+     "total": 52.5,
+     "mlHome": -245,
+     "mlAway": 200
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": -6.5,
+    "total": 52.5,
+    "mlHome": -245,
+    "mlAway": 200
+   }
+  },
+  "401874396": {
+   "id": "401874396",
+   "date": "2026-12-31T19:00Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/31 - 2:00 PM EST",
+   "home": {
+    "id": "26",
+    "abbr": "UCLA",
+    "name": "UCLA",
+    "full": "UCLA Bruins",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
+    "color": "2774ae",
+    "fbs": true,
+    "rank": 15,
+    "record": "10-3"
+   },
+   "away": {
+    "id": "2567",
+    "abbr": "SMU",
+    "name": "SMU",
+    "full": "SMU Mustangs",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2567.png",
+    "color": "a80000",
+    "fbs": true,
+    "rank": null,
+    "record": "7-5"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": -4.5,
+    "spreadHomePrice": -110,
+    "spreadAwayPrice": -110,
+    "mlHome": -205,
+    "mlAway": 170,
+    "total": 48.5,
+    "overPrice": -115,
+    "underPrice": -105,
+    "open": {
+     "spread": -4.5,
+     "total": 49.5,
+     "mlHome": -185,
+     "mlAway": 154
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": -4.5,
+    "total": 49.5,
+    "mlHome": -185,
+    "mlAway": 154
+   }
+  },
+  "401874403": {
+   "id": "401874403",
+   "date": "2026-12-15T22:30Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/15 - 5:30 PM EST",
+   "home": {
+    "id": "202",
+    "abbr": "TLSA",
+    "name": "Tulsa",
+    "full": "Tulsa Golden Hurricane",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/202.png",
+    "color": "003595",
+    "fbs": true,
+    "rank": null,
+    "record": "7-5"
+   },
+   "away": {
+    "id": "338",
+    "abbr": "KENN",
+    "name": "Kennesaw St",
+    "full": "Kennesaw State Owls",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/338.png",
+    "color": "fdbb30",
+    "fbs": true,
+    "rank": null,
+    "record": "6-6"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": -6.5,
+    "spreadHomePrice": -112,
+    "spreadAwayPrice": -108,
+    "mlHome": -250,
+    "mlAway": 205,
+    "total": 53.5,
+    "overPrice": -110,
+    "underPrice": -110,
+    "open": {
+     "spread": -6.5,
+     "total": 53.5,
+     "mlHome": -250,
+     "mlAway": 205
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": -6.5,
+    "total": 53.5,
+    "mlHome": -250,
+    "mlAway": 205
+   }
+  },
+  "401874404": {
+   "id": "401874404",
+   "date": "2026-12-16T02:00Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/15 - 9:00 PM EST",
+   "home": {
+    "id": "249",
+    "abbr": "UNT",
+    "name": "North Texas",
+    "full": "North Texas Mean Green",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/249.png",
+    "color": "068f33",
+    "fbs": true,
+    "rank": null,
+    "record": "8-5"
+   },
+   "away": {
+    "id": "2084",
+    "abbr": "BUFF",
+    "name": "Buffalo",
+    "full": "Buffalo Bulls",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2084.png",
+    "color": "005bbb",
+    "fbs": true,
+    "rank": null,
+    "record": "9-4"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": -11.5,
+    "spreadHomePrice": -115,
+    "spreadAwayPrice": -105,
+    "mlHome": -440,
+    "mlAway": 340,
+    "total": 57.5,
+    "overPrice": -118,
+    "underPrice": -102,
+    "open": {
+     "spread": -11.5,
+     "total": 58.5,
+     "mlHome": -425,
+     "mlAway": 330
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": -11.5,
+    "total": 58.5,
+    "mlHome": -425,
+    "mlAway": 330
+   }
+  },
+  "401874405": {
+   "id": "401874405",
+   "date": "2026-12-18T16:00Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": false,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/18 - 11:00 AM EST",
+   "home": {
+    "id": "2226",
+    "abbr": "FAU",
+    "name": "FAU",
+    "full": "Florida Atlantic Owls",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2226.png",
+    "color": "003366",
+    "fbs": true,
+    "rank": null,
+    "record": "8-4"
+   },
+   "away": {
+    "id": "41",
+    "abbr": "CONN",
+    "name": "UConn",
+    "full": "UConn Huskies",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
+    "color": "0c2340",
+    "fbs": true,
+    "rank": null,
+    "record": "7-5"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": 3,
+    "spreadHomePrice": -118,
+    "spreadAwayPrice": -102,
+    "mlHome": 124,
+    "mlAway": -148,
+    "total": 65.5,
+    "overPrice": -108,
+    "underPrice": -112,
+    "open": {
+     "spread": 3,
+     "total": 65.5,
+     "mlHome": 130,
+     "mlAway": -155
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": 3,
+    "total": 65.5,
+    "mlHome": 130,
+    "mlAway": -155
+   }
+  },
+  "401874406": {
+   "id": "401874406",
+   "date": "2026-12-18T19:30Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/18 - 2:30 PM EST",
+   "home": {
+    "id": "333",
+    "abbr": "ALA",
+    "name": "Alabama",
+    "full": "Alabama Crimson Tide",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
+    "color": "9e1b32",
+    "fbs": true,
+    "rank": 13,
+    "record": "9-3"
+   },
+   "away": {
+    "id": "2132",
+    "abbr": "CIN",
+    "name": "Cincinnati",
+    "full": "Cincinnati Bearcats",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2132.png",
+    "color": "000000",
+    "fbs": true,
+    "rank": null,
+    "record": "6-6"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": -13.5,
+    "spreadHomePrice": -115,
+    "spreadAwayPrice": -105,
+    "mlHome": -550,
+    "mlAway": 410,
+    "total": 54.5,
+    "overPrice": -110,
+    "underPrice": -110,
+    "open": {
+     "spread": -11.5,
+     "total": 54.5,
+     "mlHome": -395,
+     "mlAway": 310
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": -11.5,
+    "total": 54.5,
+    "mlHome": -395,
+    "mlAway": 310
+   }
+  },
+  "401874407": {
+   "id": "401874407",
+   "date": "2026-12-21T16:00Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/21 - 11:00 AM EST",
+   "home": {
+    "id": "2393",
+    "abbr": "MTSU",
+    "name": "MTSU",
+    "full": "Middle Tennessee Blue Raiders",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2393.png",
+    "color": "036eb7",
+    "fbs": true,
+    "rank": null,
+    "record": "7-5"
+   },
+   "away": {
+    "id": "2026",
+    "abbr": "APP",
+    "name": "App State",
+    "full": "App State Mountaineers",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2026.png",
+    "color": "000000",
+    "fbs": true,
+    "rank": null,
+    "record": "7-5"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": 4,
+    "spreadHomePrice": -108,
+    "spreadAwayPrice": -112,
+    "mlHome": 160,
+    "mlAway": -192,
+    "total": 52.5,
+    "overPrice": -110,
+    "underPrice": -110,
+    "open": {
+     "spread": 4,
+     "total": 53.5,
+     "mlHome": 160,
+     "mlAway": -185
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": 4,
+    "total": 53.5,
+    "mlHome": 160,
+    "mlAway": -185
+   }
+  },
+  "401874408": {
+   "id": "401874408",
+   "date": "2026-12-21T19:30Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/21 - 2:30 PM EST",
+   "home": {
+    "id": "326",
+    "abbr": "TXST",
+    "name": "Texas St",
+    "full": "Texas State Bobcats",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/326.png",
+    "color": "501214",
+    "fbs": true,
+    "rank": null,
+    "record": "7-5"
+   },
+   "away": {
+    "id": "2711",
+    "abbr": "WMU",
+    "name": "W Michigan",
+    "full": "Western Michigan Broncos",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2711.png",
+    "color": "532e1f",
+    "fbs": true,
+    "rank": null,
+    "record": "8-4"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": -12.5,
+    "spreadHomePrice": -110,
+    "spreadAwayPrice": -110,
+    "mlHome": -425,
+    "mlAway": 330,
+    "total": 56.5,
+    "overPrice": -105,
+    "underPrice": -115,
+    "open": {
+     "spread": -7.5,
+     "total": 55.5,
+     "mlHome": -305,
+     "mlAway": 245
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": -7.5,
+    "total": 55.5,
+    "mlHome": -305,
+    "mlAway": 245
+   }
+  },
+  "401874409": {
+   "id": "401874409",
+   "date": "2026-12-22T18:30Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/22 - 1:30 PM EST",
+   "home": {
+    "id": "193",
+    "abbr": "M-OH",
+    "name": "Miami OH",
+    "full": "Miami (OH) RedHawks",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/193.png",
+    "color": "c41230",
+    "fbs": true,
+    "rank": null,
+    "record": "8-4"
+   },
+   "away": {
+    "id": "48",
+    "abbr": "DEL",
+    "name": "Delaware",
+    "full": "Delaware Blue Hens",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/48.png",
+    "color": "00539f",
+    "fbs": true,
+    "rank": null,
+    "record": "6-6"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": 3,
+    "spreadHomePrice": -118,
+    "spreadAwayPrice": -102,
+    "mlHome": 120,
+    "mlAway": -142,
+    "total": 55.5,
+    "overPrice": -112,
+    "underPrice": -108,
+    "open": {
+     "spread": -2.5,
+     "total": 55.5,
+     "mlHome": -125,
+     "mlAway": 105
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": -2.5,
+    "total": 55.5,
+    "mlHome": -125,
+    "mlAway": 105
+   }
+  },
+  "401874410": {
+   "id": "401874410",
+   "date": "2026-12-22T22:00Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/22 - 5:00 PM EST",
+   "home": {
+    "id": "290",
+    "abbr": "GASO",
+    "name": "GA Southern",
+    "full": "Georgia Southern Eagles",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/290.png",
+    "color": "041e42",
+    "fbs": true,
+    "rank": null,
+    "record": "9-4"
+   },
+   "away": {
+    "id": "2649",
+    "abbr": "TOL",
+    "name": "Toledo",
+    "full": "Toledo Rockets",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2649.png",
+    "color": "0b2240",
+    "fbs": true,
+    "rank": null,
+    "record": "11-2"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": -7.5,
+    "spreadHomePrice": -110,
+    "spreadAwayPrice": -110,
+    "mlHome": -298,
+    "mlAway": 240,
+    "total": 51.5,
+    "overPrice": -102,
+    "underPrice": -118,
+    "open": {
+     "spread": -7.5,
+     "total": 51.5,
+     "mlHome": -278,
+     "mlAway": 225
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": -7.5,
+    "total": 51.5,
+    "mlHome": -278,
+    "mlAway": 225
+   }
+  },
+  "401874411": {
+   "id": "401874411",
+   "date": "2026-12-23T01:30Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/22 - 8:30 PM EST",
+   "home": {
+    "id": "264",
+    "abbr": "WASH",
+    "name": "Washington",
+    "full": "Washington Huskies",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png",
+    "color": "33006f",
+    "fbs": true,
+    "rank": 22,
+    "record": "8-4"
+   },
+   "away": {
+    "id": "9",
+    "abbr": "ASU",
+    "name": "Arizona St",
+    "full": "Arizona State Sun Devils",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
+    "color": "ffc627",
+    "fbs": true,
+    "rank": null,
+    "record": "6-6"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": -5.5,
+    "spreadHomePrice": -105,
+    "spreadAwayPrice": -115,
+    "mlHome": -218,
+    "mlAway": 180,
+    "total": 49.5,
+    "overPrice": -115,
+    "underPrice": -105,
+    "open": {
+     "spread": -4.5,
+     "total": 49.5,
+     "mlHome": -192,
+     "mlAway": 160
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": -4.5,
+    "total": 49.5,
+    "mlHome": -192,
+    "mlAway": 160
+   }
+  },
+  "401874412": {
+   "id": "401874412",
+   "date": "2026-12-23T19:00Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/23 - 2:00 PM EST",
+   "home": {
+    "id": "55",
+    "abbr": "JXST",
+    "name": "Jax State",
+    "full": "Jacksonville State Gamecocks",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/55.png",
+    "color": "cc0000",
+    "fbs": true,
+    "rank": null,
+    "record": "10-3"
+   },
+   "away": {
+    "id": "309",
+    "abbr": "UL",
+    "name": "Louisiana",
+    "full": "Louisiana Ragin' Cajuns",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/309.png",
+    "color": "ce181e",
+    "fbs": true,
+    "rank": null,
+    "record": "9-3"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": 2.5,
+    "spreadHomePrice": -105,
+    "spreadAwayPrice": -115,
+    "mlHome": 114,
+    "mlAway": -135,
+    "total": 50.5,
+    "overPrice": -112,
+    "underPrice": -108,
+    "open": {
+     "spread": -1.5,
+     "total": 51.5,
+     "mlHome": -115,
+     "mlAway": -105
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": -1.5,
+    "total": 51.5,
+    "mlHome": -115,
+    "mlAway": -105
+   }
+  },
+  "401874413": {
+   "id": "401874413",
+   "date": "2026-12-23T22:30Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/23 - 5:30 PM EST",
+   "home": {
+    "id": "2005",
+    "abbr": "AFA",
+    "name": "Air Force",
+    "full": "Air Force Falcons",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2005.png",
+    "color": "003594",
+    "fbs": true,
+    "rank": null,
+    "record": "9-3"
+   },
+   "away": {
+    "id": "2636",
+    "abbr": "UTSA",
+    "name": "UTSA",
+    "full": "UTSA Roadrunners",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
+    "color": "0c2340",
+    "fbs": true,
+    "rank": null,
+    "record": "11-2"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": -7.5,
+    "spreadHomePrice": -112,
+    "spreadAwayPrice": -108,
+    "mlHome": -305,
+    "mlAway": 245,
+    "total": 53.5,
+    "overPrice": -108,
+    "underPrice": -112,
+    "open": {
+     "spread": -7.5,
+     "total": 53.5,
+     "mlHome": -278,
+     "mlAway": 225
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": -7.5,
+    "total": 53.5,
+    "mlHome": -278,
+    "mlAway": 225
+   }
+  },
+  "401874414": {
+   "id": "401874414",
+   "date": "2026-12-24T02:00Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/23 - 9:00 PM EST",
+   "home": {
+    "id": "167",
+    "abbr": "UNM",
+    "name": "New Mexico",
+    "full": "New Mexico Lobos",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/167.png",
+    "color": "ba0c2f",
+    "fbs": true,
+    "rank": null,
+    "record": "11-2"
+   },
+   "away": {
+    "id": "2335",
+    "abbr": "LIB",
+    "name": "Liberty",
+    "full": "Liberty Flames",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2335.png",
+    "color": "0a254e",
+    "fbs": true,
+    "rank": null,
+    "record": "11-2"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": 3,
+    "spreadHomePrice": -108,
+    "spreadAwayPrice": -112,
+    "mlHome": 130,
+    "mlAway": -155,
+    "total": 41.5,
+    "overPrice": -112,
+    "underPrice": -108,
+    "open": {
+     "spread": 2.5,
+     "total": 41.5,
+     "mlHome": 114,
+     "mlAway": -135
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": 2.5,
+    "total": 41.5,
+    "mlHome": 114,
+    "mlAway": -135
+   }
+  },
+  "401874415": {
+   "id": "401874415",
+   "date": "2026-12-24T19:30Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/24 - 2:30 PM EST",
+   "home": {
+    "id": "2655",
+    "abbr": "TULN",
+    "name": "Tulane",
+    "full": "Tulane Green Wave",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2655.png",
+    "color": "006747",
+    "fbs": true,
+    "rank": null,
+    "record": "6-6"
+   },
+   "away": {
+    "id": "2751",
+    "abbr": "WYO",
+    "name": "Wyoming",
+    "full": "Wyoming Cowboys",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2751.png",
+    "color": "492f24",
+    "fbs": true,
+    "rank": null,
+    "record": "7-5"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": 2.5,
+    "spreadHomePrice": -110,
+    "spreadAwayPrice": -110,
+    "mlHome": 114,
+    "mlAway": -135,
+    "total": 45.5,
+    "overPrice": -108,
+    "underPrice": -112,
+    "open": {
+     "spread": 2.5,
+     "total": 45.5,
+     "mlHome": 124,
+     "mlAway": -148
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": 2.5,
+    "total": 45.5,
+    "mlHome": 124,
+    "mlAway": -148
+   }
+  },
+  "401874416": {
+   "id": "401874416",
+   "date": "2026-12-25T00:00Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/24 - 7:00 PM EST",
+   "home": {
+    "id": "2439",
+    "abbr": "UNLV",
+    "name": "UNLV",
+    "full": "UNLV Rebels",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2439.png",
+    "color": "cf0a2c",
+    "fbs": true,
+    "rank": null,
+    "record": "8-4"
+   },
+   "away": {
+    "id": "21",
+    "abbr": "SDSU",
+    "name": "San Diego St",
+    "full": "San Diego State Aztecs",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
+    "color": "a6192e",
+    "fbs": true,
+    "rank": null,
+    "record": "6-7"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": -2.5,
+    "spreadHomePrice": -108,
+    "spreadAwayPrice": -112,
+    "mlHome": -135,
+    "mlAway": 114,
+    "total": 51.5,
+    "overPrice": -108,
+    "underPrice": -112,
+    "open": {
+     "spread": -1.5,
+     "total": 51.5,
+     "mlHome": -135,
+     "mlAway": 114
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": -1.5,
+    "total": 51.5,
+    "mlHome": -135,
+    "mlAway": 114
+   }
+  },
+  "401874417": {
+   "id": "401874417",
+   "date": "2026-12-26T17:00Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/26 - 12:00 PM EST",
+   "home": {
+    "id": "77",
+    "abbr": "NU",
+    "name": "Northwestern",
+    "full": "Northwestern Wildcats",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/77.png",
+    "color": "492f92",
+    "fbs": true,
+    "rank": null,
+    "record": "7-5"
+   },
+   "away": {
+    "id": "258",
+    "abbr": "UVA",
+    "name": "Virginia",
+    "full": "Virginia Cavaliers",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
+    "color": "232d4b",
+    "fbs": true,
+    "rank": null,
+    "record": "7-5"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": -1.5,
+    "spreadHomePrice": -110,
+    "spreadAwayPrice": -110,
+    "mlHome": -120,
+    "mlAway": 100,
+    "total": 42.5,
+    "overPrice": -110,
+    "underPrice": -110,
+    "open": {
+     "spread": -1.5,
+     "total": 42.5,
+     "mlHome": -110,
+     "mlAway": -110
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": -1.5,
+    "total": 42.5,
+    "mlHome": -110,
+    "mlAway": -110
+   }
+  },
+  "401874418": {
+   "id": "401874418",
+   "date": "2026-12-26T19:00Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/26 - 2:00 PM EST",
+   "home": {
+    "id": "221",
+    "abbr": "PITT",
+    "name": "Pitt",
+    "full": "Pittsburgh Panthers",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png",
+    "color": "003594",
+    "fbs": true,
+    "rank": null,
+    "record": "6-6"
+   },
+   "away": {
+    "id": "256",
+    "abbr": "JMU",
+    "name": "James Madison",
+    "full": "James Madison Dukes",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/256.png",
+    "color": "450084",
+    "fbs": true,
+    "rank": null,
+    "record": "9-3"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": 3.5,
+    "spreadHomePrice": -110,
+    "spreadAwayPrice": -110,
+    "mlHome": 150,
+    "mlAway": -180,
+    "total": 51.5,
+    "overPrice": -108,
+    "underPrice": -112,
+    "open": {
+     "spread": 2.5,
+     "total": 53.5,
+     "mlHome": 114,
+     "mlAway": -135
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": 2.5,
+    "total": 53.5,
+    "mlHome": 114,
+    "mlAway": -135
+   }
+  },
+  "401874419": {
+   "id": "401874419",
+   "date": "2026-12-26T20:30Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/26 - 3:30 PM EST",
+   "home": {
+    "id": "153",
+    "abbr": "UNC",
+    "name": "North Carolina",
+    "full": "North Carolina Tar Heels",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png",
+    "color": "7bafd4",
+    "fbs": true,
+    "rank": null,
+    "record": "6-6"
+   },
+   "away": {
+    "id": "356",
+    "abbr": "ILL",
+    "name": "Illinois",
+    "full": "Illinois Fighting Illini",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
+    "color": "ff5f05",
+    "fbs": true,
+    "rank": null,
+    "record": "6-6"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": -6.5,
+    "spreadHomePrice": -110,
+    "spreadAwayPrice": -110,
+    "mlHome": -250,
+    "mlAway": 205,
+    "total": 47.5,
+    "overPrice": -118,
+    "underPrice": -102,
+    "open": {
+     "spread": -4,
+     "total": 48.5,
+     "mlHome": -185,
+     "mlAway": 154
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": -4,
+    "total": 48.5,
+    "mlHome": -185,
+    "mlAway": 154
+   }
+  },
+  "401874420": {
+   "id": "401874420",
+   "date": "2026-12-26T22:30Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/26 - 5:30 PM EST",
+   "home": {
+    "id": "2117",
+    "abbr": "CMU",
+    "name": "C Michigan",
+    "full": "Central Michigan Chippewas",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2117.png",
+    "color": "4c0027",
+    "fbs": true,
+    "rank": null,
+    "record": "6-6"
+   },
+   "away": {
+    "id": "276",
+    "abbr": "MRSH",
+    "name": "Marshall",
+    "full": "Marshall Thundering Herd",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/276.png",
+    "color": "00b140",
+    "fbs": true,
+    "rank": null,
+    "record": "7-5"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": 3,
+    "spreadHomePrice": -110,
+    "spreadAwayPrice": -110,
+    "mlHome": 130,
+    "mlAway": -155,
+    "total": 48.5,
+    "overPrice": -115,
+    "underPrice": -105,
+    "open": {
+     "spread": 2.5,
+     "total": 49.5,
+     "mlHome": 105,
+     "mlAway": -125
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": 2.5,
+    "total": 49.5,
+    "mlHome": 105,
+    "mlAway": -125
+   }
+  },
+  "401874422": {
+   "id": "401874422",
+   "date": "2026-12-27T00:30Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/26 - 7:30 PM EST",
+   "home": {
+    "id": "2116",
+    "abbr": "UCF",
+    "name": "UCF",
+    "full": "UCF Knights",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2116.png",
+    "color": "000000",
+    "fbs": true,
+    "rank": null,
+    "record": "6-6"
+   },
+   "away": {
+    "id": "135",
+    "abbr": "MINN",
+    "name": "Minnesota",
+    "full": "Minnesota Golden Gophers",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
+    "color": "5e0a2f",
+    "fbs": true,
+    "rank": null,
+    "record": "6-6"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": -3.5,
+    "spreadHomePrice": -108,
+    "spreadAwayPrice": -112,
+    "mlHome": -170,
+    "mlAway": 142,
+    "total": 41.5,
+    "overPrice": -112,
+    "underPrice": -108,
+    "open": {
+     "spread": -3.5,
+     "total": 41.5,
+     "mlHome": -162,
+     "mlAway": 136
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": -3.5,
+    "total": 41.5,
+    "mlHome": -162,
+    "mlAway": 136
+   }
+  },
+  "401874423": {
+   "id": "401874423",
+   "date": "2026-12-28T19:00Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/28 - 2:00 PM EST",
+   "home": {
+    "id": "259",
+    "abbr": "VT",
+    "name": "Virginia Tech",
+    "full": "Virginia Tech Hokies",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png",
+    "color": "6a2c3e",
+    "fbs": true,
+    "rank": null,
+    "record": "6-6"
+   },
+   "away": {
+    "id": "349",
+    "abbr": "ARMY",
+    "name": "Army",
+    "full": "Army Black Knights",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png",
+    "color": "000000",
+    "fbs": true,
+    "rank": null,
+    "record": "6-5"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": -3.5,
+    "spreadHomePrice": -110,
+    "spreadAwayPrice": -110,
+    "mlHome": -155,
+    "mlAway": 130,
+    "total": 50.5,
+    "overPrice": -110,
+    "underPrice": -110,
+    "open": {
+     "spread": -3.5,
+     "total": 50.5,
+     "mlHome": -155,
+     "mlAway": 130
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": -3.5,
+    "total": 50.5,
+    "mlHome": -155,
+    "mlAway": 130
+   }
+  },
+  "401874424": {
+   "id": "401874424",
+   "date": "2026-12-29T19:00Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/29 - 2:00 PM EST",
+   "home": {
+    "id": "2579",
+    "abbr": "SC",
+    "name": "South Carolina",
+    "full": "South Carolina Gamecocks",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png",
+    "color": "73000a",
+    "fbs": true,
+    "rank": null,
+    "record": "6-6"
+   },
+   "away": {
+    "id": "151",
+    "abbr": "ECU",
+    "name": "East Carolina",
+    "full": "East Carolina Pirates",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png",
+    "color": "582c83",
+    "fbs": true,
+    "rank": null,
+    "record": "7-5"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": -12.5,
+    "spreadHomePrice": -105,
+    "spreadAwayPrice": -115,
+    "mlHome": -485,
+    "mlAway": 370,
+    "total": 45.5,
+    "overPrice": -110,
+    "underPrice": -110,
+    "open": {
+     "spread": -11.5,
+     "total": 45.5,
+     "mlHome": -550,
+     "mlAway": 410
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": -11.5,
+    "total": 45.5,
+    "mlHome": -550,
+    "mlAway": 410
+   }
+  },
+  "401874425": {
+   "id": "401874425",
+   "date": "2026-12-29T22:30Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/29 - 5:30 PM EST",
+   "home": {
+    "id": "228",
+    "abbr": "CLEM",
+    "name": "Clemson",
+    "full": "Clemson Tigers",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/228.png",
+    "color": "f56600",
+    "fbs": true,
+    "rank": null,
+    "record": "8-4"
+   },
+   "away": {
+    "id": "197",
+    "abbr": "OKST",
+    "name": "Oklahoma St",
+    "full": "Oklahoma State Cowboys",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/197.png",
+    "color": "fe5c00",
+    "fbs": true,
+    "rank": null,
+    "record": "8-4"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": -2.5,
+    "spreadHomePrice": -108,
+    "spreadAwayPrice": -112,
+    "mlHome": -130,
+    "mlAway": 110,
+    "total": 51.5,
+    "overPrice": -110,
+    "underPrice": -110,
+    "open": {
+     "spread": 2.5,
+     "total": 52.5,
+     "mlHome": 120,
+     "mlAway": -142
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": 2.5,
+    "total": 52.5,
+    "mlHome": 120,
+    "mlAway": -142
+   }
+  },
+  "401874426": {
+   "id": "401874426",
+   "date": "2026-12-30T02:00Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/29 - 9:00 PM EST",
+   "home": {
+    "id": "2483",
+    "abbr": "ORE",
+    "name": "Oregon",
+    "full": "Oregon Ducks",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
+    "color": "00934b",
+    "fbs": true,
+    "rank": 17,
+    "record": "8-4"
+   },
+   "away": {
+    "id": "248",
+    "abbr": "HOU",
+    "name": "Houston",
+    "full": "Houston Cougars",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
+    "color": "c8102e",
+    "fbs": true,
+    "rank": 18,
+    "record": "9-3"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": -4,
+    "spreadHomePrice": -110,
+    "spreadAwayPrice": -110,
+    "mlHome": -185,
+    "mlAway": 154,
+    "total": 55.5,
+    "overPrice": -108,
+    "underPrice": -112,
+    "open": {
+     "spread": -4,
+     "total": 55.5,
+     "mlHome": -185,
+     "mlAway": 154
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": -4,
+    "total": 55.5,
+    "mlHome": -185,
+    "mlAway": 154
+   }
+  },
+  "401874427": {
+   "id": "401874427",
+   "date": "2026-12-30T16:30Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/30 - 11:30 AM EST",
+   "home": {
+    "id": "2",
+    "abbr": "AUB",
+    "name": "Auburn",
+    "full": "Auburn Tigers",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
+    "color": "002b5c",
+    "fbs": true,
+    "rank": 23,
+    "record": "8-4"
+   },
+   "away": {
+    "id": "97",
+    "abbr": "LOU",
+    "name": "Louisville",
+    "full": "Louisville Cardinals",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
+    "color": "c9001f",
+    "fbs": true,
+    "rank": null,
+    "record": "8-4"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": -7.5,
+    "spreadHomePrice": -102,
+    "spreadAwayPrice": -118,
+    "mlHome": -270,
+    "mlAway": 220,
+    "total": 49.5,
+    "overPrice": -108,
+    "underPrice": -112,
+    "open": {
+     "spread": -7,
+     "total": 49.5,
+     "mlHome": -270,
+     "mlAway": 220
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": -7,
+    "total": 49.5,
+    "mlHome": -270,
+    "mlAway": 220
+   }
+  },
+  "401874428": {
+   "id": "401874428",
+   "date": "2026-12-30T20:00Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/30 - 3:00 PM EST",
+   "home": {
+    "id": "96",
+    "abbr": "UK",
+    "name": "Kentucky",
+    "full": "Kentucky Wildcats",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
+    "color": "0033a0",
+    "fbs": true,
+    "rank": 24,
+    "record": "8-4"
+   },
+   "away": {
+    "id": "213",
+    "abbr": "PSU",
+    "name": "Penn State",
+    "full": "Penn State Nittany Lions",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
+    "color": "061440",
+    "fbs": true,
+    "rank": null,
+    "record": "7-5"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": -3,
+    "spreadHomePrice": -105,
+    "spreadAwayPrice": -115,
+    "mlHome": -148,
+    "mlAway": 124,
+    "total": 46.5,
+    "overPrice": -110,
+    "underPrice": -110,
+    "open": {
+     "spread": -3,
+     "total": 46.5,
+     "mlHome": -175,
+     "mlAway": 145
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": -3,
+    "total": 46.5,
+    "mlHome": -175,
+    "mlAway": 145
+   }
+  },
+  "401874429": {
+   "id": "401874429",
+   "date": "2026-12-31T17:00Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/31 - 12:00 PM EST",
+   "home": {
+    "id": "158",
+    "abbr": "NEB",
+    "name": "Nebraska",
+    "full": "Nebraska Cornhuskers",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
+    "color": "e31937",
+    "fbs": true,
+    "rank": null,
+    "record": "7-5"
+   },
+   "away": {
+    "id": "57",
+    "abbr": "FLA",
+    "name": "Florida",
+    "full": "Florida Gators",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
+    "color": "0021a5",
+    "fbs": true,
+    "rank": 19,
+    "record": "8-4"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": 3,
+    "spreadHomePrice": -118,
+    "spreadAwayPrice": -102,
+    "mlHome": 124,
+    "mlAway": -148,
+    "total": 47.5,
+    "overPrice": -105,
+    "underPrice": -115,
+    "open": {
+     "spread": 2.5,
+     "total": 47.5,
+     "mlHome": 120,
+     "mlAway": -142
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": 2.5,
+    "total": 47.5,
+    "mlHome": 120,
+    "mlAway": -142
+   }
+  },
+  "401874430": {
+   "id": "401874430",
+   "date": "2026-12-31T20:45Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/31 - 3:45 PM EST",
+   "home": {
+    "id": "145",
+    "abbr": "MISS",
+    "name": "Ole Miss",
+    "full": "Ole Miss Rebels",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
+    "color": "13294b",
+    "fbs": true,
+    "rank": 21,
+    "record": "8-4"
+   },
+   "away": {
+    "id": "30",
+    "abbr": "USC",
+    "name": "USC",
+    "full": "USC Trojans",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
+    "color": "9d2235",
+    "fbs": true,
+    "rank": 12,
+    "record": "9-3"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": 1.5,
+    "spreadHomePrice": -115,
+    "spreadAwayPrice": -105,
+    "mlHome": -102,
+    "mlAway": -118,
+    "total": 60.5,
+    "overPrice": -110,
+    "underPrice": -110,
+    "open": {
+     "spread": 1.5,
+     "total": 58.5,
+     "mlHome": -105,
+     "mlAway": -115
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": 1.5,
+    "total": 58.5,
+    "mlHome": -105,
+    "mlAway": -115
+   }
+  },
+  "401874431": {
+   "id": "401874431",
+   "date": "2027-01-01T00:30Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/31 - 7:30 PM EST",
+   "home": {
+    "id": "142",
+    "abbr": "MIZ",
+    "name": "Missouri",
+    "full": "Missouri Tigers",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
+    "color": "f1b82d",
+    "fbs": true,
+    "rank": null,
+    "record": "7-5"
+   },
+   "away": {
+    "id": "239",
+    "abbr": "BAY",
+    "name": "Baylor",
+    "full": "Baylor Bears",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/239.png",
+    "color": "154734",
+    "fbs": true,
+    "rank": null,
+    "record": "6-6"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": -3,
+    "spreadHomePrice": -110,
+    "spreadAwayPrice": -110,
+    "mlHome": -155,
+    "mlAway": 130,
+    "total": 41.5,
+    "overPrice": -112,
+    "underPrice": -108,
+    "open": {
+     "spread": -7,
+     "total": 48.5,
+     "mlHome": -278,
+     "mlAway": 225
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": -7,
+    "total": 48.5,
+    "mlHome": -278,
+    "mlAway": 225
+   }
+  },
+  "401874432": {
+   "id": "401874432",
+   "date": "2027-01-02T17:00Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "1/2 - 12:00 PM EST",
+   "home": {
+    "id": "275",
+    "abbr": "WIS",
+    "name": "Wisconsin",
+    "full": "Wisconsin Badgers",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/275.png",
+    "color": "a00000",
+    "fbs": true,
+    "rank": 25,
+    "record": "8-4"
+   },
+   "away": {
+    "id": "201",
+    "abbr": "OU",
+    "name": "Oklahoma",
+    "full": "Oklahoma Sooners",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png",
+    "color": "990000",
+    "fbs": true,
+    "rank": 14,
+    "record": "8-4"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": 4,
+    "spreadHomePrice": -110,
+    "spreadAwayPrice": -110,
+    "mlHome": 164,
+    "mlAway": -198,
+    "total": 37.5,
+    "overPrice": -110,
+    "underPrice": -110,
+    "open": {
+     "spread": 5.5,
+     "total": 37.5,
+     "mlHome": 185,
+     "mlAway": -225
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": 5.5,
+    "total": 37.5,
+    "mlHome": 185,
+    "mlAway": -225
+   }
+  },
+  "401874433": {
+   "id": "401874433",
+   "date": "2027-01-02T20:30Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "1/2 - 3:30 PM EST",
+   "home": {
+    "id": "2348",
+    "abbr": "LT",
+    "name": "Louisiana Tech",
+    "full": "Louisiana Tech Bulldogs",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2348.png",
+    "color": "003087",
+    "fbs": true,
+    "rank": null,
+    "record": "9-4"
+   },
+   "away": {
+    "id": "235",
+    "abbr": "MEM",
+    "name": "Memphis",
+    "full": "Memphis Tigers",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
+    "color": "004991",
+    "fbs": true,
+    "rank": null,
+    "record": "8-4"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": 4,
+    "spreadHomePrice": -115,
+    "spreadAwayPrice": -105,
+    "mlHome": 140,
+    "mlAway": -166,
+    "total": 57.5,
+    "overPrice": -108,
+    "underPrice": -112,
+    "open": {
+     "spread": -2.5,
+     "total": 59.5,
+     "mlHome": -135,
+     "mlAway": 114
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": -2.5,
+    "total": 59.5,
+    "mlHome": -135,
+    "mlAway": 114
+   }
+  },
+  "401915245": {
+   "id": "401915245",
+   "date": "2026-12-24T00:30Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/23 - 7:30 PM EST",
+   "home": {
+    "id": "204",
+    "abbr": "ORST",
+    "name": "Oregon St",
+    "full": "Oregon State Beavers",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/204.png",
+    "color": "dc4405",
+    "fbs": true,
+    "rank": null,
+    "record": "7-5"
+   },
+   "away": {
+    "id": "24",
+    "abbr": "STAN",
+    "name": "Stanford",
+    "full": "Stanford Cardinal",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/24.png",
+    "color": "8c1515",
+    "fbs": true,
+    "rank": null,
+    "record": "7-5"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": -2.5,
+    "spreadHomePrice": -108,
+    "spreadAwayPrice": -112,
+    "mlHome": -130,
+    "mlAway": 110,
+    "total": 65.5,
+    "overPrice": -118,
+    "underPrice": -102,
+    "open": {
+     "spread": -1.5,
+     "total": 65.5,
+     "mlHome": -120,
+     "mlAway": 100
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": -1.5,
+    "total": 65.5,
+    "mlHome": -120,
+    "mlAway": 100
+   }
+  },
+  "401915453": {
+   "id": "401915453",
+   "date": "2026-12-28T22:00Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/28 - 5:00 PM EST",
+   "home": {
+    "id": "12",
+    "abbr": "ARIZ",
+    "name": "Arizona",
+    "full": "Arizona Wildcats",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
+    "color": "cc0033",
+    "fbs": true,
+    "rank": 16,
+    "record": "9-3"
+   },
+   "away": {
+    "id": "150",
+    "abbr": "DUKE",
+    "name": "Duke",
+    "full": "Duke Blue Devils",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
+    "color": "00539b",
+    "fbs": true,
+    "rank": null,
+    "record": "7-5"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": -4.5,
+    "spreadHomePrice": -110,
+    "spreadAwayPrice": -110,
+    "mlHome": -205,
+    "mlAway": 170,
+    "total": 51.5,
+    "overPrice": -108,
+    "underPrice": -112,
+    "open": {
+     "spread": -5.5,
+     "total": 51.5,
+     "mlHome": -205,
+     "mlAway": 170
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": -5.5,
+    "total": 51.5,
+    "mlHome": -205,
+    "mlAway": 170
+   }
+  },
+  "401923399": {
+   "id": "401923399",
+   "date": "2027-01-02T21:30Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "1/2 - 4:30 PM EST",
+   "home": {
+    "id": "2449",
+    "abbr": "NDSU",
+    "name": "N Dakota St",
+    "full": "North Dakota State Bison",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2449.png",
+    "color": "01402A",
+    "fbs": true,
+    "rank": null,
+    "record": "10-3"
+   },
+   "away": {
+    "id": "195",
+    "abbr": "OHIO",
+    "name": "Ohio",
+    "full": "Ohio Bobcats",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/195.png",
+    "color": "154734",
+    "fbs": true,
+    "rank": null,
+    "record": "8-4"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": -10,
+    "spreadHomePrice": -112,
+    "spreadAwayPrice": -108,
+    "mlHome": -395,
+    "mlAway": 310,
+    "total": 44.5,
+    "overPrice": -110,
+    "underPrice": -110,
+    "open": {
+     "spread": -10,
+     "total": 44.5,
+     "mlHome": -410,
+     "mlAway": 320
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": -10,
+    "total": 44.5,
+    "mlHome": -410,
+    "mlAway": 320
+   }
+  },
+  "401932016": {
+   "id": "401932016",
+   "date": "2026-12-17T00:30Z",
+   "week": 1,
+   "seasonType": 3,
+   "neutral": true,
+   "state": "pre",
+   "completed": false,
+   "canceled": false,
+   "detail": "12/16 - 7:30 PM EST",
+   "home": {
+    "id": "278",
+    "abbr": "FRES",
+    "name": "Fresno St",
+    "full": "Fresno State Bulldogs",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/278.png",
+    "color": "b1102b",
+    "fbs": true,
+    "rank": null,
+    "record": "6-6"
+   },
+   "away": {
+    "id": "6",
+    "abbr": "USA",
+    "name": "South Alabama",
+    "full": "South Alabama Jaguars",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/6.png",
+    "color": "00205b",
+    "fbs": true,
+    "rank": null,
+    "record": "7-5"
+   },
+   "hs": 0,
+   "as": 0,
+   "close": {
+    "provider": "DraftKings",
+    "spread": -4,
+    "spreadHomePrice": -110,
+    "spreadAwayPrice": -110,
+    "mlHome": -180,
+    "mlAway": 150,
+    "total": 55.5,
+    "overPrice": -112,
+    "underPrice": -108,
+    "open": {
+     "spread": -6,
+     "total": 55.5,
+     "mlHome": -225,
+     "mlAway": 185
+    }
+   },
+   "closeAt": "2026-12-13T05:55:19.645Z",
+   "closeSource": "scoreboard",
+   "open": {
+    "spread": -6,
+    "total": 55.5,
+    "mlHome": -225,
+    "mlAway": 185
+   }
+  },
   "401934095": {
    "id": "401934095",
    "date": "2026-11-28T05:00Z",
@@ -55804,5 +58449,5 @@
    "as": 0
   }
  },
- "updated": "2026-12-13T02:36:42.949Z"
+ "updated": "2026-12-13T05:55:19.645Z"
 }

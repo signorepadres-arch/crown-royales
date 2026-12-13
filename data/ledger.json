@@ -1169,7 +1169,7 @@
  ],
  "pending": {
   "nfl-2026-12-13": {
-   "computedAt": "2026-12-13T05:55:19.645Z",
+   "computedAt": "2026-12-13T09:09:46.262Z",
    "gamesConsidered": 13,
    "picks": [],
    "parlays": [
@@ -1179,7 +1179,7 @@
      "dec": 15.021,
      "price": 1402,
      "prob": 0.0723,
-     "ev": 0.0862,
+     "ev": 0.0863,
      "legs": [
       {
        "gameId": "401873111",
@@ -1188,7 +1188,7 @@
        "line": 16.5,
        "price": -101,
        "label": "MIA +16.5",
-       "win": 0.5272,
+       "win": 0.5273,
        "matchup": "CHI @ MIA"
       },
       {
@@ -1264,7 +1264,7 @@
      "profit": null,
      "reason": "Edge 2.3% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-13T05:55:19.645Z"
+     "linesAsOf": "2026-12-13T09:09:46.262Z"
     },
     {
      "id": "nfl-2026-12-13:401873119:spread:home",
@@ -1299,7 +1299,7 @@
      "profit": null,
      "reason": "Edge 0.9% is below the 2.5% minimum",
      "minEv": 0.025,
-     "linesAsOf": "2026-12-13T05:55:19.645Z"
+     "linesAsOf": "2026-12-13T09:09:46.262Z"
     },
     {
      "id": "nfl-2026-12-13:401873117:total:under",
@@ -1334,7 +1334,7 @@
      "profit": null,
      "reason": "Edge 0.3% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-13T05:55:19.645Z"
+     "linesAsOf": "2026-12-13T09:09:46.262Z"
     }
    ],
    "params": {
@@ -1346,7 +1346,7 @@
    }
   },
   "cfb-2026-12-19": {
-   "computedAt": "2026-12-13T05:55:19.645Z",
+   "computedAt": "2026-12-13T09:09:46.262Z",
    "gamesConsidered": 3,
    "picks": [],
    "parlays": [],
@@ -1384,7 +1384,7 @@
      "profit": null,
      "reason": "Edge 0.6% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-13T05:55:19.645Z"
+     "linesAsOf": "2026-12-13T09:09:46.262Z"
     },
     {
      "id": "cfb-2026-12-19:401874298:total:under",
@@ -1419,7 +1419,7 @@
      "profit": null,
      "reason": "Edge -2.6% is below the 3.5% minimum",
      "minEv": 0.035,
-     "linesAsOf": "2026-12-13T05:55:19.645Z"
+     "linesAsOf": "2026-12-13T09:09:46.262Z"
     }
    ],
    "params": {

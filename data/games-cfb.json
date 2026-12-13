@@ -38129,10 +38129,10 @@
    "week": 15,
    "seasonType": 2,
    "neutral": true,
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "canceled": false,
-   "detail": "12/12 - 3:00 PM EST",
+   "detail": "Final",
    "home": {
     "id": "349",
     "abbr": "ARMY",
@@ -38142,7 +38142,7 @@
     "color": "000000",
     "fbs": true,
     "rank": null,
-    "record": "6-5"
+    "record": "7-5"
    },
    "away": {
     "id": "2426",
@@ -38153,20 +38153,20 @@
     "color": "00225b",
     "fbs": true,
     "rank": null,
-    "record": "5-6"
+    "record": "5-7"
    },
-   "hs": 0,
-   "as": 0,
+   "hs": 27,
+   "as": 24,
    "close": {
     "provider": "Draft Kings",
     "spread": 3,
-    "spreadHomePrice": -115,
-    "spreadAwayPrice": -105,
-    "mlHome": 136,
-    "mlAway": -162,
-    "total": 39.5,
-    "overPrice": -112,
-    "underPrice": -108,
+    "spreadHomePrice": 100,
+    "spreadAwayPrice": -120,
+    "mlHome": 150,
+    "mlAway": -180,
+    "total": 40.5,
+    "overPrice": -110,
+    "underPrice": -110,
     "open": {
      "spread": 2.5,
      "total": 37.5,
@@ -38175,13 +38175,21 @@
     }
    },
    "closeAt": "2026-12-12T18:30:39.649Z",
-   "closeSource": "scoreboard",
+   "closeSource": "core",
    "open": {
     "spread": 2.5,
     "total": 37.5,
     "mlHome": 120,
     "mlAway": -142
-   }
+   },
+   "lastSeen": {
+    "spread": 3,
+    "total": 39.5,
+    "mlHome": 136,
+    "mlAway": -162,
+    "at": "2026-12-12T18:30:39.649Z"
+   },
+   "coreTried": true
   },
   "401864424": {
    "id": "401864424",
@@ -55796,5 +55804,5 @@
    "as": 0
   }
  },
- "updated": "2026-12-12T18:30:39.649Z"
+ "updated": "2026-12-13T02:36:42.949Z"
 }

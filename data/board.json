@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T09:46:53.390Z",
+ "generated": "2026-12-14T01:05:25.507Z",
  "sports": {
   "cfb": {
    "sport": "cfb",
@@ -10,7 +10,7 @@
    "publishAt": "2026-12-19T15:00:00.000Z",
    "publishedAt": null,
    "missed": false,
-   "linesAsOf": "2026-12-13T09:46:53.390Z",
+   "linesAsOf": "2026-12-14T01:05:25.507Z",
    "lockMode": null,
    "picks": [],
    "parlays": [],
@@ -27,30 +27,30 @@
      "matchup": "BOIS @ TEX",
      "away": "BOIS",
      "home": "TEX",
-     "label": "BOIS +20.5",
+     "label": "BOIS +18.5",
      "market": "spread",
      "side": "away",
-     "line": 20.5,
-     "price": -110,
-     "oppPrice": -110,
-     "win": 0.5272,
+     "line": 18.5,
+     "price": -108,
+     "oppPrice": -112,
+     "win": 0.5151,
      "push": 0,
-     "ev": 0.0065,
+     "ev": -0.008,
      "tier": "best",
      "units": 1,
      "modelLine": -12.9,
-     "lineMove": -0.5,
-     "fairLine": -19.4,
-     "marketLine": -20.5,
+     "lineMove": -2.5,
+     "fairLine": -17.9,
+     "marketLine": -18.5,
      "modelTotal": 53.8,
      "fairTotal": 51.8,
      "marketTotal": 51.5,
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "reason": "Edge 0.7% is below the 3.0% minimum",
+     "reason": "Edge -0.8% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-13T09:46:53.390Z"
+     "linesAsOf": "2026-12-14T01:05:25.507Z"
     },
     {
      "id": "cfb-2026-12-19:401874298:total:under",
@@ -85,7 +85,7 @@
      "profit": null,
      "reason": "Edge -2.6% is below the 3.5% minimum",
      "minEv": 0.035,
-     "linesAsOf": "2026-12-13T09:46:53.390Z"
+     "linesAsOf": "2026-12-14T01:05:25.507Z"
     }
    ],
    "shadow": [],
@@ -120,14 +120,14 @@
       "total": 36.5,
       "mlHome": -198,
       "mlAway": 164,
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "openSpread": -6,
       "openTotal": 37.5
      },
      "model": {
       "line": -4.6,
       "fair": -4.3,
-      "total": 42.7,
+      "total": 42.8,
       "fairTotal": 37.4,
       "homeWin": 0.644,
       "qualified": true,
@@ -169,17 +169,17 @@
       "score": 0
      },
      "line": {
-      "spread": -20.5,
+      "spread": -18.5,
       "total": 51.5,
-      "mlHome": -1450,
-      "mlAway": 850,
-      "provider": "DraftKings",
+      "mlHome": -1200,
+      "mlAway": 750,
+      "provider": "Draft Kings",
       "openSpread": -21,
       "openTotal": 50.5
      },
      "model": {
       "line": -12.9,
-      "fair": -19.4,
+      "fair": -17.9,
       "total": 53.8,
       "fairTotal": 51.8,
       "homeWin": null,
@@ -190,9 +190,9 @@
       ]
      },
      "best": {
-      "label": "BOIS +20.5",
-      "ev": 0.0065,
-      "win": 0.527,
+      "label": "BOIS +18.5",
+      "ev": -0.008,
+      "win": 0.515,
       "market": "spread"
      }
     },
@@ -226,7 +226,7 @@
       "total": 64.5,
       "mlHome": -265,
       "mlAway": 215,
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "openSpread": -6.5,
       "openTotal": 64.5
      },
@@ -264,16 +264,14 @@
    "label": "Sunday NFL",
    "slateId": "nfl-2026-12-13",
    "date": "2026-12-13",
-   "status": "preview",
+   "status": "official",
    "publishAt": "2026-12-13T15:00:00.000Z",
-   "publishedAt": null,
+   "publishedAt": "2026-12-13T15:00:00.000Z",
    "missed": false,
    "linesAsOf": "2026-12-13T09:46:53.390Z",
-   "lockMode": null,
+   "lockMode": "snapshot",
    "picks": [],
-   "parlays": [],
-   "preview": [],
-   "previewParlays": [
+   "parlays": [
     {
      "type": "hail-mary",
      "units": 0.5,
@@ -290,7 +288,8 @@
        "price": -101,
        "label": "MIA +16.5",
        "win": 0.5273,
-       "matchup": "CHI @ MIA"
+       "matchup": "CHI @ MIA",
+       "result": "W"
       },
       {
        "gameId": "401873110",
@@ -300,7 +299,8 @@
        "price": -104,
        "label": "Over 36.5",
        "win": 0.5214,
-       "matchup": "ATL @ CLE"
+       "matchup": "ATL @ CLE",
+       "result": "W"
       },
       {
        "gameId": "401873119",
@@ -310,7 +310,8 @@
        "price": -103,
        "label": "CIN +2.5",
        "win": 0.5119,
-       "matchup": "KC @ CIN"
+       "matchup": "KC @ CIN",
+       "result": "W"
       },
       {
        "gameId": "401873117",
@@ -320,18 +321,26 @@
        "price": -105,
        "label": "Under 53.5",
        "win": 0.5139,
-       "matchup": "TEN @ DET"
+       "matchup": "TEN @ DET",
+       "result": "L"
       }
      ],
      "id": "nfl-2026-12-13:hail-mary",
      "slateId": "nfl-2026-12-13",
      "sport": "nfl",
      "date": "2026-12-13",
-     "status": "open",
-     "profit": null
+     "status": "L",
+     "profit": -0.5,
+     "publishedAt": "2026-12-13T15:00:00.000Z",
+     "linesAsOf": "2026-12-13T09:46:53.390Z",
+     "legsHit": 3,
+     "gradedAt": "2026-12-14T01:05:28.729Z"
     }
    ],
-   "previewShadow": [
+   "preview": [],
+   "previewParlays": [],
+   "previewShadow": [],
+   "shadow": [
     {
      "id": "nfl-2026-12-13:401873110:total:over",
      "slateId": "nfl-2026-12-13",
@@ -360,12 +369,17 @@
      "modelTotal": 41.2,
      "fairTotal": 37.2,
      "marketTotal": 36.5,
-     "publishedAt": null,
-     "status": "open",
-     "profit": null,
+     "publishedAt": "2026-12-13T15:00:00.000Z",
+     "status": "W",
+     "profit": 0.962,
      "reason": "Edge 2.3% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-13T09:46:53.390Z"
+     "linesAsOf": "2026-12-13T09:46:53.390Z",
+     "final": "ATL 13 – CLE 27",
+     "closeLine": 37.5,
+     "clvPts": 1,
+     "clvProb": 0.0307,
+     "gradedAt": "2026-12-14T01:05:28.729Z"
     },
     {
      "id": "nfl-2026-12-13:401873119:spread:home",
@@ -395,12 +409,17 @@
      "modelTotal": 47.3,
      "fairTotal": 48.3,
      "marketTotal": 48.5,
-     "publishedAt": null,
-     "status": "open",
-     "profit": null,
+     "publishedAt": "2026-12-13T15:00:00.000Z",
+     "status": "W",
+     "profit": 0.971,
      "reason": "Edge 0.9% is below the 2.5% minimum",
      "minEv": 0.025,
-     "linesAsOf": "2026-12-13T09:46:53.390Z"
+     "linesAsOf": "2026-12-13T09:46:53.390Z",
+     "final": "KC 20 – CIN 30",
+     "closeLine": 1.5,
+     "clvPts": 1,
+     "clvProb": 0.0295,
+     "gradedAt": "2026-12-14T01:05:28.729Z"
     },
     {
      "id": "nfl-2026-12-13:401873117:total:under",
@@ -430,31 +449,35 @@
      "modelTotal": 50.5,
      "fairTotal": 53,
      "marketTotal": 53.5,
-     "publishedAt": null,
-     "status": "open",
-     "profit": null,
+     "publishedAt": "2026-12-13T15:00:00.000Z",
+     "status": "L",
+     "profit": -1,
      "reason": "Edge 0.3% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-13T09:46:53.390Z"
+     "linesAsOf": "2026-12-13T09:46:53.390Z",
+     "final": "TEN 24 – DET 31",
+     "closeLine": 53.5,
+     "clvPts": 0,
+     "clvProb": 0,
+     "gradedAt": "2026-12-14T01:05:28.729Z"
     }
    ],
-   "shadow": [],
    "games": [
     {
      "id": "401873110",
      "kickoff": "2026-12-13T18:00Z",
-     "state": "pre",
-     "detail": "12/13 - 1:00 PM EST",
+     "state": "post",
+     "detail": "Final",
      "neutral": false,
-     "completed": false,
+     "completed": true,
      "away": {
       "id": "1",
       "abbr": "ATL",
       "name": "Falcons",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
       "rank": null,
-      "record": "3-9",
-      "score": 0
+      "record": "3-10",
+      "score": 13
      },
      "home": {
       "id": "5",
@@ -462,52 +485,47 @@
       "name": "Browns",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
       "rank": null,
-      "record": "7-5",
-      "score": 0
+      "record": "8-5",
+      "score": 27
      },
      "line": {
       "spread": -3,
-      "total": 36.5,
+      "total": 37.5,
       "mlHome": -170,
       "mlAway": 144,
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "openSpread": -1.5,
       "openTotal": 40.5
      },
      "model": {
-      "line": -1,
-      "fair": -2.7,
-      "total": 41.2,
-      "fairTotal": 37.2,
-      "homeWin": 0.598,
+      "line": -1.8,
+      "fair": -2.8,
+      "total": 40.3,
+      "fairTotal": 37.9,
+      "homeWin": null,
       "qualified": true,
       "gp": [
-       12,
-       12
+       13,
+       13
       ]
      },
-     "best": {
-      "label": "Over 36.5",
-      "ev": 0.0228,
-      "win": 0.521,
-      "market": "total"
-     }
+     "best": null
     },
     {
      "id": "401873111",
      "kickoff": "2026-12-13T18:00Z",
-     "state": "pre",
-     "detail": "12/13 - 1:00 PM EST",
+     "state": "post",
+     "detail": "Final",
      "neutral": false,
-     "completed": false,
+     "completed": true,
      "away": {
       "id": "3",
       "abbr": "CHI",
       "name": "Bears",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
       "rank": null,
-      "record": "10-2",
-      "score": 0
+      "record": "11-2",
+      "score": 29
      },
      "home": {
       "id": "15",
@@ -515,52 +533,47 @@
       "name": "Dolphins",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
       "rank": null,
-      "record": "1-11",
-      "score": 0
+      "record": "1-12",
+      "score": 23
      },
      "line": {
       "spread": 16.5,
       "total": 39.5,
-      "mlHome": 950,
-      "mlAway": -1780,
-      "provider": "DraftKings",
+      "mlHome": 890,
+      "mlAway": -1560,
+      "provider": "Draft Kings",
       "openSpread": 5.5,
       "openTotal": 46.5
      },
      "model": {
-      "line": 9.3,
-      "fair": 15.6,
-      "total": 43.8,
+      "line": 10.3,
+      "fair": 15.7,
+      "total": 43.3,
       "fairTotal": 40.1,
       "homeWin": null,
       "qualified": true,
       "gp": [
-       12,
-       12
+       13,
+       13
       ]
      },
-     "best": {
-      "label": "MIA +16.5",
-      "ev": 0.0493,
-      "win": 0.527,
-      "market": "spread"
-     }
+     "best": null
     },
     {
      "id": "401873112",
      "kickoff": "2026-12-13T18:00Z",
-     "state": "pre",
-     "detail": "12/13 - 1:00 PM EST",
+     "state": "post",
+     "detail": "Final",
      "neutral": false,
-     "completed": false,
+     "completed": true,
      "away": {
       "id": "7",
       "abbr": "DEN",
       "name": "Broncos",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
       "rank": null,
-      "record": "9-3",
-      "score": 0
+      "record": "10-3",
+      "score": 24
      },
      "home": {
       "id": "20",
@@ -568,52 +581,47 @@
       "name": "Jets",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
       "rank": null,
-      "record": "4-8",
-      "score": 0
+      "record": "4-9",
+      "score": 22
      },
      "line": {
       "spread": 3,
       "total": 43.5,
-      "mlHome": 136,
-      "mlAway": -161,
-      "provider": "DraftKings",
+      "mlHome": 156,
+      "mlAway": -186,
+      "provider": "Draft Kings",
       "openSpread": 5.5,
       "openTotal": 40.5
      },
      "model": {
-      "line": 5,
-      "fair": 3.3,
-      "total": 43,
-      "fairTotal": 43.4,
-      "homeWin": 0.4,
+      "line": 4.5,
+      "fair": 3.2,
+      "total": 43.3,
+      "fairTotal": 43.5,
+      "homeWin": null,
       "qualified": true,
       "gp": [
-       12,
-       12
+       13,
+       13
       ]
      },
-     "best": {
-      "label": "Over 43.5",
-      "ev": -0.0044,
-      "win": 0.498,
-      "market": "total"
-     }
+     "best": null
     },
     {
      "id": "401873113",
      "kickoff": "2026-12-13T18:00Z",
-     "state": "pre",
-     "detail": "12/13 - 1:00 PM EST",
+     "state": "post",
+     "detail": "Final/OT",
      "neutral": false,
-     "completed": false,
+     "completed": true,
      "away": {
       "id": "34",
       "abbr": "HOU",
       "name": "Texans",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
       "rank": null,
-      "record": "5-7",
-      "score": 0
+      "record": "5-8",
+      "score": 19
      },
      "home": {
       "id": "28",
@@ -621,52 +629,47 @@
       "name": "Commanders",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
       "rank": null,
-      "record": "5-6-1",
-      "score": 0
+      "record": "6-6-1",
+      "score": 22
      },
      "line": {
       "spread": 3,
-      "total": 45.5,
-      "mlHome": 131,
-      "mlAway": -155,
-      "provider": "DraftKings",
+      "total": 44.5,
+      "mlHome": 128,
+      "mlAway": -152,
+      "provider": "Draft Kings",
       "openSpread": 2.5,
       "openTotal": 44.5
      },
      "model": {
-      "line": 3.6,
-      "fair": 3.1,
-      "total": 43.6,
-      "fairTotal": 45.2,
-      "homeWin": 0.413,
+      "line": 3.2,
+      "fair": 3,
+      "total": 43.7,
+      "fairTotal": 44.4,
+      "homeWin": null,
       "qualified": true,
       "gp": [
-       12,
-       12
+       13,
+       13
       ]
      },
-     "best": {
-      "label": "HOU ML",
-      "ev": -0.0346,
-      "win": 0.587,
-      "market": "ml"
-     }
+     "best": null
     },
     {
      "id": "401873114",
      "kickoff": "2026-12-13T18:00Z",
-     "state": "pre",
-     "detail": "12/13 - 1:00 PM EST",
+     "state": "post",
+     "detail": "Final",
      "neutral": false,
-     "completed": false,
+     "completed": true,
      "away": {
       "id": "11",
       "abbr": "IND",
       "name": "Colts",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
       "rank": null,
-      "record": "3-9",
-      "score": 0
+      "record": "4-9",
+      "score": 27
      },
      "home": {
       "id": "21",
@@ -674,52 +677,47 @@
       "name": "Eagles",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
       "rank": null,
-      "record": "4-8",
+      "record": "4-9",
       "score": 0
      },
      "line": {
-      "spread": -2.5,
-      "total": 42.5,
-      "mlHome": -150,
-      "mlAway": 126,
-      "provider": "DraftKings",
+      "spread": -3,
+      "total": 41.5,
+      "mlHome": -164,
+      "mlAway": 138,
+      "provider": "Draft Kings",
       "openSpread": -5.5,
       "openTotal": 46.5
      },
      "model": {
-      "line": -1.9,
-      "fair": -2.4,
-      "total": 42.2,
-      "fairTotal": 42.5,
-      "homeWin": 0.572,
+      "line": -1.5,
+      "fair": -2.7,
+      "total": 41.6,
+      "fairTotal": 41.5,
+      "homeWin": null,
       "qualified": true,
       "gp": [
-       12,
-       12
+       13,
+       13
       ]
      },
-     "best": {
-      "label": "IND +2.5",
-      "ev": -0.0118,
-      "win": 0.504,
-      "market": "spread"
-     }
+     "best": null
     },
     {
      "id": "401873115",
      "kickoff": "2026-12-13T18:00Z",
-     "state": "pre",
-     "detail": "12/13 - 1:00 PM EST",
+     "state": "post",
+     "detail": "Final",
      "neutral": false,
-     "completed": false,
+     "completed": true,
      "away": {
       "id": "18",
       "abbr": "NO",
       "name": "Saints",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
       "rank": null,
-      "record": "3-9",
-      "score": 0
+      "record": "3-10",
+      "score": 35
      },
      "home": {
       "id": "29",
@@ -727,52 +725,47 @@
       "name": "Panthers",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
       "rank": null,
-      "record": "6-6",
-      "score": 0
+      "record": "7-6",
+      "score": 52
      },
      "line": {
-      "spread": -5.5,
+      "spread": -7,
       "total": 45.5,
-      "mlHome": -257,
-      "mlAway": 212,
-      "provider": "DraftKings",
+      "mlHome": -320,
+      "mlAway": 259,
+      "provider": "Draft Kings",
       "openSpread": -2.5,
       "openTotal": 43.5
      },
      "model": {
-      "line": -4.2,
-      "fair": -5.3,
-      "total": 47.2,
-      "fairTotal": 45.8,
-      "homeWin": 0.688,
+      "line": -5,
+      "fair": -6.8,
+      "total": 48.2,
+      "fairTotal": 45.9,
+      "homeWin": null,
       "qualified": true,
       "gp": [
-       12,
-       12
+       13,
+       13
       ]
      },
-     "best": {
-      "label": "Over 45.5",
-      "ev": -0.0262,
-      "win": 0.508,
-      "market": "total"
-     }
+     "best": null
     },
     {
      "id": "401873116",
      "kickoff": "2026-12-13T18:00Z",
-     "state": "pre",
-     "detail": "12/13 - 1:00 PM EST",
+     "state": "post",
+     "detail": "Final",
      "neutral": false,
-     "completed": false,
+     "completed": true,
      "away": {
       "id": "27",
       "abbr": "TB",
       "name": "Buccaneers",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
       "rank": null,
-      "record": "4-8",
-      "score": 0
+      "record": "5-8",
+      "score": 33
      },
      "home": {
       "id": "33",
@@ -780,52 +773,47 @@
       "name": "Ravens",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
       "rank": null,
-      "record": "4-8",
-      "score": 0
+      "record": "4-9",
+      "score": 32
      },
      "line": {
       "spread": -2.5,
       "total": 43.5,
-      "mlHome": -132,
-      "mlAway": 112,
-      "provider": "DraftKings",
+      "mlHome": -133,
+      "mlAway": 113,
+      "provider": "Draft Kings",
       "openSpread": -6,
       "openTotal": 48.5
      },
      "model": {
-      "line": -0.8,
+      "line": -1.1,
       "fair": -2.2,
-      "total": 43.6,
-      "fairTotal": 43.5,
-      "homeWin": 0.538,
+      "total": 44.3,
+      "fairTotal": 43.6,
+      "homeWin": null,
       "qualified": true,
       "gp": [
-       12,
-       12
+       13,
+       13
       ]
      },
-     "best": {
-      "label": "TB ML",
-      "ev": -0.0201,
-      "win": 0.462,
-      "market": "ml"
-     }
+     "best": null
     },
     {
      "id": "401873117",
      "kickoff": "2026-12-13T18:00Z",
-     "state": "pre",
-     "detail": "12/13 - 1:00 PM EST",
+     "state": "post",
+     "detail": "Final",
      "neutral": false,
-     "completed": false,
+     "completed": true,
      "away": {
       "id": "10",
       "abbr": "TEN",
       "name": "Titans",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
       "rank": null,
-      "record": "2-10",
-      "score": 0
+      "record": "2-11",
+      "score": 24
      },
      "home": {
       "id": "8",
@@ -833,52 +821,47 @@
       "name": "Lions",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
       "rank": null,
-      "record": "9-3",
-      "score": 0
+      "record": "10-3",
+      "score": 31
      },
      "line": {
       "spread": -9.5,
       "total": 53.5,
-      "mlHome": -575,
-      "mlAway": 431,
-      "provider": "DraftKings",
+      "mlHome": -500,
+      "mlAway": 383,
+      "provider": "Draft Kings",
       "openSpread": -7.5,
       "openTotal": 47.5
      },
      "model": {
-      "line": -10.2,
+      "line": -9.9,
       "fair": -9.6,
-      "total": 50.5,
-      "fairTotal": 53,
+      "total": 51.2,
+      "fairTotal": 53.2,
       "homeWin": null,
       "qualified": true,
       "gp": [
-       12,
-       12
+       13,
+       13
       ]
      },
-     "best": {
-      "label": "Under 53.5",
-      "ev": 0.0033,
-      "win": 0.514,
-      "market": "total"
-     }
+     "best": null
     },
     {
      "id": "401873119",
      "kickoff": "2026-12-13T18:00Z",
-     "state": "pre",
-     "detail": "12/13 - 1:00 PM EST",
+     "state": "post",
+     "detail": "Final",
      "neutral": false,
-     "completed": false,
+     "completed": true,
      "away": {
       "id": "12",
       "abbr": "KC",
       "name": "Chiefs",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
       "rank": null,
-      "record": "9-3",
-      "score": 0
+      "record": "9-4",
+      "score": 20
      },
      "home": {
       "id": "4",
@@ -886,52 +869,47 @@
       "name": "Bengals",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
       "rank": null,
-      "record": "8-4",
-      "score": 0
+      "record": "9-4",
+      "score": 30
      },
      "line": {
-      "spread": 2.5,
-      "total": 48.5,
-      "mlHome": 121,
-      "mlAway": -144,
-      "provider": "DraftKings",
+      "spread": 1.5,
+      "total": 49.5,
+      "mlHome": 106,
+      "mlAway": -125,
+      "provider": "Draft Kings",
       "openSpread": -1.5,
       "openTotal": 48.5
      },
      "model": {
-      "line": -0.5,
-      "fair": 2.1,
-      "total": 47.3,
-      "fairTotal": 48.3,
-      "homeWin": 0.446,
+      "line": -0.6,
+      "fair": 1.2,
+      "total": 47.8,
+      "fairTotal": 49.2,
+      "homeWin": null,
       "qualified": true,
       "gp": [
-       12,
-       12
+       13,
+       13
       ]
      },
-     "best": {
-      "label": "CIN +2.5",
-      "ev": 0.0088,
-      "win": 0.512,
-      "market": "spread"
-     }
+     "best": null
     },
     {
      "id": "401873118",
      "kickoff": "2026-12-13T21:05Z",
-     "state": "pre",
-     "detail": "12/13 - 4:05 PM EST",
+     "state": "post",
+     "detail": "Final",
      "neutral": false,
-     "completed": false,
+     "completed": true,
      "away": {
       "id": "24",
       "abbr": "LAC",
       "name": "Chargers",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
       "rank": null,
-      "record": "1-11",
-      "score": 0
+      "record": "2-11",
+      "score": 41
      },
      "home": {
       "id": "13",
@@ -939,52 +917,47 @@
       "name": "Raiders",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
       "rank": null,
-      "record": "5-7",
-      "score": 0
+      "record": "5-8",
+      "score": 18
      },
      "line": {
       "spread": -3,
       "total": 43.5,
-      "mlHome": -171,
-      "mlAway": 144,
-      "provider": "DraftKings",
+      "mlHome": -178,
+      "mlAway": 149,
+      "provider": "Draft Kings",
       "openSpread": 5.5,
       "openTotal": 43.5
      },
      "model": {
-      "line": -0.8,
+      "line": -0.6,
       "fair": -2.8,
-      "total": 44.8,
+      "total": 45.1,
       "fairTotal": 43.7,
-      "homeWin": 0.6,
+      "homeWin": null,
       "qualified": true,
       "gp": [
-       12,
-       12
+       13,
+       13
       ]
      },
-     "best": {
-      "label": "Over 43.5",
-      "ev": -0.0075,
-      "win": 0.506,
-      "market": "total"
-     }
+     "best": null
     },
     {
      "id": "401873120",
      "kickoff": "2026-12-13T21:25Z",
-     "state": "pre",
-     "detail": "12/13 - 4:25 PM EST",
+     "state": "post",
+     "detail": "Final",
      "neutral": false,
-     "completed": false,
+     "completed": true,
      "away": {
       "id": "14",
       "abbr": "LAR",
       "name": "Rams",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
       "rank": null,
-      "record": "7-5",
-      "score": 0
+      "record": "7-6",
+      "score": 12
      },
      "home": {
       "id": "25",
@@ -992,52 +965,47 @@
       "name": "49ers",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
       "rank": null,
-      "record": "11-1",
-      "score": 0
+      "record": "12-1",
+      "score": 27
      },
      "line": {
-      "spread": -5.5,
+      "spread": -4.5,
       "total": 46.5,
-      "mlHome": -242,
-      "mlAway": 200,
-      "provider": "DraftKings",
+      "mlHome": -237,
+      "mlAway": 196,
+      "provider": "Draft Kings",
       "openSpread": 1.5,
       "openTotal": 49.5
      },
      "model": {
-      "line": -2,
-      "fair": -5.1,
-      "total": 48.7,
-      "fairTotal": 46.8,
-      "homeWin": 0.668,
+      "line": -2.9,
+      "fair": -4.4,
+      "total": 48,
+      "fairTotal": 46.7,
+      "homeWin": null,
       "qualified": true,
       "gp": [
-       12,
-       12
+       13,
+       13
       ]
      },
-     "best": {
-      "label": "LAR ML",
-      "ev": -0.0052,
-      "win": 0.332,
-      "market": "ml"
-     }
+     "best": null
     },
     {
      "id": "401873121",
      "kickoff": "2026-12-13T21:25Z",
-     "state": "pre",
-     "detail": "12/13 - 4:25 PM EST",
+     "state": "post",
+     "detail": "Final",
      "neutral": false,
-     "completed": false,
+     "completed": true,
      "away": {
       "id": "19",
       "abbr": "NYG",
       "name": "Giants",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
       "rank": null,
-      "record": "7-4-1",
-      "score": 0
+      "record": "7-5-1",
+      "score": 10
      },
      "home": {
       "id": "26",
@@ -1045,36 +1013,31 @@
       "name": "Seahawks",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
       "rank": null,
-      "record": "7-5",
-      "score": 0
+      "record": "8-5",
+      "score": 38
      },
      "line": {
       "spread": -9.5,
       "total": 39.5,
-      "mlHome": -466,
-      "mlAway": 361,
-      "provider": "DraftKings",
+      "mlHome": -469,
+      "mlAway": 363,
+      "provider": "Draft Kings",
       "openSpread": -7.5,
       "openTotal": 45.5
      },
      "model": {
-      "line": -8,
-      "fair": -9.3,
-      "total": 40.7,
+      "line": -8.8,
+      "fair": -9.4,
+      "total": 40.9,
       "fairTotal": 39.7,
       "homeWin": null,
       "qualified": true,
       "gp": [
-       12,
-       12
+       13,
+       13
       ]
      },
-     "best": {
-      "label": "Under 39.5",
-      "ev": -0.021,
-      "win": 0.494,
-      "market": "total"
-     }
+     "best": null
     },
     {
      "id": "401873122",
@@ -1103,19 +1066,19 @@
      },
      "line": {
       "spread": 2.5,
-      "total": 50.5,
-      "mlHome": 122,
-      "mlAway": -145,
-      "provider": "DraftKings",
+      "total": 51.5,
+      "mlHome": 128,
+      "mlAway": -151,
+      "provider": "Draft Kings",
       "openSpread": -1.5,
       "openTotal": 49.5
      },
      "model": {
-      "line": 2.6,
+      "line": 2.5,
       "fair": 2.6,
       "total": 48.9,
-      "fairTotal": 50.3,
-      "homeWin": 0.43,
+      "fairTotal": 51.1,
+      "homeWin": 0.42,
       "qualified": true,
       "gp": [
        12,
@@ -1123,20 +1086,20 @@
       ]
      },
      "best": {
-      "label": "Under 50.5",
-      "ev": -0.0136,
-      "win": 0.508,
+      "label": "Under 51.5",
+      "ev": -0.0001,
+      "win": 0.512,
       "market": "total"
      }
     }
    ],
    "params": {
-    "a": 0.253,
-    "w": 0.152,
-    "at": 0.253,
+    "a": 0.244,
+    "w": 0.15,
+    "at": 0.244,
     "wt": 0.15,
-    "k": 0.015,
-    "n": 146
+    "k": 0.016,
+    "n": 158
    }
   }
  }

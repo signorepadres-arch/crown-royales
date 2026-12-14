@@ -1252,7 +1252,7 @@
  ],
  "pending": {
   "cfb-2026-12-19": {
-   "computedAt": "2026-12-14T05:34:44.284Z",
+   "computedAt": "2026-12-14T10:14:11.904Z",
    "gamesConsidered": 3,
    "picks": [],
    "parlays": [],
@@ -1273,12 +1273,12 @@
      "line": 18.5,
      "price": -108,
      "oppPrice": -112,
-     "win": 0.5151,
+     "win": 0.5152,
      "push": 0,
      "ev": -0.0079,
      "tier": "best",
      "units": 1,
-     "modelLine": -12.9,
+     "modelLine": -12.8,
      "lineMove": -2.5,
      "fairLine": -17.9,
      "marketLine": -18.5,
@@ -1290,7 +1290,7 @@
      "profit": null,
      "reason": "Edge -0.8% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-14T05:34:44.284Z"
+     "linesAsOf": "2026-12-14T10:14:11.904Z"
     },
     {
      "id": "cfb-2026-12-19:401874298:total:under",
@@ -1325,7 +1325,7 @@
      "profit": null,
      "reason": "Edge -2.6% is below the 3.5% minimum",
      "minEv": 0.035,
-     "linesAsOf": "2026-12-14T05:34:44.284Z"
+     "linesAsOf": "2026-12-14T10:14:11.904Z"
     }
    ],
    "params": {
@@ -1337,7 +1337,7 @@
    }
   },
   "nfl-2026-12-20": {
-   "computedAt": "2026-12-14T05:34:44.284Z",
+   "computedAt": "2026-12-14T10:14:11.904Z",
    "gamesConsidered": 12,
    "picks": [],
    "parlays": [],
@@ -1375,7 +1375,7 @@
      "profit": null,
      "reason": "Edge 0.0% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-14T05:34:44.284Z"
+     "linesAsOf": "2026-12-14T10:14:11.904Z"
     },
     {
      "id": "nfl-2026-12-20:401873130:spread:away",
@@ -1410,7 +1410,7 @@
      "profit": null,
      "reason": "Edge 0.0% is below the 2.5% minimum",
      "minEv": 0.025,
-     "linesAsOf": "2026-12-14T05:34:44.284Z"
+     "linesAsOf": "2026-12-14T10:14:11.904Z"
     },
     {
      "id": "nfl-2026-12-20:401873127:total:over",
@@ -1427,7 +1427,7 @@
      "side": "over",
      "line": 40.5,
      "price": -110,
-     "oppPrice": -110,
+     "oppPrice": -109,
      "win": 0.5224,
      "push": 0,
      "ev": -0.0027,
@@ -1445,7 +1445,7 @@
      "profit": null,
      "reason": "Edge -0.3% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-14T05:34:44.284Z"
+     "linesAsOf": "2026-12-14T10:14:11.904Z"
     }
    ],
    "params": {

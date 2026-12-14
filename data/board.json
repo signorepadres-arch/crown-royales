@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T01:05:25.507Z",
+ "generated": "2026-12-14T02:22:13.883Z",
  "sports": {
   "cfb": {
    "sport": "cfb",
@@ -10,7 +10,7 @@
    "publishAt": "2026-12-19T15:00:00.000Z",
    "publishedAt": null,
    "missed": false,
-   "linesAsOf": "2026-12-14T01:05:25.507Z",
+   "linesAsOf": "2026-12-14T02:22:13.883Z",
    "lockMode": null,
    "picks": [],
    "parlays": [],
@@ -50,7 +50,7 @@
      "profit": null,
      "reason": "Edge -0.8% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-14T01:05:25.507Z"
+     "linesAsOf": "2026-12-14T02:22:13.883Z"
     },
     {
      "id": "cfb-2026-12-19:401874298:total:under",
@@ -85,7 +85,7 @@
      "profit": null,
      "reason": "Edge -2.6% is below the 3.5% minimum",
      "minEv": 0.035,
-     "linesAsOf": "2026-12-14T01:05:25.507Z"
+     "linesAsOf": "2026-12-14T02:22:13.883Z"
     }
    ],
    "shadow": [],
@@ -120,7 +120,7 @@
       "total": 36.5,
       "mlHome": -198,
       "mlAway": 164,
-      "provider": "Draft Kings",
+      "provider": "DraftKings",
       "openSpread": -6,
       "openTotal": 37.5
      },
@@ -173,7 +173,7 @@
       "total": 51.5,
       "mlHome": -1200,
       "mlAway": 750,
-      "provider": "Draft Kings",
+      "provider": "DraftKings",
       "openSpread": -21,
       "openTotal": 50.5
      },
@@ -226,7 +226,7 @@
       "total": 64.5,
       "mlHome": -265,
       "mlAway": 215,
-      "provider": "Draft Kings",
+      "provider": "DraftKings",
       "openSpread": -6.5,
       "openTotal": 64.5
      },
@@ -548,7 +548,7 @@
      "model": {
       "line": 10.3,
       "fair": 15.7,
-      "total": 43.3,
+      "total": 43.2,
       "fairTotal": 40.1,
       "homeWin": null,
       "qualified": true,
@@ -1042,8 +1042,8 @@
     {
      "id": "401873122",
      "kickoff": "2026-12-14T01:20Z",
-     "state": "pre",
-     "detail": "12/13 - 8:20 PM EST",
+     "state": "in",
+     "detail": "11:01 - 2nd",
      "neutral": false,
      "completed": false,
      "away": {
@@ -1053,7 +1053,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
       "rank": null,
       "record": "10-2",
-      "score": 0
+      "score": 7
      },
      "home": {
       "id": "9",
@@ -1062,35 +1062,30 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
       "rank": null,
       "record": "7-5",
-      "score": 0
+      "score": 10
      },
      "line": {
       "spread": 2.5,
       "total": 51.5,
-      "mlHome": 128,
-      "mlAway": -151,
-      "provider": "Draft Kings",
+      "mlHome": 125,
+      "mlAway": -148,
+      "provider": "DraftKings",
       "openSpread": -1.5,
       "openTotal": 49.5
      },
      "model": {
       "line": 2.5,
       "fair": 2.6,
-      "total": 48.9,
-      "fairTotal": 51.1,
-      "homeWin": 0.42,
+      "total": 49.2,
+      "fairTotal": 51.2,
+      "homeWin": null,
       "qualified": true,
       "gp": [
        12,
        12
       ]
      },
-     "best": {
-      "label": "Under 51.5",
-      "ev": -0.0001,
-      "win": 0.512,
-      "market": "total"
-     }
+     "best": null
     }
    ],
    "params": {

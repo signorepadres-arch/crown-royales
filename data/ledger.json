@@ -1252,7 +1252,7 @@
  ],
  "pending": {
   "cfb-2026-12-19": {
-   "computedAt": "2026-12-14T01:05:25.507Z",
+   "computedAt": "2026-12-14T02:22:13.883Z",
    "gamesConsidered": 3,
    "picks": [],
    "parlays": [],
@@ -1290,7 +1290,7 @@
      "profit": null,
      "reason": "Edge -0.8% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-14T01:05:25.507Z"
+     "linesAsOf": "2026-12-14T02:22:13.883Z"
     },
     {
      "id": "cfb-2026-12-19:401874298:total:under",
@@ -1325,7 +1325,7 @@
      "profit": null,
      "reason": "Edge -2.6% is below the 3.5% minimum",
      "minEv": 0.035,
-     "linesAsOf": "2026-12-14T01:05:25.507Z"
+     "linesAsOf": "2026-12-14T02:22:13.883Z"
     }
    ],
    "params": {

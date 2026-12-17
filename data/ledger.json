@@ -1252,7 +1252,7 @@
  ],
  "pending": {
   "cfb-2026-12-19": {
-   "computedAt": "2026-12-17T01:48:57.254Z",
+   "computedAt": "2026-12-17T10:02:20.657Z",
    "gamesConsidered": 3,
    "picks": [],
    "parlays": [],
@@ -1273,12 +1273,12 @@
      "line": 18.5,
      "price": -105,
      "oppPrice": -115,
-     "win": 0.5153,
+     "win": 0.5156,
      "push": 0,
-     "ev": 0.0061,
+     "ev": 0.0067,
      "tier": "best",
      "units": 1,
-     "modelLine": -12.8,
+     "modelLine": -12.7,
      "lineMove": -2.5,
      "fairLine": -17.9,
      "marketLine": -18.5,
@@ -1288,9 +1288,9 @@
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "reason": "Edge 0.6% is below the 3.0% minimum",
+     "reason": "Edge 0.7% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-17T01:48:57.254Z"
+     "linesAsOf": "2026-12-17T10:02:20.657Z"
     },
     {
      "id": "cfb-2026-12-19:401874296:total:over",
@@ -1308,7 +1308,7 @@
      "line": 36.5,
      "price": -110,
      "oppPrice": -110,
-     "win": 0.5227,
+     "win": 0.5228,
      "push": 0,
      "ev": -0.002,
      "tier": "best",
@@ -1325,7 +1325,7 @@
      "profit": null,
      "reason": "Edge -0.2% is below the 3.5% minimum",
      "minEv": 0.035,
-     "linesAsOf": "2026-12-17T01:48:57.254Z"
+     "linesAsOf": "2026-12-17T10:02:20.657Z"
     }
    ],
    "params": {
@@ -1337,7 +1337,7 @@
    }
   },
   "nfl-2026-12-20": {
-   "computedAt": "2026-12-17T01:48:57.254Z",
+   "computedAt": "2026-12-17T10:02:20.657Z",
    "gamesConsidered": 12,
    "picks": [],
    "parlays": [],
@@ -1360,7 +1360,7 @@
      "oppPrice": -112,
      "win": 0.5215,
      "push": 0,
-     "ev": 0.0089,
+     "ev": 0.009,
      "tier": "best",
      "units": 1,
      "modelLine": 1.9,
@@ -1375,7 +1375,7 @@
      "profit": null,
      "reason": "Edge 0.9% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-17T01:48:57.254Z"
+     "linesAsOf": "2026-12-17T10:02:20.657Z"
     },
     {
      "id": "nfl-2026-12-20:401873127:total:over",
@@ -1410,7 +1410,7 @@
      "profit": null,
      "reason": "Edge 0.1% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-17T01:48:57.254Z"
+     "linesAsOf": "2026-12-17T10:02:20.657Z"
     },
     {
      "id": "nfl-2026-12-20:401873138:ml:away",
@@ -1426,11 +1426,11 @@
      "market": "ml",
      "side": "away",
      "line": 0,
-     "price": 178,
-     "oppPrice": -213,
-     "win": 0.358,
+     "price": 182,
+     "oppPrice": -219,
+     "win": 0.3527,
      "push": 0,
-     "ev": -0.0049,
+     "ev": -0.0054,
      "tier": "best",
      "units": 1,
      "modelLine": -0.9,
@@ -1445,7 +1445,7 @@
      "profit": null,
      "reason": "Edge -0.5% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-17T01:48:57.254Z"
+     "linesAsOf": "2026-12-17T10:02:20.657Z"
     }
    ],
    "params": {

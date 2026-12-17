@@ -1252,7 +1252,7 @@
  ],
  "pending": {
   "cfb-2026-12-19": {
-   "computedAt": "2026-12-17T10:02:20.657Z",
+   "computedAt": "2026-12-17T17:57:16.667Z",
    "gamesConsidered": 3,
    "picks": [],
    "parlays": [],
@@ -1273,9 +1273,9 @@
      "line": 18.5,
      "price": -105,
      "oppPrice": -115,
-     "win": 0.5156,
+     "win": 0.5157,
      "push": 0,
-     "ev": 0.0067,
+     "ev": 0.0068,
      "tier": "best",
      "units": 1,
      "modelLine": -12.7,
@@ -1290,7 +1290,7 @@
      "profit": null,
      "reason": "Edge 0.7% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-17T10:02:20.657Z"
+     "linesAsOf": "2026-12-17T17:57:16.667Z"
     },
     {
      "id": "cfb-2026-12-19:401874296:total:over",
@@ -1325,7 +1325,7 @@
      "profit": null,
      "reason": "Edge -0.2% is below the 3.5% minimum",
      "minEv": 0.035,
-     "linesAsOf": "2026-12-17T10:02:20.657Z"
+     "linesAsOf": "2026-12-17T17:57:16.667Z"
     }
    ],
    "params": {
@@ -1337,11 +1337,9 @@
    }
   },
   "nfl-2026-12-20": {
-   "computedAt": "2026-12-17T10:02:20.657Z",
+   "computedAt": "2026-12-17T17:57:16.667Z",
    "gamesConsidered": 12,
-   "picks": [],
-   "parlays": [],
-   "shadow": [
+   "picks": [
     {
      "id": "nfl-2026-12-20:401873129:total:under",
      "slateId": "nfl-2026-12-20",
@@ -1356,12 +1354,12 @@
      "market": "total",
      "side": "under",
      "line": 55.5,
-     "price": -107,
-     "oppPrice": -112,
-     "win": 0.5215,
+     "price": -101,
+     "oppPrice": -118,
+     "win": 0.5216,
      "push": 0,
-     "ev": 0.009,
-     "tier": "best",
+     "ev": 0.038,
+     "tier": "lean",
      "units": 1,
      "modelLine": 1.9,
      "lineMove": -1,
@@ -1373,10 +1371,11 @@
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "reason": "Edge 0.9% is below the 3.0% minimum",
-     "minEv": 0.03,
-     "linesAsOf": "2026-12-17T10:02:20.657Z"
-    },
+     "linesAsOf": "2026-12-17T17:57:16.667Z"
+    }
+   ],
+   "parlays": [],
+   "shadow": [
     {
      "id": "nfl-2026-12-20:401873127:total:over",
      "slateId": "nfl-2026-12-20",
@@ -1408,9 +1407,9 @@
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "reason": "Edge 0.1% is below the 3.0% minimum",
+     "reason": "Edge 0.2% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-17T10:02:20.657Z"
+     "linesAsOf": "2026-12-17T17:57:16.667Z"
     },
     {
      "id": "nfl-2026-12-20:401873138:ml:away",
@@ -1426,11 +1425,11 @@
      "market": "ml",
      "side": "away",
      "line": 0,
-     "price": 182,
-     "oppPrice": -219,
-     "win": 0.3527,
+     "price": 179,
+     "oppPrice": -215,
+     "win": 0.3565,
      "push": 0,
-     "ev": -0.0054,
+     "ev": -0.0055,
      "tier": "best",
      "units": 1,
      "modelLine": -0.9,
@@ -1445,7 +1444,42 @@
      "profit": null,
      "reason": "Edge -0.5% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-17T10:02:20.657Z"
+     "linesAsOf": "2026-12-17T17:57:16.667Z"
+    },
+    {
+     "id": "nfl-2026-12-20:401873132:ml:away",
+     "slateId": "nfl-2026-12-20",
+     "sport": "nfl",
+     "date": "2026-12-20",
+     "gameId": "401873132",
+     "kickoff": "2026-12-20T18:00Z",
+     "matchup": "JAX @ HOU",
+     "away": "JAX",
+     "home": "HOU",
+     "label": "JAX ML",
+     "market": "ml",
+     "side": "away",
+     "line": 0,
+     "price": 131,
+     "oppPrice": -155,
+     "win": 0.4295,
+     "push": 0,
+     "ev": -0.0079,
+     "tier": "best",
+     "units": 1,
+     "modelLine": 0.1,
+     "lineMove": 0,
+     "fairLine": -2.5,
+     "marketLine": -3,
+     "modelTotal": 43.4,
+     "fairTotal": 42.6,
+     "marketTotal": 42.5,
+     "publishedAt": null,
+     "status": "open",
+     "profit": null,
+     "reason": "Edge -0.8% is below the 3.0% minimum",
+     "minEv": 0.03,
+     "linesAsOf": "2026-12-17T17:57:16.667Z"
     }
    ],
    "params": {

@@ -1252,7 +1252,7 @@
  ],
  "pending": {
   "cfb-2026-12-19": {
-   "computedAt": "2026-12-18T05:35:21.512Z",
+   "computedAt": "2026-12-18T12:58:35.206Z",
    "gamesConsidered": 3,
    "picks": [],
    "parlays": [],
@@ -1290,10 +1290,10 @@
      "profit": null,
      "reason": "Edge 0.7% is below the 3.5% minimum",
      "minEv": 0.035,
-     "linesAsOf": "2026-12-18T05:35:21.512Z"
+     "linesAsOf": "2026-12-18T12:58:35.206Z"
     },
     {
-     "id": "cfb-2026-12-19:401874297:total:over",
+     "id": "cfb-2026-12-19:401874297:spread:away",
      "slateId": "cfb-2026-12-19",
      "sport": "cfb",
      "date": "2026-12-19",
@@ -1302,30 +1302,30 @@
      "matchup": "BOIS @ TEX",
      "away": "BOIS",
      "home": "TEX",
-     "label": "Over 51.5",
-     "market": "total",
-     "side": "over",
-     "line": 51.5,
+     "label": "BOIS +17.5",
+     "market": "spread",
+     "side": "away",
+     "line": 17.5,
      "price": -108,
      "oppPrice": -112,
-     "win": 0.5084,
+     "win": 0.5097,
      "push": 0,
-     "ev": -0.0208,
+     "ev": -0.0184,
      "tier": "best",
      "units": 1,
      "modelLine": -12.7,
-     "lineMove": -2.5,
-     "fairLine": -17.9,
-     "marketLine": -18.5,
+     "lineMove": -3.5,
+     "fairLine": -17.1,
+     "marketLine": -17.5,
      "modelTotal": 53.8,
      "fairTotal": 51.8,
      "marketTotal": 51.5,
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "reason": "Edge -2.1% is below the 3.5% minimum",
-     "minEv": 0.035,
-     "linesAsOf": "2026-12-18T05:35:21.512Z"
+     "reason": "Edge -1.8% is below the 3.0% minimum",
+     "minEv": 0.03,
+     "linesAsOf": "2026-12-18T12:58:35.206Z"
     },
     {
      "id": "cfb-2026-12-19:401874298:total:under",
@@ -1348,7 +1348,7 @@
      "ev": -0.0259,
      "tier": "best",
      "units": 1,
-     "modelLine": -9.3,
+     "modelLine": -9.4,
      "lineMove": 0.5,
      "fairLine": -7.3,
      "marketLine": -7,
@@ -1360,7 +1360,7 @@
      "profit": null,
      "reason": "Edge -2.6% is below the 3.5% minimum",
      "minEv": 0.035,
-     "linesAsOf": "2026-12-18T05:35:21.512Z"
+     "linesAsOf": "2026-12-18T12:58:35.206Z"
     }
    ],
    "params": {
@@ -1372,7 +1372,7 @@
    }
   },
   "nfl-2026-12-20": {
-   "computedAt": "2026-12-18T05:35:21.512Z",
+   "computedAt": "2026-12-18T12:58:35.206Z",
    "gamesConsidered": 12,
    "picks": [
     {
@@ -1389,12 +1389,12 @@
      "market": "total",
      "side": "under",
      "line": 55.5,
-     "price": -101,
-     "oppPrice": -118,
+     "price": 100,
+     "oppPrice": -120,
      "win": 0.5215,
      "push": 0,
-     "ev": 0.0379,
-     "tier": "lean",
+     "ev": 0.0431,
+     "tier": "crown",
      "units": 1,
      "modelLine": 1.9,
      "lineMove": -1,
@@ -1406,7 +1406,7 @@
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "linesAsOf": "2026-12-18T05:35:21.512Z"
+     "linesAsOf": "2026-12-18T12:58:35.206Z"
     }
    ],
    "parlays": [],
@@ -1444,7 +1444,7 @@
      "profit": null,
      "reason": "Edge 0.2% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-18T05:35:21.512Z"
+     "linesAsOf": "2026-12-18T12:58:35.206Z"
     },
     {
      "id": "nfl-2026-12-20:401873127:total:over",
@@ -1479,7 +1479,7 @@
      "profit": null,
      "reason": "Edge 0.1% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-18T05:35:21.512Z"
+     "linesAsOf": "2026-12-18T12:58:35.206Z"
     },
     {
      "id": "nfl-2026-12-20:401873132:spread:away",
@@ -1514,7 +1514,7 @@
      "profit": null,
      "reason": "Edge -0.5% is below the 2.5% minimum",
      "minEv": 0.025,
-     "linesAsOf": "2026-12-18T05:35:21.512Z"
+     "linesAsOf": "2026-12-18T12:58:35.206Z"
     }
    ],
    "params": {

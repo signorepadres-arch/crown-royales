@@ -1252,7 +1252,7 @@
  ],
  "pending": {
   "cfb-2026-12-19": {
-   "computedAt": "2026-12-19T05:44:00.638Z",
+   "computedAt": "2026-12-19T09:24:10.425Z",
    "gamesConsidered": 3,
    "picks": [],
    "parlays": [],
@@ -1290,7 +1290,7 @@
      "profit": null,
      "reason": "Edge -1.7% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-19T05:44:00.638Z"
+     "linesAsOf": "2026-12-19T09:24:10.425Z"
     },
     {
      "id": "cfb-2026-12-19:401874296:spread:home",
@@ -1325,7 +1325,7 @@
      "profit": null,
      "reason": "Edge -2.1% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-19T05:44:00.638Z"
+     "linesAsOf": "2026-12-19T09:24:10.425Z"
     }
    ],
    "params": {
@@ -1337,7 +1337,7 @@
    }
   },
   "nfl-2026-12-20": {
-   "computedAt": "2026-12-19T05:44:00.638Z",
+   "computedAt": "2026-12-19T09:24:10.425Z",
    "gamesConsidered": 12,
    "picks": [
     {
@@ -1371,7 +1371,7 @@
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "linesAsOf": "2026-12-19T05:44:00.638Z"
+     "linesAsOf": "2026-12-19T09:24:10.425Z"
     }
    ],
    "parlays": [
@@ -1380,8 +1380,8 @@
      "units": 0.5,
      "dec": 22.991,
      "price": 2199,
-     "prob": 0.0464,
-     "ev": 0.0659,
+     "prob": 0.0463,
+     "ev": 0.0651,
      "legs": [
       {
        "gameId": "401873129",
@@ -1410,7 +1410,7 @@
        "line": 0,
        "price": 203,
        "label": "ARI ML",
-       "win": 0.3328,
+       "win": 0.3325,
        "matchup": "NYJ @ ARI"
       },
       {
@@ -1466,7 +1466,7 @@
      "profit": null,
      "reason": "Edge 2.8% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-19T05:44:00.638Z"
+     "linesAsOf": "2026-12-19T09:24:10.425Z"
     },
     {
      "id": "nfl-2026-12-20:401873135:total:over",
@@ -1501,7 +1501,7 @@
      "profit": null,
      "reason": "Edge 0.2% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-19T05:44:00.638Z"
+     "linesAsOf": "2026-12-19T09:24:10.425Z"
     },
     {
      "id": "nfl-2026-12-20:401873127:total:over",
@@ -1536,7 +1536,7 @@
      "profit": null,
      "reason": "Edge 0.1% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-19T05:44:00.638Z"
+     "linesAsOf": "2026-12-19T09:24:10.425Z"
     }
    ],
    "params": {

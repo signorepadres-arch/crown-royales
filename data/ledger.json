@@ -1271,17 +1271,17 @@
  ],
  "pending": {
   "nfl-2026-12-20": {
-   "computedAt": "2026-12-19T19:03:57.719Z",
+   "computedAt": "2026-12-19T21:27:51.342Z",
    "gamesConsidered": 12,
    "picks": [],
    "parlays": [
     {
      "type": "hail-mary",
      "units": 0.5,
-     "dec": 20.499,
-     "price": 1950,
-     "prob": 0.0509,
-     "ev": 0.0428,
+     "dec": 15.091,
+     "price": 1409,
+     "prob": 0.0694,
+     "ev": 0.0481,
      "legs": [
       {
        "gameId": "401873129",
@@ -1295,12 +1295,12 @@
       },
       {
        "gameId": "401873132",
-       "market": "ml",
-       "side": "away",
-       "line": 0,
-       "price": 169,
-       "label": "JAX ML",
-       "win": 0.3761,
+       "market": "total",
+       "side": "over",
+       "line": 40.5,
+       "price": -102,
+       "label": "Over 40.5",
+       "win": 0.5134,
        "matchup": "JAX @ HOU"
       },
       {
@@ -1366,10 +1366,10 @@
      "profit": null,
      "reason": "Edge 2.8% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-19T19:03:57.719Z"
+     "linesAsOf": "2026-12-19T21:27:51.342Z"
     },
     {
-     "id": "nfl-2026-12-20:401873132:ml:away",
+     "id": "nfl-2026-12-20:401873132:total:over",
      "slateId": "nfl-2026-12-20",
      "sport": "nfl",
      "date": "2026-12-20",
@@ -1378,15 +1378,15 @@
      "matchup": "JAX @ HOU",
      "away": "JAX",
      "home": "HOU",
-     "label": "JAX ML",
-     "market": "ml",
-     "side": "away",
-     "line": 0,
-     "price": 169,
-     "oppPrice": -202,
-     "win": 0.3761,
+     "label": "Over 40.5",
+     "market": "total",
+     "side": "over",
+     "line": 40.5,
+     "price": -102,
+     "oppPrice": -118,
+     "win": 0.5134,
      "push": 0,
-     "ev": 0.0116,
+     "ev": 0.0167,
      "tier": "best",
      "units": 1,
      "modelLine": 0.2,
@@ -1394,14 +1394,14 @@
      "fairLine": -3.8,
      "marketLine": -4.5,
      "modelTotal": 43.4,
-     "fairTotal": 40.1,
-     "marketTotal": 39.5,
+     "fairTotal": 40.9,
+     "marketTotal": 40.5,
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "reason": "Edge 1.2% is below the 3.0% minimum",
+     "reason": "Edge 1.7% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-19T19:03:57.719Z"
+     "linesAsOf": "2026-12-19T21:27:51.342Z"
     },
     {
      "id": "nfl-2026-12-20:401873135:total:over",
@@ -1436,7 +1436,7 @@
      "profit": null,
      "reason": "Edge 0.2% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-19T19:03:57.719Z"
+     "linesAsOf": "2026-12-19T21:27:51.342Z"
     }
    ],
    "params": {
@@ -1795,11 +1795,16 @@
    "fairTotal": 37.4,
    "marketTotal": 36.5,
    "publishedAt": "2026-12-19T15:00:00.000Z",
-   "status": "open",
-   "profit": null,
+   "status": "L",
+   "profit": -1,
    "reason": "Edge -2.1% is below the 3.0% minimum",
    "minEv": 0.03,
-   "linesAsOf": "2026-12-19T09:24:10.425Z"
+   "linesAsOf": "2026-12-19T09:24:10.425Z",
+   "final": "IOWA 25 – TENN 24",
+   "closeLine": -3.5,
+   "clvPts": -0.5,
+   "clvProb": -0.0125,
+   "gradedAt": "2026-12-19T21:27:55.556Z"
   }
  ]
 }

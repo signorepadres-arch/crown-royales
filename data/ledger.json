@@ -180,6 +180,25 @@
     "k": 0.015
    },
    "shadowDone": true
+  },
+  "cfb-2026-12-19": {
+   "sport": "cfb",
+   "date": "2026-12-19",
+   "publishedAt": "2026-12-19T15:00:00.000Z",
+   "linesAsOf": "2026-12-19T09:24:10.425Z",
+   "committedAt": "2026-12-19T15:43:22.925Z",
+   "lockMode": "snapshot",
+   "picks": 0,
+   "parlays": 0,
+   "gamesConsidered": 3,
+   "params": {
+    "a": 0.097,
+    "w": 0.15,
+    "at": 0.097,
+    "wt": 0.15,
+    "k": -0.097
+   },
+   "shadowDone": true
   }
  },
  "picks": [
@@ -1251,93 +1270,8 @@
   }
  ],
  "pending": {
-  "cfb-2026-12-19": {
-   "computedAt": "2026-12-19T09:24:10.425Z",
-   "gamesConsidered": 3,
-   "picks": [],
-   "parlays": [],
-   "shadow": [
-    {
-     "id": "cfb-2026-12-19:401874297:spread:away",
-     "slateId": "cfb-2026-12-19",
-     "sport": "cfb",
-     "date": "2026-12-19",
-     "gameId": "401874297",
-     "kickoff": "2026-12-19T20:30Z",
-     "matchup": "BOIS @ TEX",
-     "away": "BOIS",
-     "home": "TEX",
-     "label": "BOIS +17.5",
-     "market": "spread",
-     "side": "away",
-     "line": 17.5,
-     "price": -108,
-     "oppPrice": -112,
-     "win": 0.5102,
-     "push": 0,
-     "ev": -0.0174,
-     "tier": "best",
-     "units": 1,
-     "modelLine": -12.5,
-     "lineMove": -3.5,
-     "fairLine": -17.1,
-     "marketLine": -17.5,
-     "modelTotal": 53.8,
-     "fairTotal": 51.8,
-     "marketTotal": 51.5,
-     "publishedAt": null,
-     "status": "open",
-     "profit": null,
-     "reason": "Edge -1.7% is below the 3.0% minimum",
-     "minEv": 0.03,
-     "linesAsOf": "2026-12-19T09:24:10.425Z"
-    },
-    {
-     "id": "cfb-2026-12-19:401874296:spread:home",
-     "slateId": "cfb-2026-12-19",
-     "sport": "cfb",
-     "date": "2026-12-19",
-     "gameId": "401874296",
-     "kickoff": "2026-12-19T17:00Z",
-     "matchup": "IOWA @ TENN",
-     "away": "IOWA",
-     "home": "TENN",
-     "label": "TENN -4",
-     "market": "spread",
-     "side": "home",
-     "line": -4,
-     "price": -108,
-     "oppPrice": -112,
-     "win": 0.4953,
-     "push": 0.0249,
-     "ev": -0.0211,
-     "tier": "best",
-     "units": 1,
-     "modelLine": -4.8,
-     "lineMove": -2,
-     "fairLine": -4.3,
-     "marketLine": -4,
-     "modelTotal": 42.8,
-     "fairTotal": 37.4,
-     "marketTotal": 36.5,
-     "publishedAt": null,
-     "status": "open",
-     "profit": null,
-     "reason": "Edge -2.1% is below the 3.0% minimum",
-     "minEv": 0.03,
-     "linesAsOf": "2026-12-19T09:24:10.425Z"
-    }
-   ],
-   "params": {
-    "a": 0.097,
-    "w": 0.15,
-    "at": 0.097,
-    "wt": 0.15,
-    "k": -0.097
-   }
-  },
   "nfl-2026-12-20": {
-   "computedAt": "2026-12-19T09:24:10.425Z",
+   "computedAt": "2026-12-19T15:43:22.925Z",
    "gamesConsidered": 12,
    "picks": [
     {
@@ -1371,7 +1305,7 @@
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "linesAsOf": "2026-12-19T09:24:10.425Z"
+     "linesAsOf": "2026-12-19T15:43:22.925Z"
     }
    ],
    "parlays": [
@@ -1410,7 +1344,7 @@
        "line": 0,
        "price": 203,
        "label": "ARI ML",
-       "win": 0.3325,
+       "win": 0.3326,
        "matchup": "NYJ @ ARI"
       },
       {
@@ -1466,7 +1400,7 @@
      "profit": null,
      "reason": "Edge 2.8% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-19T09:24:10.425Z"
+     "linesAsOf": "2026-12-19T15:43:22.925Z"
     },
     {
      "id": "nfl-2026-12-20:401873135:total:over",
@@ -1501,7 +1435,7 @@
      "profit": null,
      "reason": "Edge 0.2% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-19T09:24:10.425Z"
+     "linesAsOf": "2026-12-19T15:43:22.925Z"
     },
     {
      "id": "nfl-2026-12-20:401873127:total:over",
@@ -1536,7 +1470,7 @@
      "profit": null,
      "reason": "Edge 0.1% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-19T09:24:10.425Z"
+     "linesAsOf": "2026-12-19T15:43:22.925Z"
     }
    ],
    "params": {
@@ -1830,6 +1764,76 @@
    "clvPts": 0,
    "clvProb": 0,
    "gradedAt": "2026-12-14T01:05:28.729Z"
+  },
+  {
+   "id": "cfb-2026-12-19:401874297:spread:away",
+   "slateId": "cfb-2026-12-19",
+   "sport": "cfb",
+   "date": "2026-12-19",
+   "gameId": "401874297",
+   "kickoff": "2026-12-19T20:30Z",
+   "matchup": "BOIS @ TEX",
+   "away": "BOIS",
+   "home": "TEX",
+   "label": "BOIS +17.5",
+   "market": "spread",
+   "side": "away",
+   "line": 17.5,
+   "price": -108,
+   "oppPrice": -112,
+   "win": 0.5102,
+   "push": 0,
+   "ev": -0.0174,
+   "tier": "best",
+   "units": 1,
+   "modelLine": -12.5,
+   "lineMove": -3.5,
+   "fairLine": -17.1,
+   "marketLine": -17.5,
+   "modelTotal": 53.8,
+   "fairTotal": 51.8,
+   "marketTotal": 51.5,
+   "publishedAt": "2026-12-19T15:00:00.000Z",
+   "status": "open",
+   "profit": null,
+   "reason": "Edge -1.7% is below the 3.0% minimum",
+   "minEv": 0.03,
+   "linesAsOf": "2026-12-19T09:24:10.425Z"
+  },
+  {
+   "id": "cfb-2026-12-19:401874296:spread:home",
+   "slateId": "cfb-2026-12-19",
+   "sport": "cfb",
+   "date": "2026-12-19",
+   "gameId": "401874296",
+   "kickoff": "2026-12-19T17:00Z",
+   "matchup": "IOWA @ TENN",
+   "away": "IOWA",
+   "home": "TENN",
+   "label": "TENN -4",
+   "market": "spread",
+   "side": "home",
+   "line": -4,
+   "price": -108,
+   "oppPrice": -112,
+   "win": 0.4953,
+   "push": 0.0249,
+   "ev": -0.0211,
+   "tier": "best",
+   "units": 1,
+   "modelLine": -4.8,
+   "lineMove": -2,
+   "fairLine": -4.3,
+   "marketLine": -4,
+   "modelTotal": 42.8,
+   "fairTotal": 37.4,
+   "marketTotal": 36.5,
+   "publishedAt": "2026-12-19T15:00:00.000Z",
+   "status": "open",
+   "profit": null,
+   "reason": "Edge -2.1% is below the 3.0% minimum",
+   "minEv": 0.03,
+   "linesAsOf": "2026-12-19T09:24:10.425Z"
   }
  ]
 }

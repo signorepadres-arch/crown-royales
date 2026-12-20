@@ -1271,7 +1271,7 @@
  ],
  "pending": {
   "nfl-2026-12-20": {
-   "computedAt": "2026-12-19T21:27:51.342Z",
+   "computedAt": "2026-12-20T01:26:26.733Z",
    "gamesConsidered": 12,
    "picks": [],
    "parlays": [
@@ -1280,8 +1280,8 @@
      "units": 0.5,
      "dec": 15.091,
      "price": 1409,
-     "prob": 0.0694,
-     "ev": 0.0481,
+     "prob": 0.0696,
+     "ev": 0.0507,
      "legs": [
       {
        "gameId": "401873129",
@@ -1290,7 +1290,7 @@
        "line": 55.5,
        "price": -103,
        "label": "Under 55.5",
-       "win": 0.5216,
+       "win": 0.5217,
        "matchup": "CIN @ CAR"
       },
       {
@@ -1300,18 +1300,18 @@
        "line": 40.5,
        "price": -102,
        "label": "Over 40.5",
-       "win": 0.5134,
+       "win": 0.5132,
        "matchup": "JAX @ HOU"
       },
       {
-       "gameId": "401873135",
-       "market": "total",
-       "side": "over",
-       "line": 43.5,
+       "gameId": "401873130",
+       "market": "spread",
+       "side": "away",
+       "line": 2.5,
        "price": -102,
-       "label": "Over 43.5",
-       "win": 0.5058,
-       "matchup": "NYJ @ ARI"
+       "label": "CLE +2.5",
+       "win": 0.5071,
+       "matchup": "CLE @ NYG"
       },
       {
        "gameId": "401873133",
@@ -1320,7 +1320,7 @@
        "line": 13.5,
        "price": -105,
        "label": "MIA +13.5",
-       "win": 0.5127,
+       "win": 0.5128,
        "matchup": "MIA @ GB"
       }
      ],
@@ -1349,12 +1349,12 @@
      "line": 55.5,
      "price": -103,
      "oppPrice": -117,
-     "win": 0.5216,
+     "win": 0.5217,
      "push": 0,
      "ev": 0.0281,
      "tier": "best",
      "units": 1,
-     "modelLine": 1.9,
+     "modelLine": 2,
      "lineMove": -1,
      "fairLine": 3.3,
      "marketLine": 3.5,
@@ -1366,7 +1366,7 @@
      "profit": null,
      "reason": "Edge 2.8% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-19T21:27:51.342Z"
+     "linesAsOf": "2026-12-20T01:26:26.733Z"
     },
     {
      "id": "nfl-2026-12-20:401873132:total:over",
@@ -1384,9 +1384,9 @@
      "line": 40.5,
      "price": -102,
      "oppPrice": -118,
-     "win": 0.5134,
+     "win": 0.5132,
      "push": 0,
-     "ev": 0.0167,
+     "ev": 0.0163,
      "tier": "best",
      "units": 1,
      "modelLine": 0.2,
@@ -1399,50 +1399,50 @@
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "reason": "Edge 1.7% is below the 3.0% minimum",
+     "reason": "Edge 1.6% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-19T21:27:51.342Z"
+     "linesAsOf": "2026-12-20T01:26:26.733Z"
     },
     {
-     "id": "nfl-2026-12-20:401873135:total:over",
+     "id": "nfl-2026-12-20:401873130:spread:away",
      "slateId": "nfl-2026-12-20",
      "sport": "nfl",
      "date": "2026-12-20",
-     "gameId": "401873135",
-     "kickoff": "2026-12-20T21:05Z",
-     "matchup": "NYJ @ ARI",
-     "away": "NYJ",
-     "home": "ARI",
-     "label": "Over 43.5",
-     "market": "total",
-     "side": "over",
-     "line": 43.5,
+     "gameId": "401873130",
+     "kickoff": "2026-12-20T18:00Z",
+     "matchup": "CLE @ NYG",
+     "away": "CLE",
+     "home": "NYG",
+     "label": "CLE +2.5",
+     "market": "spread",
+     "side": "away",
+     "line": 2.5,
      "price": -102,
      "oppPrice": -117,
-     "win": 0.5058,
+     "win": 0.5071,
      "push": 0,
-     "ev": 0.0017,
+     "ev": 0.0043,
      "tier": "best",
      "units": 1,
-     "modelLine": 1.2,
-     "lineMove": -3,
-     "fairLine": 4.1,
-     "marketLine": 4.5,
-     "modelTotal": 44.8,
-     "fairTotal": 43.7,
-     "marketTotal": 43.5,
+     "modelLine": -1.1,
+     "lineMove": -2,
+     "fairLine": -2.3,
+     "marketLine": -2.5,
+     "modelTotal": 39.1,
+     "fairTotal": 41.1,
+     "marketTotal": 41.5,
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "reason": "Edge 0.2% is below the 3.0% minimum",
-     "minEv": 0.03,
-     "linesAsOf": "2026-12-19T21:27:51.342Z"
+     "reason": "Edge 0.4% is below the 2.5% minimum",
+     "minEv": 0.025,
+     "linesAsOf": "2026-12-20T01:26:26.733Z"
     }
    ],
    "params": {
-    "a": 0.241,
+    "a": 0.24,
     "w": 0.15,
-    "at": 0.241,
+    "at": 0.24,
     "wt": 0.15,
     "k": 0.016
    }
@@ -1760,11 +1760,16 @@
    "fairTotal": 51.8,
    "marketTotal": 51.5,
    "publishedAt": "2026-12-19T15:00:00.000Z",
-   "status": "open",
-   "profit": null,
+   "status": "L",
+   "profit": -1,
    "reason": "Edge -1.7% is below the 3.0% minimum",
    "minEv": 0.03,
-   "linesAsOf": "2026-12-19T09:24:10.425Z"
+   "linesAsOf": "2026-12-19T09:24:10.425Z",
+   "final": "BOIS 18 – TEX 44",
+   "closeLine": 19.5,
+   "clvPts": -2,
+   "clvProb": -0.0497,
+   "gradedAt": "2026-12-20T01:26:29.678Z"
   },
   {
    "id": "cfb-2026-12-19:401874296:spread:home",

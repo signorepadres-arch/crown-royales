@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T09:39:56.576Z",
+ "generated": "2026-12-21T10:50:33.718Z",
  "sports": {
   "cfb": {
    "sport": "cfb",
@@ -10,7 +10,7 @@
    "publishAt": "2026-12-26T15:00:00.000Z",
    "publishedAt": null,
    "missed": false,
-   "linesAsOf": "2026-12-21T09:39:56.576Z",
+   "linesAsOf": "2026-12-21T10:50:33.718Z",
    "lockMode": null,
    "picks": [],
    "parlays": [],
@@ -46,7 +46,7 @@
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "linesAsOf": "2026-12-21T09:39:56.576Z"
+     "linesAsOf": "2026-12-21T10:50:33.718Z"
     }
    ],
    "previewParlays": [],
@@ -84,7 +84,7 @@
      "profit": null,
      "reason": "Edge 1.3% is below the 3.5% minimum",
      "minEv": 0.035,
-     "linesAsOf": "2026-12-21T09:39:56.576Z"
+     "linesAsOf": "2026-12-21T10:50:33.718Z"
     },
     {
      "id": "cfb-2026-12-26:401874419:spread:away",
@@ -119,7 +119,7 @@
      "profit": null,
      "reason": "Edge 0.3% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-21T09:39:56.576Z"
+     "linesAsOf": "2026-12-21T10:50:33.718Z"
     },
     {
      "id": "cfb-2026-12-26:401874420:spread:home",
@@ -154,7 +154,7 @@
      "profit": null,
      "reason": "Edge -0.9% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-21T09:39:56.576Z"
+     "linesAsOf": "2026-12-21T10:50:33.718Z"
     }
    ],
    "shadow": [],
@@ -443,7 +443,7 @@
    "publishAt": "2026-12-27T15:00:00.000Z",
    "publishedAt": null,
    "missed": false,
-   "linesAsOf": "2026-12-21T09:39:56.576Z",
+   "linesAsOf": "2026-12-21T10:50:33.718Z",
    "lockMode": null,
    "picks": [],
    "parlays": [],
@@ -550,7 +550,7 @@
      "profit": null,
      "reason": "Edge 2.2% is below the 2.5% minimum",
      "minEv": 0.025,
-     "linesAsOf": "2026-12-21T09:39:56.576Z"
+     "linesAsOf": "2026-12-21T10:50:33.718Z"
     },
     {
      "id": "nfl-2026-12-27:401873152:total:under",
@@ -585,7 +585,7 @@
      "profit": null,
      "reason": "Edge 0.7% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-21T09:39:56.576Z"
+     "linesAsOf": "2026-12-21T10:50:33.718Z"
     },
     {
      "id": "nfl-2026-12-27:401873151:ml:away",
@@ -620,7 +620,7 @@
      "profit": null,
      "reason": "Edge 0.5% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-21T09:39:56.576Z"
+     "linesAsOf": "2026-12-21T10:50:33.718Z"
     }
    ],
    "shadow": [],

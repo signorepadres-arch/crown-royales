@@ -1441,7 +1441,7 @@
  ],
  "pending": {
   "cfb-2026-12-26": {
-   "computedAt": "2026-12-23T10:23:13.516Z",
+   "computedAt": "2026-12-23T19:06:53.697Z",
    "gamesConsidered": 5,
    "picks": [],
    "parlays": [],
@@ -1479,7 +1479,7 @@
      "profit": null,
      "reason": "Edge 2.1% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-23T10:23:13.516Z"
+     "linesAsOf": "2026-12-23T19:06:53.697Z"
     },
     {
      "id": "cfb-2026-12-26:401874418:spread:home",
@@ -1497,12 +1497,12 @@
      "line": 4.5,
      "price": -105,
      "oppPrice": -115,
-     "win": 0.5221,
+     "win": 0.5217,
      "push": 0,
-     "ev": 0.0193,
+     "ev": 0.0186,
      "tier": "best",
      "units": 1,
-     "modelLine": -0.5,
+     "modelLine": -0.4,
      "lineMove": -2,
      "fairLine": 3.6,
      "marketLine": 4.5,
@@ -1514,7 +1514,7 @@
      "profit": null,
      "reason": "Edge 1.9% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-23T10:23:13.516Z"
+     "linesAsOf": "2026-12-23T19:06:53.697Z"
     },
     {
      "id": "cfb-2026-12-26:401874422:total:over",
@@ -1549,7 +1549,7 @@
      "profit": null,
      "reason": "Edge 1.2% is below the 3.5% minimum",
      "minEv": 0.035,
-     "linesAsOf": "2026-12-23T10:23:13.516Z"
+     "linesAsOf": "2026-12-23T19:06:53.697Z"
     }
    ],
    "params": {
@@ -1561,7 +1561,7 @@
    }
   },
   "nfl-2026-12-27": {
-   "computedAt": "2026-12-23T10:23:13.516Z",
+   "computedAt": "2026-12-23T19:06:53.697Z",
    "gamesConsidered": 9,
    "picks": [
     {
@@ -1582,7 +1582,7 @@
      "oppPrice": -118,
      "win": 0.509,
      "push": 0.0295,
-     "ev": 0.0374,
+     "ev": 0.0375,
      "tier": "lean",
      "units": 1,
      "modelLine": -1.2,
@@ -1595,7 +1595,7 @@
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "linesAsOf": "2026-12-23T10:23:13.516Z"
+     "linesAsOf": "2026-12-23T19:06:53.697Z"
     },
     {
      "id": "nfl-2026-12-27:401873152:total:under",
@@ -1619,26 +1619,26 @@
      "tier": "lean",
      "units": 1,
      "modelLine": -3.5,
-     "lineMove": 1,
-     "fairLine": -2.7,
-     "marketLine": -2.5,
+     "lineMove": 1.5,
+     "fairLine": -3.1,
+     "marketLine": -3,
      "modelTotal": 47.1,
      "fairTotal": 50.8,
      "marketTotal": 51.5,
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "linesAsOf": "2026-12-23T10:23:13.516Z"
+     "linesAsOf": "2026-12-23T19:06:53.697Z"
     }
    ],
    "parlays": [
     {
      "type": "hail-mary",
      "units": 0.5,
-     "dec": 43.594,
-     "price": 4259,
-     "prob": 0.0246,
-     "ev": 0.0737,
+     "dec": 43.022,
+     "price": 4202,
+     "prob": 0.0249,
+     "ev": 0.0722,
      "legs": [
       {
        "gameId": "401873152",
@@ -1655,9 +1655,9 @@
        "market": "ml",
        "side": "home",
        "line": 0,
-       "price": 129,
+       "price": 126,
        "label": "PIT ML",
-       "win": 0.4448,
+       "win": 0.45,
        "matchup": "CAR @ PIT"
       },
       {
@@ -1714,11 +1714,11 @@
      "market": "ml",
      "side": "home",
      "line": 0,
-     "price": 129,
-     "oppPrice": -152,
-     "win": 0.4448,
+     "price": 126,
+     "oppPrice": -149,
+     "win": 0.45,
      "push": 0,
-     "ev": 0.0186,
+     "ev": 0.017,
      "tier": "best",
      "units": 1,
      "modelLine": -1.4,
@@ -1731,9 +1731,9 @@
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "reason": "Edge 1.9% is below the 3.0% minimum",
+     "reason": "Edge 1.7% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-23T10:23:13.516Z"
+     "linesAsOf": "2026-12-23T19:06:53.697Z"
     },
     {
      "id": "nfl-2026-12-27:401873151:spread:away",
@@ -1768,7 +1768,7 @@
      "profit": null,
      "reason": "Edge 0.3% is below the 2.5% minimum",
      "minEv": 0.025,
-     "linesAsOf": "2026-12-23T10:23:13.516Z"
+     "linesAsOf": "2026-12-23T19:06:53.697Z"
     },
     {
      "id": "nfl-2026-12-27:401873154:total:under",
@@ -1803,7 +1803,7 @@
      "profit": null,
      "reason": "Edge 0.3% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-23T10:23:13.516Z"
+     "linesAsOf": "2026-12-23T19:06:53.697Z"
     }
    ],
    "params": {

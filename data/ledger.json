@@ -1441,7 +1441,7 @@
  ],
  "pending": {
   "cfb-2026-12-26": {
-   "computedAt": "2026-12-25T01:26:21.159Z",
+   "computedAt": "2026-12-25T10:45:57.469Z",
    "gamesConsidered": 5,
    "picks": [],
    "parlays": [],
@@ -1464,7 +1464,7 @@
      "oppPrice": -218,
      "win": 0.3684,
      "push": 0,
-     "ev": 0.0315,
+     "ev": 0.0314,
      "tier": "best",
      "units": 1,
      "modelLine": -0.6,
@@ -1479,7 +1479,42 @@
      "profit": null,
      "reason": "Edge 3.1% is below the 3.5% minimum",
      "minEv": 0.035,
-     "linesAsOf": "2026-12-25T01:26:21.159Z"
+     "linesAsOf": "2026-12-25T10:45:57.469Z"
+    },
+    {
+     "id": "cfb-2026-12-26:401874419:spread:away",
+     "slateId": "cfb-2026-12-26",
+     "sport": "cfb",
+     "date": "2026-12-26",
+     "gameId": "401874419",
+     "kickoff": "2026-12-26T20:30Z",
+     "matchup": "ILL @ UNC",
+     "away": "ILL",
+     "home": "UNC",
+     "label": "ILL +7",
+     "market": "spread",
+     "side": "away",
+     "line": 7,
+     "price": -108,
+     "oppPrice": -112,
+     "win": 0.5125,
+     "push": 0.0249,
+     "ev": 0.012,
+     "tier": "best",
+     "units": 1,
+     "modelLine": -1.6,
+     "lineMove": 3,
+     "fairLine": -6,
+     "marketLine": -7,
+     "modelTotal": 49.5,
+     "fairTotal": 47.8,
+     "marketTotal": 47.5,
+     "publishedAt": null,
+     "status": "open",
+     "profit": null,
+     "reason": "Edge 1.2% is below the 3.0% minimum",
+     "minEv": 0.03,
+     "linesAsOf": "2026-12-25T10:45:57.469Z"
     },
     {
      "id": "cfb-2026-12-26:401874422:total:over",
@@ -1499,7 +1534,7 @@
      "oppPrice": -108,
      "win": 0.5345,
      "push": 0,
-     "ev": 0.0116,
+     "ev": 0.0117,
      "tier": "best",
      "units": 1,
      "modelLine": 0.3,
@@ -1514,42 +1549,7 @@
      "profit": null,
      "reason": "Edge 1.2% is below the 3.5% minimum",
      "minEv": 0.035,
-     "linesAsOf": "2026-12-25T01:26:21.159Z"
-    },
-    {
-     "id": "cfb-2026-12-26:401874419:spread:away",
-     "slateId": "cfb-2026-12-26",
-     "sport": "cfb",
-     "date": "2026-12-26",
-     "gameId": "401874419",
-     "kickoff": "2026-12-26T20:30Z",
-     "matchup": "ILL @ UNC",
-     "away": "ILL",
-     "home": "UNC",
-     "label": "ILL +7",
-     "market": "spread",
-     "side": "away",
-     "line": 7,
-     "price": -110,
-     "oppPrice": -110,
-     "win": 0.5126,
-     "push": 0.0249,
-     "ev": 0.0034,
-     "tier": "best",
-     "units": 1,
-     "modelLine": -1.6,
-     "lineMove": 3,
-     "fairLine": -6,
-     "marketLine": -7,
-     "modelTotal": 49.5,
-     "fairTotal": 47.8,
-     "marketTotal": 47.5,
-     "publishedAt": null,
-     "status": "open",
-     "profit": null,
-     "reason": "Edge 0.3% is below the 3.0% minimum",
-     "minEv": 0.03,
-     "linesAsOf": "2026-12-25T01:26:21.159Z"
+     "linesAsOf": "2026-12-25T10:45:57.469Z"
     }
    ],
    "params": {
@@ -1561,7 +1561,7 @@
    }
   },
   "nfl-2026-12-27": {
-   "computedAt": "2026-12-25T01:26:21.159Z",
+   "computedAt": "2026-12-25T10:45:57.469Z",
    "gamesConsidered": 9,
    "picks": [
     {
@@ -1580,9 +1580,9 @@
      "line": 51.5,
      "price": -102,
      "oppPrice": -118,
-     "win": 0.5205,
+     "win": 0.5206,
      "push": 0,
-     "ev": 0.0309,
+     "ev": 0.031,
      "tier": "lean",
      "units": 1,
      "modelLine": -3.5,
@@ -1595,17 +1595,17 @@
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "linesAsOf": "2026-12-25T01:26:21.159Z"
+     "linesAsOf": "2026-12-25T10:45:57.469Z"
     }
    ],
    "parlays": [
     {
      "type": "hail-mary",
      "units": 0.5,
-     "dec": 72.795,
-     "price": 7179,
-     "prob": 0.0148,
-     "ev": 0.0789,
+     "dec": 37.111,
+     "price": 3611,
+     "prob": 0.0289,
+     "ev": 0.0721,
      "legs": [
       {
        "gameId": "401873152",
@@ -1614,7 +1614,7 @@
        "line": 51.5,
        "price": -102,
        "label": "Under 51.5",
-       "win": 0.5205,
+       "win": 0.5206,
        "matchup": "TEN @ LV"
       },
       {
@@ -1636,16 +1636,6 @@
        "label": "PIT ML",
        "win": 0.4494,
        "matchup": "CAR @ PIT"
-      },
-      {
-       "gameId": "401873154",
-       "market": "total",
-       "side": "under",
-       "line": 54.5,
-       "price": -104,
-       "label": "Under 54.5",
-       "win": 0.5132,
-       "matchup": "JAX @ DAL"
       },
       {
        "gameId": "401873148",
@@ -1685,7 +1675,7 @@
      "oppPrice": -114,
      "win": 0.509,
      "push": 0.0295,
-     "ev": 0.0232,
+     "ev": 0.0233,
      "tier": "best",
      "units": 1,
      "modelLine": -1.2,
@@ -1700,7 +1690,7 @@
      "profit": null,
      "reason": "Edge 2.3% is below the 2.5% minimum",
      "minEv": 0.025,
-     "linesAsOf": "2026-12-25T01:26:21.159Z"
+     "linesAsOf": "2026-12-25T10:45:57.469Z"
     },
     {
      "id": "nfl-2026-12-27:401873144:ml:home",
@@ -1720,7 +1710,7 @@
      "oppPrice": -150,
      "win": 0.4494,
      "push": 0,
-     "ev": 0.0156,
+     "ev": 0.0157,
      "tier": "best",
      "units": 1,
      "modelLine": -1.5,
@@ -1735,7 +1725,7 @@
      "profit": null,
      "reason": "Edge 1.6% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-25T01:26:21.159Z"
+     "linesAsOf": "2026-12-25T10:45:57.469Z"
     },
     {
      "id": "nfl-2026-12-27:401873154:total:under",
@@ -1753,30 +1743,30 @@
      "line": 54.5,
      "price": -104,
      "oppPrice": -116,
-     "win": 0.5132,
+     "win": 0.513,
      "push": 0,
-     "ev": 0.0066,
+     "ev": 0.0064,
      "tier": "best",
      "units": 1,
      "modelLine": 1.9,
      "lineMove": -6,
      "fairLine": 3.2,
      "marketLine": 3.5,
-     "modelTotal": 51.6,
+     "modelTotal": 51.7,
      "fairTotal": 54.1,
      "marketTotal": 54.5,
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "reason": "Edge 0.7% is below the 3.0% minimum",
+     "reason": "Edge 0.6% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-25T01:26:21.159Z"
+     "linesAsOf": "2026-12-25T10:45:57.469Z"
     }
    ],
    "params": {
-    "a": 0.23,
+    "a": 0.229,
     "w": 0.192,
-    "at": 0.23,
+    "at": 0.229,
     "wt": 0.15,
     "k": 0
    }

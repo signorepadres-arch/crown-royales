@@ -14390,12 +14390,12 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "spread": 3,
     "spreadHomePrice": -117,
     "spreadAwayPrice": -102,
-    "mlHome": 129,
-    "mlAway": -153,
+    "mlHome": 128,
+    "mlAway": -152,
     "total": 42.5,
     "overPrice": -119,
     "underPrice": -101,
@@ -14406,7 +14406,7 @@
      "mlAway": 160
     }
    },
-   "closeAt": "2026-12-26T19:22:34.441Z",
+   "closeAt": "2026-12-26T22:00:10.721Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": -3.5,
@@ -14421,10 +14421,10 @@
    "week": 16,
    "seasonType": 2,
    "neutral": false,
-   "state": "pre",
+   "state": "in",
    "completed": false,
    "canceled": false,
-   "detail": "12/26 - 4:30 PM EST",
+   "detail": "2:13 - 1st",
    "home": {
     "id": "11",
     "abbr": "IND",
@@ -14447,18 +14447,18 @@
     "rank": null,
     "record": "9-5"
    },
-   "hs": 0,
-   "as": 0,
+   "hs": 6,
+   "as": 7,
    "close": {
-    "provider": "Draft Kings",
-    "spread": 9.5,
-    "spreadHomePrice": -108,
-    "spreadAwayPrice": -111,
-    "mlHome": 366,
-    "mlAway": -474,
+    "provider": "DraftKings",
+    "spread": 8.5,
+    "spreadHomePrice": -105,
+    "spreadAwayPrice": -114,
+    "mlHome": 333,
+    "mlAway": -425,
     "total": 53.5,
-    "overPrice": -111,
-    "underPrice": -108,
+    "overPrice": -115,
+    "underPrice": -105,
     "open": {
      "spread": 1.5,
      "total": 52.5,
@@ -14467,12 +14467,19 @@
     }
    },
    "closeAt": "2026-12-26T19:22:34.441Z",
-   "closeSource": "scoreboard",
+   "closeSource": "core",
    "open": {
     "spread": 1.5,
     "total": 52.5,
     "mlHome": 105,
     "mlAway": -125
+   },
+   "lastSeen": {
+    "spread": 9.5,
+    "total": 53.5,
+    "mlHome": 366,
+    "mlAway": -474,
+    "at": "2026-12-26T19:22:34.441Z"
    }
   },
   "401873146": {
@@ -14510,12 +14517,12 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "Draft Kings",
-    "spread": 3,
-    "spreadHomePrice": -102,
-    "spreadAwayPrice": -117,
-    "mlHome": 146,
-    "mlAway": -173,
+    "provider": "DraftKings",
+    "spread": 3.5,
+    "spreadHomePrice": -118,
+    "spreadAwayPrice": -101,
+    "mlHome": 144,
+    "mlAway": -172,
     "total": 41.5,
     "overPrice": -105,
     "underPrice": -115,
@@ -14526,7 +14533,7 @@
      "mlAway": -125
     }
    },
-   "closeAt": "2026-12-26T19:22:34.441Z",
+   "closeAt": "2026-12-26T22:00:10.721Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": 1.5,
@@ -14570,15 +14577,15 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "spread": -7,
-    "spreadHomePrice": -115,
-    "spreadAwayPrice": -105,
-    "mlHome": -329,
-    "mlAway": 266,
+    "spreadHomePrice": -111,
+    "spreadAwayPrice": -108,
+    "mlHome": -323,
+    "mlAway": 261,
     "total": 41.5,
-    "overPrice": -115,
-    "underPrice": -104,
+    "overPrice": -111,
+    "underPrice": -108,
     "open": {
      "spread": -2.5,
      "total": 46.5,
@@ -14586,7 +14593,7 @@
      "mlAway": 120
     }
    },
-   "closeAt": "2026-12-26T19:22:34.441Z",
+   "closeAt": "2026-12-26T22:00:10.721Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": -2.5,
@@ -14630,12 +14637,12 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "spread": -6.5,
     "spreadHomePrice": -107,
     "spreadAwayPrice": -112,
-    "mlHome": -274,
-    "mlAway": 224,
+    "mlHome": -284,
+    "mlAway": 232,
     "total": 45.5,
     "overPrice": -104,
     "underPrice": -115,
@@ -14646,7 +14653,7 @@
      "mlAway": 205
     }
    },
-   "closeAt": "2026-12-26T19:22:34.441Z",
+   "closeAt": "2026-12-26T22:00:10.721Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": -5.5,
@@ -14690,15 +14697,15 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "spread": -3,
-    "spreadHomePrice": -113,
+    "spreadHomePrice": -112,
     "spreadAwayPrice": -107,
-    "mlHome": -157,
-    "mlAway": 132,
+    "mlHome": -160,
+    "mlAway": 135,
     "total": 41.5,
-    "overPrice": -103,
-    "underPrice": -116,
+    "overPrice": -107,
+    "underPrice": -112,
     "open": {
      "spread": -9.5,
      "total": 43.5,
@@ -14706,7 +14713,7 @@
      "mlAway": 340
     }
    },
-   "closeAt": "2026-12-26T19:22:34.441Z",
+   "closeAt": "2026-12-26T22:00:10.721Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": -9.5,
@@ -14750,12 +14757,12 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "spread": 4.5,
     "spreadHomePrice": -114,
     "spreadAwayPrice": -105,
-    "mlHome": 174,
-    "mlAway": -208,
+    "mlHome": 175,
+    "mlAway": -209,
     "total": 42.5,
     "overPrice": -105,
     "underPrice": -114,
@@ -14766,7 +14773,7 @@
      "mlAway": -340
     }
    },
-   "closeAt": "2026-12-26T19:22:34.441Z",
+   "closeAt": "2026-12-26T22:00:10.721Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": 7,
@@ -14810,7 +14817,7 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "spread": -2.5,
     "spreadHomePrice": -113,
     "spreadAwayPrice": -106,
@@ -14826,7 +14833,7 @@
      "mlAway": -285
     }
    },
-   "closeAt": "2026-12-26T19:22:34.441Z",
+   "closeAt": "2026-12-26T22:00:10.721Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": 6.5,
@@ -14870,11 +14877,11 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "spread": -3,
     "spreadHomePrice": -105,
     "spreadAwayPrice": -114,
-    "mlHome": -157,
+    "mlHome": -156,
     "mlAway": 132,
     "total": 51.5,
     "overPrice": -118,
@@ -14886,7 +14893,7 @@
      "mlAway": 105
     }
    },
-   "closeAt": "2026-12-26T19:22:34.441Z",
+   "closeAt": "2026-12-26T22:00:10.721Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": -1.5,
@@ -14930,12 +14937,12 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "spread": 2.5,
     "spreadHomePrice": -103,
     "spreadAwayPrice": -116,
-    "mlHome": 130,
-    "mlAway": -154,
+    "mlHome": 131,
+    "mlAway": -155,
     "total": 46.5,
     "overPrice": -119,
     "underPrice": -101,
@@ -14946,7 +14953,7 @@
      "mlAway": 130
     }
    },
-   "closeAt": "2026-12-26T19:22:34.441Z",
+   "closeAt": "2026-12-26T22:00:10.721Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": -2.5,
@@ -14990,11 +14997,11 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "spread": 3.5,
     "spreadHomePrice": -105,
     "spreadAwayPrice": -114,
-    "mlHome": 176,
+    "mlHome": 177,
     "mlAway": -212,
     "total": 55.5,
     "overPrice": -102,
@@ -15006,7 +15013,7 @@
      "mlAway": 120
     }
    },
-   "closeAt": "2026-12-26T19:22:34.441Z",
+   "closeAt": "2026-12-26T22:00:10.721Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": -2.5,
@@ -15050,12 +15057,12 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "spread": -6,
-    "spreadHomePrice": -110,
-    "spreadAwayPrice": -109,
-    "mlHome": -272,
-    "mlAway": 223,
+    "spreadHomePrice": -107,
+    "spreadAwayPrice": -112,
+    "mlHome": -273,
+    "mlAway": 224,
     "total": 50.5,
     "overPrice": -104,
     "underPrice": -116,
@@ -15066,7 +15073,7 @@
      "mlAway": 200
     }
    },
-   "closeAt": "2026-12-26T19:22:34.441Z",
+   "closeAt": "2026-12-26T22:00:10.721Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": -5.5,
@@ -15110,12 +15117,12 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "spread": -7,
-    "spreadHomePrice": -104,
-    "spreadAwayPrice": -115,
-    "mlHome": -329,
-    "mlAway": 266,
+    "spreadHomePrice": -110,
+    "spreadAwayPrice": -110,
+    "mlHome": null,
+    "mlAway": null,
     "total": 50.5,
     "overPrice": -110,
     "underPrice": -110,
@@ -15126,7 +15133,7 @@
      "mlAway": 110
     }
    },
-   "closeAt": "2026-12-26T19:22:34.441Z",
+   "closeAt": "2026-12-26T22:00:10.721Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": -1.5,
@@ -15170,7 +15177,7 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "spread": 3,
     "spreadHomePrice": -104,
     "spreadAwayPrice": -115,
@@ -15186,7 +15193,7 @@
      "mlAway": 114
     }
    },
-   "closeAt": "2026-12-26T19:22:34.441Z",
+   "closeAt": "2026-12-26T22:00:10.721Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": -2.5,
@@ -15230,12 +15237,12 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "spread": 7.5,
     "spreadHomePrice": -110,
     "spreadAwayPrice": -110,
-    "mlHome": 344,
-    "mlAway": -440,
+    "mlHome": 343,
+    "mlAway": -439,
     "total": 45.5,
     "overPrice": -110,
     "underPrice": -110,
@@ -15246,7 +15253,7 @@
      "mlAway": 105
     }
    },
-   "closeAt": "2026-12-26T19:22:34.441Z",
+   "closeAt": "2026-12-26T22:00:10.721Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": -1.5,
@@ -15290,7 +15297,7 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "spread": 3.5,
     "spreadHomePrice": -104,
     "spreadAwayPrice": -115,
@@ -15306,7 +15313,7 @@
      "mlAway": -185
     }
    },
-   "closeAt": "2026-12-26T19:22:34.441Z",
+   "closeAt": "2026-12-26T22:00:10.721Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": 3.5,
@@ -15350,12 +15357,12 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "spread": -7.5,
     "spreadHomePrice": -114,
     "spreadAwayPrice": -105,
-    "mlHome": -435,
-    "mlAway": 340,
+    "mlHome": -437,
+    "mlAway": 341,
     "total": 46.5,
     "overPrice": -109,
     "underPrice": -110,
@@ -15366,7 +15373,7 @@
      "mlAway": 160
     }
    },
-   "closeAt": "2026-12-26T19:22:34.441Z",
+   "closeAt": "2026-12-26T22:00:10.721Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": -3.5,
@@ -15410,7 +15417,7 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "spread": 15.5,
     "spreadHomePrice": -110,
     "spreadAwayPrice": -110,
@@ -15426,7 +15433,7 @@
      "mlAway": -355
     }
    },
-   "closeAt": "2026-12-26T19:22:34.441Z",
+   "closeAt": "2026-12-26T22:00:10.721Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": 7.5,
@@ -15470,12 +15477,12 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "spread": -6,
     "spreadHomePrice": -110,
-    "spreadAwayPrice": -109,
-    "mlHome": -253,
-    "mlAway": 209,
+    "spreadAwayPrice": -110,
+    "mlHome": null,
+    "mlAway": null,
     "total": 40.5,
     "overPrice": -110,
     "underPrice": -110,
@@ -15486,7 +15493,7 @@
      "mlAway": -122
     }
    },
-   "closeAt": "2026-12-26T19:22:34.441Z",
+   "closeAt": "2026-12-26T22:00:10.721Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": 1.5,
@@ -15530,7 +15537,7 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "spread": 3.5,
     "spreadHomePrice": -105,
     "spreadAwayPrice": -114,
@@ -15546,7 +15553,7 @@
      "mlAway": -185
     }
    },
-   "closeAt": "2026-12-26T19:22:34.441Z",
+   "closeAt": "2026-12-26T22:00:10.721Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": 3.5,
@@ -15590,7 +15597,7 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "spread": -1.5,
     "spreadHomePrice": -105,
     "spreadAwayPrice": -114,
@@ -15606,7 +15613,7 @@
      "mlAway": 105
     }
    },
-   "closeAt": "2026-12-26T19:22:34.441Z",
+   "closeAt": "2026-12-26T22:00:10.721Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": -1.5,
@@ -15650,7 +15657,7 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "spread": -2.5,
     "spreadHomePrice": -115,
     "spreadAwayPrice": -104,
@@ -15666,7 +15673,7 @@
      "mlAway": 180
     }
    },
-   "closeAt": "2026-12-26T19:22:34.441Z",
+   "closeAt": "2026-12-26T22:00:10.721Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": -4.5,
@@ -15710,12 +15717,12 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "spread": 2.5,
     "spreadHomePrice": -110,
     "spreadAwayPrice": -110,
     "mlHome": 116,
-    "mlAway": -137,
+    "mlAway": -138,
     "total": 41.5,
     "overPrice": -110,
     "underPrice": -110,
@@ -15726,7 +15733,7 @@
      "mlAway": -125
     }
    },
-   "closeAt": "2026-12-26T19:22:34.441Z",
+   "closeAt": "2026-12-26T22:00:10.721Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": 1.5,
@@ -15770,7 +15777,7 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "spread": 3.5,
     "spreadHomePrice": -110,
     "spreadAwayPrice": -110,
@@ -15786,7 +15793,7 @@
      "mlAway": -245
     }
    },
-   "closeAt": "2026-12-26T19:22:34.441Z",
+   "closeAt": "2026-12-26T22:00:10.721Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": 5.5,
@@ -15830,7 +15837,7 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "spread": 3,
     "spreadHomePrice": -109,
     "spreadAwayPrice": -110,
@@ -15846,7 +15853,7 @@
      "mlAway": -125
     }
    },
-   "closeAt": "2026-12-26T19:22:34.441Z",
+   "closeAt": "2026-12-26T22:00:10.721Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": 1.5,
@@ -15890,7 +15897,7 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "spread": -3.5,
     "spreadHomePrice": -109,
     "spreadAwayPrice": -110,
@@ -15906,7 +15913,7 @@
      "mlAway": 105
     }
    },
-   "closeAt": "2026-12-26T19:22:34.441Z",
+   "closeAt": "2026-12-26T22:00:10.721Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": -1.5,
@@ -15950,11 +15957,11 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "spread": -16.5,
     "spreadHomePrice": -112,
     "spreadAwayPrice": -107,
-    "mlHome": -1580,
+    "mlHome": -1560,
     "mlAway": 900,
     "total": 46.5,
     "overPrice": -110,
@@ -15966,7 +15973,7 @@
      "mlAway": 105
     }
    },
-   "closeAt": "2026-12-26T19:22:34.441Z",
+   "closeAt": "2026-12-26T22:00:10.721Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": -1.5,
@@ -16010,7 +16017,7 @@
    "hs": 0,
    "as": 0,
    "close": {
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "spread": -4.5,
     "spreadHomePrice": -110,
     "spreadAwayPrice": -110,
@@ -16026,7 +16033,7 @@
      "mlAway": 114
     }
    },
-   "closeAt": "2026-12-26T19:22:34.441Z",
+   "closeAt": "2026-12-26T22:00:10.721Z",
    "closeSource": "scoreboard",
    "open": {
     "spread": -2.5,
@@ -16036,5 +16043,5 @@
    }
   }
  },
- "updated": "2026-12-26T19:22:34.441Z"
+ "updated": "2026-12-26T22:00:10.721Z"
 }

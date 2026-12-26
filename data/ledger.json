@@ -1526,7 +1526,7 @@
  ],
  "pending": {
   "nfl-2026-12-27": {
-   "computedAt": "2026-12-26T16:47:25.526Z",
+   "computedAt": "2026-12-26T17:44:01.584Z",
    "gamesConsidered": 9,
    "picks": [
     {
@@ -1560,7 +1560,7 @@
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "linesAsOf": "2026-12-26T16:47:25.526Z"
+     "linesAsOf": "2026-12-26T17:44:01.584Z"
     },
     {
      "id": "nfl-2026-12-27:401873153:spread:home",
@@ -1593,17 +1593,17 @@
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "linesAsOf": "2026-12-26T16:47:25.526Z"
+     "linesAsOf": "2026-12-26T17:44:01.584Z"
     }
    ],
    "parlays": [
     {
      "type": "hail-mary",
      "units": 0.5,
-     "dec": 56.7,
-     "price": 5570,
-     "prob": 0.0192,
-     "ev": 0.0899,
+     "dec": 56.207,
+     "price": 5521,
+     "prob": 0.0194,
+     "ev": 0.0896,
      "legs": [
       {
        "gameId": "401873152",
@@ -1630,9 +1630,9 @@
        "market": "ml",
        "side": "home",
        "line": 0,
-       "price": 130,
+       "price": 128,
        "label": "PIT ML",
-       "win": 0.4422,
+       "win": 0.4463,
        "matchup": "CAR @ PIT"
       },
       {
@@ -1642,7 +1642,7 @@
        "line": 0,
        "price": 225,
        "label": "ARI ML",
-       "win": 0.3096,
+       "win": 0.3094,
        "matchup": "ARI @ NO"
       },
       {
@@ -1679,11 +1679,11 @@
      "market": "ml",
      "side": "home",
      "line": 0,
-     "price": 130,
-     "oppPrice": -154,
-     "win": 0.4422,
+     "price": 128,
+     "oppPrice": -151,
+     "win": 0.4463,
      "push": 0,
-     "ev": 0.0172,
+     "ev": 0.0176,
      "tier": "best",
      "units": 1,
      "modelLine": -1.4,
@@ -1696,9 +1696,9 @@
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "reason": "Edge 1.7% is below the 3.0% minimum",
+     "reason": "Edge 1.8% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-26T16:47:25.526Z"
+     "linesAsOf": "2026-12-26T17:44:01.584Z"
     },
     {
      "id": "nfl-2026-12-27:401873146:spread:home",
@@ -1733,7 +1733,7 @@
      "profit": null,
      "reason": "Edge 1.7% is below the 2.5% minimum",
      "minEv": 0.025,
-     "linesAsOf": "2026-12-26T16:47:25.526Z"
+     "linesAsOf": "2026-12-26T17:44:01.584Z"
     },
     {
      "id": "nfl-2026-12-27:401873151:spread:away",
@@ -1768,7 +1768,7 @@
      "profit": null,
      "reason": "Edge 0.5% is below the 2.5% minimum",
      "minEv": 0.025,
-     "linesAsOf": "2026-12-26T16:47:25.526Z"
+     "linesAsOf": "2026-12-26T17:44:01.584Z"
     }
    ],
    "params": {

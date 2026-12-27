@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T01:54:33.058Z",
+ "generated": "2026-12-27T05:57:47.905Z",
  "live": {
   "overall": {
    "n": 16,
@@ -283,18 +283,18 @@
  },
  "shadow": {
   "overall": {
-   "n": 14,
+   "n": 15,
    "w": 4,
-   "l": 10,
+   "l": 11,
    "p": 0,
-   "units": -5.78,
-   "staked": 14,
-   "open": 1,
-   "roi": -0.4129,
-   "hit": 0.2857,
-   "avgEv": 0.0045,
-   "avgClv": -0.0023,
-   "beatClose": 0.2857
+   "units": -6.78,
+   "staked": 15,
+   "open": 0,
+   "roi": -0.452,
+   "hit": 0.2667,
+   "avgEv": 0.0049,
+   "avgClv": -0.0021,
+   "beatClose": 0.2667
   },
   "bySport": {
    "nfl": {
@@ -312,34 +312,34 @@
     "beatClose": 0.2222
    },
    "cfb": {
-    "n": 5,
+    "n": 6,
     "w": 1,
-    "l": 4,
+    "l": 5,
     "p": 0,
-    "units": -2.7,
-    "staked": 5,
-    "open": 1,
-    "roi": -0.54,
-    "hit": 0.2,
-    "avgEv": -0.0185,
-    "avgClv": 0.0049,
-    "beatClose": 0.4
+    "units": -3.7,
+    "staked": 6,
+    "open": 0,
+    "roi": -0.6167,
+    "hit": 0.1667,
+    "avgEv": -0.0134,
+    "avgClv": 0.0041,
+    "beatClose": 0.3333
    }
   },
   "byMarket": {
    "total": {
-    "n": 5,
+    "n": 6,
     "w": 1,
-    "l": 4,
+    "l": 5,
     "p": 0,
-    "units": -3.04,
-    "staked": 5,
-    "open": 1,
-    "roi": -0.608,
-    "hit": 0.2,
-    "avgEv": 0.0029,
-    "avgClv": 0.0301,
-    "beatClose": 0.6
+    "units": -4.04,
+    "staked": 6,
+    "open": 0,
+    "roi": -0.6733,
+    "hit": 0.1667,
+    "avgEv": 0.0044,
+    "avgClv": 0.0251,
+    "beatClose": 0.5
    },
    "spread": {
     "n": 8,
@@ -386,18 +386,18 @@
     "beatClose": 0
    },
    "small + edge": {
-    "n": 7,
+    "n": 8,
     "w": 3,
-    "l": 4,
+    "l": 5,
     "p": 0,
-    "units": -1.08,
-    "staked": 7,
-    "open": 1,
-    "roi": -0.1543,
-    "hit": 0.4286,
-    "avgEv": 0.0129,
-    "avgClv": -0.008,
-    "beatClose": 0.2857
+    "units": -2.08,
+    "staked": 8,
+    "open": 0,
+    "roi": -0.26,
+    "hit": 0.375,
+    "avgEv": 0.0128,
+    "avgClv": -0.007,
+    "beatClose": 0.25
    },
    "negative edge": {
     "n": 5,
@@ -428,12 +428,19 @@
     "n": 10,
     "pred": 0.5139,
     "actual": 0.3
+   },
+   {
+    "lo": 0.53,
+    "hi": 0.56,
+    "n": 1,
+    "pred": 0.5345,
+    "actual": 0
    }
   ]
  },
  "backtest": {
   "cfb": {
-   "games": 639,
+   "games": 640,
    "picks": {
     "n": 50,
     "w": 17,
@@ -537,17 +544,17 @@
     }
    },
    "modelAts": {
-    "n": 413,
+    "n": 414,
     "w": 203,
-    "hit": 0.4915
+    "hit": 0.4903
    },
    "calibration": [
     {
      "lo": 0.5,
      "hi": 0.53,
-     "n": 547,
+     "n": 548,
      "pred": 0.5122,
-     "actual": 0.4735
+     "actual": 0.4726
     },
     {
      "lo": 0.53,
@@ -565,67 +572,67 @@
     }
    ],
    "params": {
-    "n": 639,
+    "n": 640,
     "a": 0.095,
     "w": 0.15,
     "at": 0.905,
     "wt": 0.15,
     "k": -0.065,
-    "mseMarket": 228.45,
-    "mseModel": 255.74,
-    "mseBlend": 229.51,
+    "mseMarket": 228.57,
+    "mseModel": 256.1,
+    "mseBlend": 229.67,
     "nMove": 560,
     "steam": {
      "n": 554,
      "w": 285,
      "hit": 0.5144
     },
-    "mseTotMarket": 229.56,
-    "mseTotBlend": 229.82
+    "mseTotMarket": 229.53,
+    "mseTotBlend": 229.86
    }
   },
   "nfl": {
-   "games": 181,
+   "games": 182,
    "picks": {
-    "n": 15,
+    "n": 19,
     "w": 3,
-    "l": 12,
+    "l": 16,
     "p": 0,
-    "units": -6.56,
-    "staked": 12.5,
+    "units": -8.46,
+    "staked": 15,
     "open": 0,
-    "roi": -0.5248,
-    "hit": 0.2,
-    "avgEv": 0.0383,
+    "roi": -0.564,
+    "hit": 0.1579,
+    "avgEv": 0.0434,
     "avgClv": null,
     "beatClose": null
    },
    "byMarket": {
     "spread": {
      "n": 6,
-     "w": 3,
-     "l": 3,
+     "w": 2,
+     "l": 4,
      "p": 0,
-     "units": -0.06,
-     "staked": 6,
+     "units": -1.53,
+     "staked": 6.5,
      "open": 0,
-     "roi": -0.01,
-     "hit": 0.5,
-     "avgEv": 0.036,
+     "roi": -0.2354,
+     "hit": 0.3333,
+     "avgEv": 0.0423,
      "avgClv": null,
      "beatClose": null
     },
     "ml": {
-     "n": 5,
-     "w": 0,
-     "l": 5,
+     "n": 9,
+     "w": 1,
+     "l": 8,
      "p": 0,
-     "units": -2.5,
-     "staked": 2.5,
+     "units": -2.93,
+     "staked": 4.5,
      "open": 0,
-     "roi": -1,
-     "hit": 0,
-     "avgEv": 0.0417,
+     "roi": -0.6511,
+     "hit": 0.1111,
+     "avgEv": 0.0469,
      "avgClv": null,
      "beatClose": null
     },
@@ -645,74 +652,74 @@
     }
    },
    "byTier": {
-    "lean": {
+    "crown": {
      "n": 10,
      "w": 2,
      "l": 8,
      "p": 0,
-     "units": -4.54,
-     "staked": 8.5,
+     "units": -2.96,
+     "staked": 7.5,
      "open": 0,
-     "roi": -0.5341,
+     "roi": -0.3947,
      "hit": 0.2,
-     "avgEv": 0.034,
+     "avgEv": 0.0513,
      "avgClv": null,
      "beatClose": null
     },
-    "crown": {
-     "n": 5,
+    "lean": {
+     "n": 9,
      "w": 1,
-     "l": 4,
+     "l": 8,
      "p": 0,
-     "units": -2.02,
-     "staked": 4,
+     "units": -5.5,
+     "staked": 7.5,
      "open": 0,
-     "roi": -0.505,
-     "hit": 0.2,
-     "avgEv": 0.0467,
+     "roi": -0.7333,
+     "hit": 0.1111,
+     "avgEv": 0.0346,
      "avgClv": null,
      "beatClose": null
     }
    },
    "modelAts": {
-    "n": 91,
-    "w": 40,
-    "hit": 0.4396
+    "n": 92,
+    "w": 41,
+    "hit": 0.4457
    },
    "calibration": [
     {
      "lo": 0.5,
      "hi": 0.53,
-     "n": 172,
-     "pred": 0.5105,
-     "actual": 0.4593
+     "n": 164,
+     "pred": 0.5111,
+     "actual": 0.4634
     },
     {
      "lo": 0.53,
      "hi": 0.56,
-     "n": 7,
-     "pred": 0.5336,
-     "actual": 0.7143
+     "n": 16,
+     "pred": 0.5356,
+     "actual": 0.5625
     }
    ],
    "params": {
-    "n": 181,
-    "a": 0.227,
-    "w": 0.163,
-    "at": 0.227,
+    "n": 182,
+    "a": 0.226,
+    "w": 0.19,
+    "at": 0.226,
     "wt": 0.15,
     "k": 0,
-    "mseMarket": 130.54,
-    "mseModel": 140.48,
-    "mseBlend": 130.97,
-    "nMove": 164,
+    "mseMarket": 130.9,
+    "mseModel": 140.49,
+    "mseBlend": 131.38,
+    "nMove": 165,
     "steam": {
-     "n": 162,
+     "n": 163,
      "w": 82,
-     "hit": 0.5062
+     "hit": 0.5031
     },
-    "mseTotMarket": 165.18,
-    "mseTotBlend": 166.57
+    "mseTotMarket": 165.59,
+    "mseTotBlend": 166.94
    }
   }
  },

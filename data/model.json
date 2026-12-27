@@ -1,44 +1,44 @@
 {
  "params": {
   "cfb": {
-   "n": 639,
+   "n": 640,
    "a": 0.095,
    "w": 0.15,
    "at": 0.905,
    "wt": 0.15,
    "k": -0.065,
-   "mseMarket": 228.45,
-   "mseModel": 255.74,
-   "mseBlend": 229.51,
+   "mseMarket": 228.57,
+   "mseModel": 256.1,
+   "mseBlend": 229.67,
    "nMove": 560,
    "steam": {
     "n": 554,
     "w": 285,
     "hit": 0.5144
    },
-   "mseTotMarket": 229.56,
-   "mseTotBlend": 229.82,
-   "updated": "2026-12-27T01:54:33.058Z"
+   "mseTotMarket": 229.53,
+   "mseTotBlend": 229.86,
+   "updated": "2026-12-27T05:57:47.905Z"
   },
   "nfl": {
-   "n": 181,
-   "a": 0.227,
-   "w": 0.163,
-   "at": 0.227,
+   "n": 182,
+   "a": 0.226,
+   "w": 0.19,
+   "at": 0.226,
    "wt": 0.15,
    "k": 0,
-   "mseMarket": 130.54,
-   "mseModel": 140.48,
-   "mseBlend": 130.97,
-   "nMove": 164,
+   "mseMarket": 130.9,
+   "mseModel": 140.49,
+   "mseBlend": 131.38,
+   "nMove": 165,
    "steam": {
-    "n": 162,
+    "n": 163,
     "w": 82,
-    "hit": 0.5062
+    "hit": 0.5031
    },
-   "mseTotMarket": 165.18,
-   "mseTotBlend": 166.57,
-   "updated": "2026-12-27T01:54:33.058Z"
+   "mseTotMarket": 165.59,
+   "mseTotBlend": 166.94,
+   "updated": "2026-12-27T05:57:47.905Z"
   }
  },
  "thresholds": {

@@ -1692,7 +1692,7 @@
  ],
  "pending": {
   "cfb-2027-01-02": {
-   "computedAt": "2026-12-27T19:37:03.600Z",
+   "computedAt": "2026-12-27T19:51:45.124Z",
    "gamesConsidered": 4,
    "picks": [
     {
@@ -1726,7 +1726,7 @@
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "linesAsOf": "2026-12-27T19:37:03.600Z"
+     "linesAsOf": "2026-12-27T19:51:45.124Z"
     }
    ],
    "parlays": [],
@@ -1764,7 +1764,7 @@
      "profit": null,
      "reason": "Edge 3.3% is below the 3.5% minimum",
      "minEv": 0.035,
-     "linesAsOf": "2026-12-27T19:37:03.600Z"
+     "linesAsOf": "2026-12-27T19:51:45.124Z"
     },
     {
      "id": "cfb-2027-01-02:401874395:spread:home",
@@ -1799,7 +1799,7 @@
      "profit": null,
      "reason": "Edge 1.4% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-27T19:37:03.600Z"
+     "linesAsOf": "2026-12-27T19:51:45.124Z"
     },
     {
      "id": "cfb-2027-01-02:401874432:spread:away",
@@ -1834,7 +1834,7 @@
      "profit": null,
      "reason": "Edge 0.9% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-27T19:37:03.600Z"
+     "linesAsOf": "2026-12-27T19:51:45.124Z"
     }
    ],
    "params": {

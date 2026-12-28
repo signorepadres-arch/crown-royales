@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T01:19:22.310Z",
+ "generated": "2026-12-28T02:23:45.308Z",
  "sports": {
   "cfb": {
    "sport": "cfb",
@@ -10,7 +10,7 @@
    "publishAt": "2027-01-02T15:00:00.000Z",
    "publishedAt": null,
    "missed": false,
-   "linesAsOf": "2026-12-28T01:19:22.310Z",
+   "linesAsOf": "2026-12-28T02:23:45.308Z",
    "lockMode": null,
    "picks": [],
    "parlays": [],
@@ -46,7 +46,7 @@
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "linesAsOf": "2026-12-28T01:19:22.310Z"
+     "linesAsOf": "2026-12-28T02:23:45.308Z"
     }
    ],
    "previewParlays": [],
@@ -84,7 +84,7 @@
      "profit": null,
      "reason": "Edge 3.3% is below the 3.5% minimum",
      "minEv": 0.035,
-     "linesAsOf": "2026-12-28T01:19:22.310Z"
+     "linesAsOf": "2026-12-28T02:23:45.308Z"
     },
     {
      "id": "cfb-2027-01-02:401874395:spread:home",
@@ -119,7 +119,7 @@
      "profit": null,
      "reason": "Edge 1.4% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-28T01:19:22.310Z"
+     "linesAsOf": "2026-12-28T02:23:45.308Z"
     },
     {
      "id": "cfb-2027-01-02:401874432:spread:away",
@@ -137,7 +137,7 @@
      "line": -3,
      "price": -102,
      "oppPrice": -118,
-     "win": 0.497,
+     "win": 0.4969,
      "push": 0.0249,
      "ev": 0.0091,
      "tier": "best",
@@ -154,7 +154,7 @@
      "profit": null,
      "reason": "Edge 0.9% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2026-12-28T01:19:22.310Z"
+     "linesAsOf": "2026-12-28T02:23:45.308Z"
     }
    ],
    "shadow": [],
@@ -189,7 +189,7 @@
       "total": 37.5,
       "mlHome": 124,
       "mlAway": -148,
-      "provider": "Draft Kings",
+      "provider": "DraftKings",
       "openSpread": 5.5,
       "openTotal": 37.5
      },
@@ -242,7 +242,7 @@
       "total": 55.5,
       "mlHome": 270,
       "mlAway": -340,
-      "provider": "Draft Kings",
+      "provider": "DraftKings",
       "openSpread": -2.5,
       "openTotal": 59.5
      },
@@ -295,7 +295,7 @@
       "total": 44.5,
       "mlHome": -395,
       "mlAway": 310,
-      "provider": "Draft Kings",
+      "provider": "DraftKings",
       "openSpread": -10,
       "openTotal": 44.5
      },
@@ -348,7 +348,7 @@
       "total": 52.5,
       "mlHome": -278,
       "mlAway": 225,
-      "provider": "Draft Kings",
+      "provider": "DraftKings",
       "openSpread": -6.5,
       "openTotal": 52.5
      },
@@ -849,7 +849,7 @@
      "model": {
       "line": -3.1,
       "fair": -2.5,
-      "total": 40.9,
+      "total": 40.8,
       "fairTotal": 42.3,
       "homeWin": null,
       "qualified": true,
@@ -993,7 +993,7 @@
      "model": {
       "line": -3.2,
       "fair": -1.8,
-      "total": 47.2,
+      "total": 47.1,
       "fairTotal": 51.7,
       "homeWin": null,
       "qualified": true,
@@ -1055,8 +1055,8 @@
     {
      "id": "401873154",
      "kickoff": "2026-12-28T01:20Z",
-     "state": "pre",
-     "detail": "12/27 - 8:20 PM EST",
+     "state": "in",
+     "detail": "8:24 - 2nd",
      "neutral": false,
      "completed": false,
      "away": {
@@ -1066,7 +1066,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
       "rank": null,
       "record": "10-4",
-      "score": 0
+      "score": 14
      },
      "home": {
       "id": "6",
@@ -1075,35 +1075,30 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
       "rank": null,
       "record": "5-9",
-      "score": 0
+      "score": 3
      },
      "line": {
       "spread": 3,
       "total": 56.5,
-      "mlHome": 135,
-      "mlAway": -160,
-      "provider": "Draft Kings",
+      "mlHome": 137,
+      "mlAway": -162,
+      "provider": "DraftKings",
       "openSpread": -2.5,
       "openTotal": 51.5
      },
      "model": {
-      "line": 1.9,
-      "fair": 2.9,
-      "total": 51.6,
-      "fairTotal": 55.8,
-      "homeWin": 0.411,
+      "line": 2.2,
+      "fair": 3,
+      "total": 52.5,
+      "fairTotal": 55.9,
+      "homeWin": null,
       "qualified": true,
       "gp": [
        14,
        14
       ]
      },
-     "best": {
-      "label": "Under 56.5",
-      "ev": 0.0302,
-      "win": 0.523,
-      "market": "total"
-     }
+     "best": null
     }
    ],
    "params": {

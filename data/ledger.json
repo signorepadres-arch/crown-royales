@@ -1785,10 +1785,67 @@
  ],
  "pending": {
   "nfl-2027-01-03": {
-   "computedAt": "2027-01-02T16:24:15.409Z",
+   "computedAt": "2027-01-02T17:16:55.029Z",
    "gamesConsidered": 12,
    "picks": [],
-   "parlays": [],
+   "parlays": [
+    {
+     "type": "hail-mary",
+     "units": 0.5,
+     "dec": 14.805,
+     "price": 1381,
+     "prob": 0.069,
+     "ev": 0.022,
+     "legs": [
+      {
+       "gameId": "401873170",
+       "market": "spread",
+       "side": "away",
+       "line": 15.5,
+       "price": -104,
+       "label": "PHI +15.5",
+       "win": 0.5173,
+       "matchup": "PHI @ SF"
+      },
+      {
+       "gameId": "401873159",
+       "market": "spread",
+       "side": "home",
+       "line": 3.5,
+       "price": -103,
+       "label": "TB +3.5",
+       "win": 0.5098,
+       "matchup": "LAR @ TB"
+      },
+      {
+       "gameId": "401873168",
+       "market": "spread",
+       "side": "home",
+       "line": 4.5,
+       "price": -105,
+       "label": "ARI +4.5",
+       "win": 0.5133,
+       "matchup": "LV @ ARI"
+      },
+      {
+       "gameId": "401873163",
+       "market": "total",
+       "side": "over",
+       "line": 38.5,
+       "price": -104,
+       "label": "Over 38.5",
+       "win": 0.5099,
+       "matchup": "MIN @ NYJ"
+      }
+     ],
+     "id": "nfl-2027-01-03:hail-mary",
+     "slateId": "nfl-2027-01-03",
+     "sport": "nfl",
+     "date": "2027-01-03",
+     "status": "open",
+     "profit": null
+    }
+   ],
    "shadow": [
     {
      "id": "nfl-2027-01-03:401873159:spread:home",
@@ -1823,7 +1880,7 @@
      "profit": null,
      "reason": "Edge 0.5% is below the 2.5% minimum",
      "minEv": 0.025,
-     "linesAsOf": "2027-01-02T16:24:15.409Z"
+     "linesAsOf": "2027-01-02T17:16:55.029Z"
     },
     {
      "id": "nfl-2027-01-03:401873168:spread:home",
@@ -1858,42 +1915,42 @@
      "profit": null,
      "reason": "Edge 0.2% is below the 2.5% minimum",
      "minEv": 0.025,
-     "linesAsOf": "2027-01-02T16:24:15.409Z"
+     "linesAsOf": "2027-01-02T17:16:55.029Z"
     },
     {
-     "id": "nfl-2027-01-03:401873165:spread:home",
+     "id": "nfl-2027-01-03:401873163:total:over",
      "slateId": "nfl-2027-01-03",
      "sport": "nfl",
      "date": "2027-01-03",
-     "gameId": "401873165",
+     "gameId": "401873163",
      "kickoff": "2027-01-03T18:00Z",
-     "matchup": "NYG @ DAL",
-     "away": "NYG",
-     "home": "DAL",
-     "label": "DAL -3",
-     "market": "spread",
-     "side": "home",
-     "line": -3,
-     "price": -103,
-     "oppPrice": -116,
-     "win": 0.4916,
-     "push": 0.0295,
-     "ev": -0.0015,
+     "matchup": "MIN @ NYJ",
+     "away": "MIN",
+     "home": "NYJ",
+     "label": "Over 38.5",
+     "market": "total",
+     "side": "over",
+     "line": 38.5,
+     "price": -104,
+     "oppPrice": -115,
+     "win": 0.5099,
+     "push": 0,
+     "ev": 0.0001,
      "tier": "best",
      "units": 1,
-     "modelLine": -4.6,
-     "lineMove": -1.5,
-     "fairLine": -3.2,
-     "marketLine": -3,
-     "modelTotal": 51.5,
-     "fairTotal": 53.2,
-     "marketTotal": 53.5,
+     "modelLine": 2.2,
+     "lineMove": 0,
+     "fairLine": 3.3,
+     "marketLine": 3.5,
+     "modelTotal": 40.6,
+     "fairTotal": 38.8,
+     "marketTotal": 38.5,
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "reason": "Edge -0.2% is below the 2.5% minimum",
-     "minEv": 0.025,
-     "linesAsOf": "2027-01-02T16:24:15.409Z"
+     "reason": "Edge 0.0% is below the 3.0% minimum",
+     "minEv": 0.03,
+     "linesAsOf": "2027-01-02T17:16:55.029Z"
     }
    ],
    "params": {

@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T06:43:13.746Z",
+ "generated": "2027-01-02T07:08:36.984Z",
  "sports": {
   "cfb": {
    "sport": "cfb",
@@ -10,7 +10,7 @@
    "publishAt": "2027-01-02T15:00:00.000Z",
    "publishedAt": null,
    "missed": false,
-   "linesAsOf": "2027-01-02T06:43:13.746Z",
+   "linesAsOf": "2027-01-02T07:08:36.984Z",
    "lockMode": null,
    "picks": [],
    "parlays": [],
@@ -19,17 +19,17 @@
     {
      "type": "hail-mary",
      "units": 0.5,
-     "dec": 13.546,
-     "price": 1255,
+     "dec": 13.853,
+     "price": 1285,
      "prob": 0.0823,
-     "ev": 0.1147,
+     "ev": 0.1399,
      "legs": [
       {
        "gameId": "401874433",
        "market": "spread",
        "side": "home",
        "line": 13.5,
-       "price": -110,
+       "price": -105,
        "label": "LT +13.5",
        "win": 0.5551,
        "matchup": "MEM @ LT"
@@ -107,7 +107,7 @@
      "profit": null,
      "reason": "Edge 2.4% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2027-01-02T06:43:13.746Z"
+     "linesAsOf": "2027-01-02T07:08:36.984Z"
     },
     {
      "id": "cfb-2027-01-02:401923399:total:over",
@@ -142,7 +142,7 @@
      "profit": null,
      "reason": "Edge 0.8% is below the 3.5% minimum",
      "minEv": 0.035,
-     "linesAsOf": "2027-01-02T06:43:13.746Z"
+     "linesAsOf": "2027-01-02T07:08:36.984Z"
     },
     {
      "id": "cfb-2027-01-02:401874432:spread:away",
@@ -177,7 +177,7 @@
      "profit": null,
      "reason": "Edge -0.2% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2027-01-02T06:43:13.746Z"
+     "linesAsOf": "2027-01-02T07:08:36.984Z"
     }
    ],
    "shadow": [],
@@ -316,8 +316,8 @@
      "line": {
       "spread": 13.5,
       "total": 54.5,
-      "mlHome": 360,
-      "mlAway": -470,
+      "mlHome": 380,
+      "mlAway": -500,
       "provider": "DraftKings",
       "openSpread": -2.5,
       "openTotal": 59.5
@@ -336,7 +336,7 @@
      },
      "best": {
       "label": "LT +13.5",
-      "ev": 0.0597,
+      "ev": 0.0838,
       "win": 0.555,
       "market": "spread"
      }
@@ -466,7 +466,7 @@
    "publishAt": "2027-01-03T15:00:00.000Z",
    "publishedAt": null,
    "missed": false,
-   "linesAsOf": "2027-01-02T06:43:13.746Z",
+   "linesAsOf": "2027-01-02T07:08:36.984Z",
    "lockMode": null,
    "picks": [],
    "parlays": [],
@@ -502,7 +502,7 @@
      "publishedAt": null,
      "status": "open",
      "profit": null,
-     "linesAsOf": "2027-01-02T06:43:13.746Z"
+     "linesAsOf": "2027-01-02T07:08:36.984Z"
     }
    ],
    "previewParlays": [
@@ -597,7 +597,7 @@
      "profit": null,
      "reason": "Edge 0.9% is below the 3.0% minimum",
      "minEv": 0.03,
-     "linesAsOf": "2027-01-02T06:43:13.746Z"
+     "linesAsOf": "2027-01-02T07:08:36.984Z"
     },
     {
      "id": "nfl-2027-01-03:401873159:spread:home",
@@ -632,7 +632,7 @@
      "profit": null,
      "reason": "Edge 0.5% is below the 2.5% minimum",
      "minEv": 0.025,
-     "linesAsOf": "2027-01-02T06:43:13.746Z"
+     "linesAsOf": "2027-01-02T07:08:36.984Z"
     },
     {
      "id": "nfl-2027-01-03:401873168:spread:home",
@@ -667,7 +667,7 @@
      "profit": null,
      "reason": "Edge 0.2% is below the 2.5% minimum",
      "minEv": 0.025,
-     "linesAsOf": "2027-01-02T06:43:13.746Z"
+     "linesAsOf": "2027-01-02T07:08:36.984Z"
     }
    ],
    "shadow": [],
